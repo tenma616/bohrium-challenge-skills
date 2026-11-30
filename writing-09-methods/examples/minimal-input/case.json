@@ -1,0 +1,21 @@
+{
+  "case_id": "example-minimal",
+  "title": "Minimal example: work-in-progress experiment package",
+  "language": "en",
+  "task": "Write the Methods and Experiments sections from the provided materials and list what is missing.",
+  "materials": ["task.md", "config.yaml"],
+  "output_contract": {
+    "format": "fields",
+    "fields": [
+      {"name": "methods", "description": "Methods section with source markers"},
+      {"name": "experiments", "description": "Experiments section with source markers"},
+      {"name": "parameters", "description": "Parameter table with provenance"},
+      {"name": "evidence", "description": "Assertion to evidence index"},
+      {"name": "checks", "description": "Self-check results"},
+      {"name": "uncertainty", "description": "Unresolved conflicts and unknowns"}
+    ],
+    "status_values": ["ok", "partial", "failed"],
+    "require_sources": true,
+    "require_uncertainty": true
+  }
+}
