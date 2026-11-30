@@ -1,0 +1,26 @@
+{
+  "expected_groups": [
+    "learning",
+    "model",
+    "data",
+    "system",
+    "review",
+    "theory"
+  ],
+  "must_cite": [
+    "smith2019kalman",
+    "kumar2020convex",
+    "wang2021deep",
+    "liu2022lstm",
+    "chen2020dataset",
+    "gao2019embedded"
+  ],
+  "expected_gap_kinds": [
+    "unreported_axis",
+    "recurring_limitation",
+    "conflicting_result",
+    "recency_gap"
+  ],
+  "mapped_contributions": 2,
+  "author_judgment_contributions": 1
+}
