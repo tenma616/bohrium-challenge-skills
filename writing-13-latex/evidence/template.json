@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "summary": {
+  "class": "article",
+  "class_file_present": false,
+  "expected_class": null,
+  "findings": 0,
+  "required_missing": 0,
+  "bibliography_declared": true,
+  "passed": true
+ }
+}
