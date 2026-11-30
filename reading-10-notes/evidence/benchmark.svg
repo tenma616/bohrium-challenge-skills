@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="268" fill="#ffffff"/>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#0f172a">Same verifier, same paper</text>
+<text x="24" y="52" font-size="12" fill="#475569">section-by-section notes vs one whole-paper summary pass</text>
+<rect x="190" y="58" width="10" height="10" rx="2" fill="#2563eb"/>
+<text x="206" y="67" font-size="11" fill="#334155">this skill</text>
+<rect x="268" y="58" width="10" height="10" rx="2" fill="#cbd5e1"/>
+<text x="284" y="67" font-size="11" fill="#334155">baseline</text>
+<text x="24" y="100" font-size="12" fill="#334155">section coverage</text>
+<rect x="190" y="84" width="460.0" height="12" rx="6" fill="#2563eb"/>
+<text x="658.0" y="94" font-size="10.5" fill="#475569">1.00</text>
+<rect x="190" y="100" width="57.5" height="12" rx="6" fill="#cbd5e1"/>
+<text x="255.5" y="110" font-size="10.5" fill="#475569">0.12</text>
+<text x="24" y="146" font-size="12" fill="#334155">anchor validity</text>
+<rect x="190" y="130" width="460.0" height="12" rx="6" fill="#2563eb"/>
+<text x="658.0" y="140" font-size="10.5" fill="#475569">1.00</text>
+<rect x="190" y="146" width="2" height="12" rx="6" fill="#cbd5e1"/>
+<text x="198.0" y="156" font-size="10.5" fill="#475569">0.00</text>
+<text x="24" y="192" font-size="12" fill="#334155">field presence</text>
+<rect x="190" y="176" width="276.0" height="12" rx="6" fill="#2563eb"/>
+<text x="474.0" y="186" font-size="10.5" fill="#475569">0.60</text>
+<rect x="190" y="192" width="368.0" height="12" rx="6" fill="#cbd5e1"/>
+<text x="566.0" y="202" font-size="10.5" fill="#475569">0.80</text>
+</svg>
