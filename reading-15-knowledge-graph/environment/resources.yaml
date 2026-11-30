@@ -1,0 +1,46 @@
+entrypoint: python3 scripts/cli.py all --input /input --work /app/work --out /app/output
+runtime:
+  python: ">=3.10"
+  stdlib_only: true
+optional_packages:
+  - name: pymupdf
+    used_for: reading PDFs if the material is supplied as PDF instead of JSON
+    fallback: the corpus JSON path needs no PDF engine at all
+  - name: rapidocr-onnxruntime
+    used_for: OCR of scanned pages when reading PDFs
+    fallback: pages without a text layer are reported as unread instead of guessed
+system_tools:
+  - name: pdftotext
+    used_for: PDF-to-text fallback
+  - name: pdftoppm
+    used_for: page rendering for OCR
+resources:
+  - scripts/anchors.py
+  - scripts/materials.py
+  - scripts/entities.py
+  - scripts/aliases.py
+  - scripts/relations.py
+  - scripts/graph.py
+  - scripts/query.py
+  - scripts/qa.py
+  - scripts/export.py
+  - scripts/cli.py
+  - scripts/docmodel.py
+limits:
+  text_files: 50
+  file_bytes: 512000
+  total_bytes: 2097152
+  symlinks: false
+environment:
+  KG_INPUT: /input
+  KG_WORK: /app/work
+  KG_OUT: /app/output
+degradation:
+  - condition: no corpus JSON, only PDFs
+    behaviour: reads the PDF with pymupdf (or pdftotext), reports OCR quality issues instead of inventing text
+  - condition: a chunk has no model answer
+    behaviour: skips that chunk, records the gap, still exports a partial graph
+  - condition: an entity or relation quote is not verbatim
+    behaviour: drops the item, records entity_not_grounded / relation_evidence_not_verbatim, status becomes partial
+  - condition: two papers describe the same label with different numbers
+    behaviour: keeps two nodes, records same_name_different_object
