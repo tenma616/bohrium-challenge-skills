@@ -1,0 +1,187 @@
+{
+ "entries": [
+  {
+   "rid": "r001",
+   "key": "smith2019thermal",
+   "type": "article",
+   "title": "Thermal drift in low-cost GNSS receivers",
+   "title_en": "Thermal drift in low-cost GNSS receivers",
+   "title_zh": "",
+   "authors": [
+    {
+     "family": "Smith",
+     "given": "Alice",
+     "name": "Smith Alice",
+     "cjk": false
+    },
+    {
+     "family": "Kumar",
+     "given": "Ravi",
+     "name": "Kumar Ravi",
+     "cjk": false
+    }
+   ],
+   "year": 2019,
+   "container": "GPS Solutions",
+   "volume": "23",
+   "issue": "4",
+   "pages": "101-118",
+   "doi": "10.1007/s10291-019-0871-2",
+   "url": "",
+   "publisher": "",
+   "language": "en",
+   "raw": "@article{smith2019thermal, ...}",
+   "source": "bib",
+   "preprint": false,
+   "issues": [],
+   "file": "refs.bib"
+  },
+  {
+   "rid": "r002",
+   "key": "smith2019dup",
+   "type": "article",
+   "title": "Thermal drift in low-cost GNSS receivers",
+   "title_en": "Thermal drift in low-cost GNSS receivers",
+   "title_zh": "",
+   "authors": [
+    {
+     "family": "Smith",
+     "given": "Alice",
+     "name": "Smith Alice",
+     "cjk": false
+    },
+    {
+     "family": "Kumar",
+     "given": "Ravi",
+     "name": "Kumar Ravi",
+     "cjk": false
+    }
+   ],
+   "year": 2019,
+   "container": "GPS Solutions",
+   "volume": "23",
+   "issue": "4",
+   "pages": "101-118",
+   "doi": "10.1007/s10291-019-0871-2",
+   "url": "",
+   "publisher": "",
+   "language": "en",
+   "raw": "@article{smith2019dup, ...}",
+   "source": "bib",
+   "preprint": false,
+   "issues": [],
+   "file": "refs.bib"
+  },
+  {
+   "rid": "r003",
+   "key": "chen2020dataset",
+   "type": "inproceedings",
+   "title": "An open benchmark for receiver thermal tests",
+   "title_en": "An open benchmark for receiver thermal tests",
+   "title_zh": "",
+   "authors": [
+    {
+     "family": "Chen",
+     "given": "Wei",
+     "name": "Chen Wei",
+     "cjk": false
+    },
+    {
+     "family": "Zhao",
+     "given": "Min",
+     "name": "Zhao Min",
+     "cjk": false
+    }
+   ],
+   "year": 2020,
+   "container": "Proceedings of ION GNSS+",
+   "volume": "",
+   "issue": "",
+   "pages": "220-231",
+   "doi": "10.33012/2020.17221",
+   "url": "",
+   "publisher": "",
+   "language": "en",
+   "raw": "@inproceedings{chen2020dataset, ...}",
+   "source": "bib",
+   "preprint": false,
+   "issues": [],
+   "file": "refs.bib"
+  },
+  {
+   "rid": "r004",
+   "key": "never2022unused",
+   "type": "article",
+   "title": "A paper nobody cites",
+   "title_en": "A paper nobody cites",
+   "title_zh": "",
+   "authors": [
+    {
+     "family": "Never",
+     "given": "Cited",
+     "name": "Never Cited",
+     "cjk": false
+    }
+   ],
+   "year": 2022,
+   "container": "Journal of Unused References",
+   "volume": "1",
+   "issue": "",
+   "pages": "1-2",
+   "doi": "",
+   "url": "",
+   "publisher": "",
+   "language": "en",
+   "raw": "@article{never2022unused, ...}",
+   "source": "bib",
+   "preprint": false,
+   "issues": [],
+   "file": "refs.bib"
+  }
+ ],
+ "missing": [
+  "ghost2024"
+ ],
+ "unused": [
+  "never2022unused",
+  "smith2019dup"
+ ],
+ "duplicates": [
+  {
+   "keys": [
+    "smith2019thermal",
+    "smith2019dup"
+   ],
+   "reason": "same DOI 10.1007/s10291-019-0871-2",
+   "rule": "same_doi",
+   "keep": "smith2019thermal",
+   "drop": [
+    "smith2019dup"
+   ],
+   "merge_fields": [
+    "all fields are identical or complementary"
+   ],
+   "evidence": [
+    {
+     "key": "smith2019thermal",
+     "file": "refs.bib",
+     "title": "Thermal drift in low-cost GNSS receivers"
+    },
+    {
+     "key": "smith2019dup",
+     "file": "refs.bib",
+     "title": "Thermal drift in low-cost GNSS receivers"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "entries": 4,
+  "cited_keys": 3,
+  "missing_entries": 1,
+  "unused_entries": 2,
+  "duplicate_groups": 1,
+  "duplicate_keys": 1,
+  "passed": false
+ }
+}
