@@ -1,0 +1,51 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='384' viewBox='0 0 1000 384'>
+<rect width='1000' height='384' fill='#ffffff'/>
+<text x='24' y='30' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='17' font-weight='600' fill='#0f172a'>How each gap was derived, and who answers it</text>
+<text x='24' y='50' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#64748b'>left: the gap and the records it came from; right: the contribution that addresses it</text>
+<text x='24' y='76' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#64748b' text-anchor='start' font-weight='600'>gap</text>
+<text x='430' y='76' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#64748b' text-anchor='start' font-weight='600'>evidence in the library</text>
+<text x='760' y='76' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#64748b' text-anchor='start' font-weight='600'>addressed by</text>
+<rect x='20' y='78' width='960' height='54' rx='8' fill='#0ea5e9' fill-opacity='0.05'/>
+<text x='28' y='94' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#0ea5e9' text-anchor='start' font-weight='700'>g01</text>
+<text x='64' y='94' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#64748b' text-anchor='start' font-weight='400'>unreported_axis</text>
+<text x='64' y='110' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#0f172a' text-anchor='start' font-weight='400'>None of the 2 data and benchmarks work(s) in this…</text>
+<rect x='430' y='82' width='73.6' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='466.8' y='94.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Chen 2020</text>
+<rect x='511.6' y='82' width='73.6' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='548.4' y='94.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Zhao 2021</text>
+<rect x='760' y='82' width='118.4' height='18' rx='9' fill='#059669' fill-opacity='0.14' stroke='#059669' stroke-width='1'/>
+<text x='819.2' y='94.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#059669' text-anchor='middle' font-weight='500'>contribution c02</text>
+<rect x='20' y='140' width='960' height='54' rx='8' fill='#0ea5e9' fill-opacity='0.05'/>
+<text x='28' y='156' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#0ea5e9' text-anchor='start' font-weight='700'>g02</text>
+<text x='64' y='156' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#64748b' text-anchor='start' font-weight='400'>unreported_axis</text>
+<text x='64' y='172' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#0f172a' text-anchor='start' font-weight='400'>None of the 2 systems and deployment work(s) in this…</text>
+<rect x='430' y='144' width='67.2' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='463.6' y='156.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Gao 2019</text>
+<rect x='505.2' y='144' width='86.4' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='548.4' y='156.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Miller 2022</text>
+<rect x='760' y='144' width='118.4' height='18' rx='9' fill='#059669' fill-opacity='0.14' stroke='#059669' stroke-width='1'/>
+<text x='819.2' y='156.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#059669' text-anchor='middle' font-weight='500'>contribution c02</text>
+<rect x='20' y='202' width='960' height='54' rx='8' fill='#0ea5e9' fill-opacity='0.05'/>
+<text x='28' y='218' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#0ea5e9' text-anchor='start' font-weight='700'>g03</text>
+<text x='64' y='218' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#64748b' text-anchor='start' font-weight='400'>unreported_axis</text>
+<text x='64' y='234' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#0f172a' text-anchor='start' font-weight='400'>None of the 2 learned models work(s) in this library…</text>
+<rect x='430' y='206' width='73.6' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='466.8' y='218.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Wang 2021</text>
+<rect x='511.6' y='206' width='67.2' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='545.2' y='218.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Liu 2022</text>
+<rect x='760' y='206' width='118.4' height='18' rx='9' fill='#059669' fill-opacity='0.14' stroke='#059669' stroke-width='1'/>
+<text x='819.2' y='218.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#059669' text-anchor='middle' font-weight='500'>contribution c03</text>
+<rect x='20' y='264' width='960' height='54' rx='8' fill='#0ea5e9' fill-opacity='0.05'/>
+<text x='28' y='280' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#0ea5e9' text-anchor='start' font-weight='700'>g04</text>
+<text x='64' y='280' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#64748b' text-anchor='start' font-weight='400'>recurring_limitation</text>
+<text x='64' y='296' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#0f172a' text-anchor='start' font-weight='400'>3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report…</text>
+<rect x='430' y='268' width='80.0' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='470.0' y='280.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Smith 2019</text>
+<rect x='518.0' y='268' width='80.0' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='558.0' y='280.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Kumar 2020</text>
+<rect x='606.0' y='268' width='73.6' height='18' rx='9' fill='#475569' fill-opacity='0.14' stroke='#475569' stroke-width='1'/>
+<text x='642.8' y='280.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle' font-weight='500'>Zhao 2021</text>
+<rect x='760' y='268' width='137.6' height='18' rx='9' fill='#ef4444' fill-opacity='0.14' stroke='#ef4444' stroke-width='1'/>
+<text x='828.8' y='280.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#ef4444' text-anchor='middle' font-weight='500'>no contribution yet</text>
+<text x='20' y='366' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#64748b' text-anchor='start' font-weight='400'>&#x27;no contribution yet&#x27; is kept on purpose: the draft does not claim to close a gap it has no evidence for.</text>
+</svg>
