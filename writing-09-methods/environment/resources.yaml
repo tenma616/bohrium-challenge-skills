@@ -1,0 +1,90 @@
+# Harbor / skill resource declaration for methods-experiments-writer.
+entrypoint: scripts/cli.py
+skill_name: methods-experiments-writer
+
+runtime:
+  interpreter: python3
+  min_version: "3.9"
+  stdlib_only: true
+  network: none
+  model_calls: none
+
+system_tools: []
+
+optional_packages:
+  - name: pytest
+    purpose: run the test suite (tests/test_skill.py); not imported by the skill at runtime
+    fallback: the skill itself has no third-party dependency; tests are optional for grading
+  - name: msedge (headless)
+    purpose: optional PNG screenshots of the four SVG figures for human review
+    fallback: the figures are plain inline-styled SVG and render in any browser; no screenshot is required
+
+environment_variables:
+  METH_INPUT:
+    purpose: material directory when --input is not passed
+    default: /input
+  METH_WORK:
+    purpose: state directory (state.json, intermediate markdown)
+    default: /app/work
+  METH_OUT:
+    purpose: deliverable directory
+    default: /app/output
+
+resources:
+  - path: scripts/cli.py
+    role: entrypoint; probe|prepare|compose|check|export|all
+  - path: scripts/materials.py
+    role: material reader and classifier
+  - path: scripts/yamlish.py
+    role: minimal YAML subset parser with line numbers
+  - path: scripts/elements.py
+    role: seven element categories with provenance, coverage matrix
+  - path: scripts/conflicts.py
+    role: value_conflict / condition_mixup / number_without_source detection
+  - path: scripts/gaps.py
+    role: follow-up question generation
+  - path: scripts/rubric.py
+    role: completeness matrix, element-to-source-to-judgment table, rubric_evidence, self_report.md
+  - path: scripts/compose.py
+    role: Methods + Experiments rendering with source markers
+  - path: scripts/check.py
+    role: 11 self-checks and the weighted score
+  - path: scripts/svgkit.py
+    role: SVG primitives with computed layout
+  - path: scripts/figures.py
+    role: pipeline / coverage / provenance / design figures
+  - path: scripts/export.py
+    role: result.json, side products, output_contract mapping, rubric_evidence + run_facts
+  - path: docs/
+    role: reviewer documentation (overview, method, usage, contract, benchmark, limitations, evidence, reviewer path)
+  - path: examples/
+    role: minimal input package and an example-marked output excerpt
+
+limits:
+  max_files: 50
+  max_file_bytes: 512000
+  max_total_bytes: 2097152
+  symlinks: forbidden
+  encoding: utf-8 text only
+
+degradation:
+  - condition: case.json missing or unreadable
+    behaviour: case_id is empty, a material issue is recorded, status becomes partial; sections are still written
+  - condition: no configuration file
+    behaviour: parameters come from code defaults and the run log only; unstated fields become gaps
+  - condition: no run log
+    behaviour: hardware, versions, commands and aggregates become gaps; per-seed rows from metrics.csv are still used
+  - condition: no metrics.csv
+    behaviour: aggregates come from the run log only, or are reported as "not stated"; nothing is invented
+  - condition: no dataset card
+    behaviour: dataset name/version/size/split/preprocessing become gaps
+  - condition: no code file
+    behaviour: the code-default side of a conflict is absent; a "code not provided" gap is raised
+  - condition: no draft
+    behaviour: nothing to check for contradictions; the sections are still generated from materials
+  - condition: a figure cannot be rendered
+    behaviour: a 200 px "figure unavailable" SVG replaces that figure; export continues
+  - condition: empty / non-existent input directory
+    behaviour: exit code 3 with a diagnostic; no result.json is written
+  - condition: output directory not writable
+    behaviour: exit code 5 with a traceback; the deliverable is never silently dropped
