@@ -1,0 +1,69 @@
+{
+  "title": "Two-stage thermal drift compensation for low-cost GNSS receivers",
+  "authors": [
+    "Alice Chen",
+    "Bob Li"
+  ],
+  "year": 2024,
+  "abstract": "Low-cost receivers drift with temperature, which limits centimetre-level use.",
+  "sections": [
+    {
+      "id": "s01",
+      "title": "Abstract",
+      "level": 1,
+      "text": "Low-cost GNSS receivers drift with temperature, which limits centimetre-level use. We propose a two-stage compensation and report error before and after."
+    },
+    {
+      "id": "s02",
+      "title": "1 Introduction",
+      "level": 1,
+      "text": "Temperature changes shift the antenna phase centre and the receiver clock, so the reported position drifts even when the geometry is unchanged."
+    },
+    {
+      "id": "s03",
+      "title": "2 Method",
+      "level": 1,
+      "text": "We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual. The compensation uses only the receiver's own temperature sensor, so no calibration run is required (Table 1)."
+    },
+    {
+      "id": "s04",
+      "title": "3 Results",
+      "level": 1,
+      "text": "Across 3 sites and 18 months, the 95th percentile horizontal error falls from 4.7 m to 1.2 m (Figure 1), and availability improves under multipath conditions."
+    },
+    {
+      "id": "s05",
+      "title": "4 Limitations",
+      "level": 1,
+      "text": "The evaluation covers low-cost receivers in open-field and suburban settings. Results in dense urban canyons remain unverified."
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "number": "1",
+      "caption": "Horizontal error before and after compensation across three sites."
+    }
+  ],
+  "tables": [
+    {
+      "id": "tab1",
+      "number": "1",
+      "caption": "Sensors used per stage and the resulting calibration burden."
+    }
+  ],
+  "results": [
+    {
+      "id": "r1",
+      "text": "The 95th percentile horizontal error falls from 4.7 m to 1.2 m across 3 sites over 18 months."
+    },
+    {
+      "id": "r2",
+      "text": "Availability improves under multipath conditions without recalibration."
+    }
+  ],
+  "limitations": [
+    "Results in dense urban canyons remain unverified.",
+    "The evaluation covers low-cost receivers in open-field and suburban settings."
+  ]
+}
