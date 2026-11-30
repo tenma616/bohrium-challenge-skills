@@ -1,0 +1,258 @@
+{
+ "items": [
+  {
+   "kind": "concept",
+   "term": "GNSS",
+   "aliases": [],
+   "statement": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "section_id": "s02",
+   "chunk_id": "s02c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b006#f4",
+     "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m."
+    },
+    {
+     "page": 1,
+     "block_id": "p0001_b031#f29",
+     "quote": "[1] Example, A."
+    }
+   ],
+   "merged_from": [
+    "s02",
+    "s08"
+   ],
+   "kp_id": "k001"
+  },
+  {
+   "kind": "concept",
+   "term": "Centimetre Level",
+   "aliases": [],
+   "statement": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "section_id": "s02",
+   "chunk_id": "s02c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b006#f4",
+     "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m."
+    }
+   ],
+   "merged_from": [
+    "s02"
+   ],
+   "kp_id": "k002"
+  },
+  {
+   "kind": "concept",
+   "term": "USD",
+   "aliases": [],
+   "statement": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "section_id": "s03",
+   "chunk_id": "s03c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b009#f7",
+     "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees."
+    }
+   ],
+   "merged_from": [
+    "s03"
+   ],
+   "kp_id": "k003"
+  },
+  {
+   "kind": "concept",
+   "term": "Attractive",
+   "aliases": [],
+   "statement": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "section_id": "s03",
+   "chunk_id": "s03c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b009#f7",
+     "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees."
+    }
+   ],
+   "merged_from": [
+    "s03"
+   ],
+   "kp_id": "k004"
+  },
+  {
+   "kind": "concept",
+   "term": "Deployed",
+   "aliases": [],
+   "statement": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "section_id": "s04",
+   "chunk_id": "s04c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b012#f10",
+     "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier)."
+    }
+   ],
+   "merged_from": [
+    "s04"
+   ],
+   "kp_id": "k005"
+  },
+  {
+   "kind": "concept",
+   "term": "Rooftop",
+   "aliases": [],
+   "statement": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "section_id": "s04",
+   "chunk_id": "s04c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b012#f10",
+     "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier)."
+    }
+   ],
+   "merged_from": [
+    "s04"
+   ],
+   "kp_id": "k006"
+  },
+  {
+   "kind": "concept",
+   "term": "Percentile",
+   "aliases": [],
+   "statement": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "section_id": "s05",
+   "chunk_id": "s05c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b017#f15",
+     "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction."
+    }
+   ],
+   "merged_from": [
+    "s05"
+   ],
+   "kp_id": "k007"
+  },
+  {
+   "kind": "concept",
+   "term": "Reduction",
+   "aliases": [],
+   "statement": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "section_id": "s05",
+   "chunk_id": "s05c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b017#f15",
+     "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction."
+    }
+   ],
+   "merged_from": [
+    "s05"
+   ],
+   "kp_id": "k008"
+  },
+  {
+   "kind": "concept",
+   "term": "Satellites",
+   "aliases": [],
+   "statement": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+   "section_id": "s06",
+   "chunk_id": "s06c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b026#f24",
+     "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled."
+    }
+   ],
+   "merged_from": [
+    "s06"
+   ],
+   "kp_id": "k009"
+  },
+  {
+   "kind": "concept",
+   "term": "Visible",
+   "aliases": [],
+   "statement": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+   "section_id": "s06",
+   "chunk_id": "s06c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b026#f24",
+     "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled."
+    }
+   ],
+   "merged_from": [
+    "s06"
+   ],
+   "kp_id": "k010"
+  },
+  {
+   "kind": "concept",
+   "term": "Warm Up",
+   "aliases": [],
+   "statement": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "section_id": "s07",
+   "chunk_id": "s07c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b029#f27",
+     "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day."
+    }
+   ],
+   "merged_from": [
+    "s07"
+   ],
+   "kp_id": "k011"
+  },
+  {
+   "kind": "concept",
+   "term": "Requirement",
+   "aliases": [],
+   "statement": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "section_id": "s07",
+   "chunk_id": "s07c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b029#f27",
+     "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day."
+    }
+   ],
+   "merged_from": [
+    "s07"
+   ],
+   "kp_id": "k012"
+  },
+  {
+   "kind": "concept",
+   "term": "Effects",
+   "aliases": [],
+   "statement": "[1] Example, A.",
+   "section_id": "s08",
+   "chunk_id": "s08c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b031#f29",
+     "quote": "[1] Example, A."
+    }
+   ],
+   "merged_from": [
+    "s08"
+   ],
+   "kp_id": "k013"
+  }
+ ],
+ "count": 13
+}
