@@ -1,0 +1,48 @@
+entrypoint: "python3 scripts/cli.py all --input /input --work /app/work --out /app/output"
+language: python
+python: ">=3.10"
+working_dir: /app/work
+output_dir: /app/output
+
+env:
+  CITATION_INPUT: /input
+  CITATION_WORK: /app/work
+  CITATION_OUT: /app/output
+
+optional_packages:
+  - name: python-docx
+    why: only needed to read .docx manuscripts; without it DOCX input is reported as unsupported
+    fallback: read .md / .txt instead
+  - name: pymupdf
+    why: only needed if a caller wants to pre-convert a PDF; this skill itself reads text
+    fallback: supply extracted text
+
+system_tools: []
+
+degradation:
+  - when: no manuscript.md / .txt / .docx under /input
+    then: exit 3 with {"status": "failed", "reason": "no_manuscript"} — no partial list is invented
+  - when: no library export found
+    then: still rewrite markers; report every citation as "unresolved_no_library" and exit 2
+  - when: network unavailable
+    then: DOIs are reported as doi_not_checked; --online is never required
+  - when: manuscript uses author-date style
+    then: markers are rewritten in place, the list is rebuilt, no numeric conversion is attempted
+
+resources:
+  - scripts/library.py      # BibTeX / RIS / CSL-JSON / GB/T parsing and record normalisation
+  - scripts/manuscript.py   # blocks, sentences, markers, protected spans
+  - scripts/identity.py     # D1–D4 merge ladder, refusals
+  - scripts/cite_ops.py     # list resolution, numbering, placement, rewrite
+  - scripts/styles.py       # GB/T 7714-2015 and APA 7 rendering, roundtrip check
+  - scripts/verify.py       # per-sentence support, DOI checks
+  - scripts/qa.py           # invariants and score
+  - scripts/figures.py      # citation_map / dedupe / numbering / benchmark SVGs
+  - scripts/export.py       # result.json and the human-readable artefacts
+  - scripts/cli.py          # prepare | rewrite | check | export | all
+
+limits:
+  files: 50
+  file_bytes: 512000
+  total_bytes: 2097152
+  symlinks: forbidden
