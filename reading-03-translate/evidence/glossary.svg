@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="locked glossary">
+<rect width="1000" height="360" fill="#ffffff"/>
+<text x="32" y="34" font-size="18" font-weight="600" fill="#0f172a">Locked glossary — and whether it held</text>
+<text x="32" y="54" font-size="12" fill="#475569">6 terms locked before translation · 0 place(s) where the translation drifted</text>
+<text x="32" y="72" font-size="11" fill="#64748b">a term is injected into every prompt that contains it; the verifier re-reads each translated unit to check it</text>
+<text x="32" y="92" font-size="10.5" fill="#334155">source</text>
+<text x="380" y="92" font-size="10.5" fill="#334155">locked target</text>
+<text x="700" y="92" font-size="10.5" fill="#334155">where it appears</text>
+<text x="920" y="92" font-size="10.5" fill="#334155">status</text>
+<rect x="24" y="104" width="952" height="30" fill="#f8fafc"/>
+<text x="32" y="123" font-size="11.5" fill="#0f172a">thin-film lithium niobate</text>
+<text x="380" y="123" font-size="11.5" fill="#0f172a">薄膜铌酸锂</text>
+<text x="700" y="123" font-size="11" fill="#475569">4 units</text>
+<circle cx="926" cy="119" r="4" fill="#2563eb"/>
+<text x="936" y="123" font-size="10.5" fill="#334155">held</text>
+<text x="32" y="153" font-size="11.5" fill="#0f172a">electro-optic modulator</text>
+<text x="380" y="153" font-size="11.5" fill="#0f172a">电光调制器</text>
+<text x="700" y="153" font-size="11" fill="#475569">2 units</text>
+<circle cx="926" cy="149" r="4" fill="#2563eb"/>
+<text x="936" y="153" font-size="10.5" fill="#334155">held</text>
+<rect x="24" y="164" width="952" height="30" fill="#f8fafc"/>
+<text x="32" y="183" font-size="11.5" fill="#0f172a">insertion loss</text>
+<text x="380" y="183" font-size="11.5" fill="#0f172a">插入损耗</text>
+<text x="700" y="183" font-size="11" fill="#475569">1 unit</text>
+<circle cx="926" cy="179" r="4" fill="#2563eb"/>
+<text x="936" y="183" font-size="10.5" fill="#334155">held</text>
+<text x="32" y="213" font-size="11.5" fill="#0f172a">half-wave voltage</text>
+<text x="380" y="213" font-size="11.5" fill="#0f172a">半波电压</text>
+<text x="700" y="213" font-size="11" fill="#475569">1 unit</text>
+<circle cx="926" cy="209" r="4" fill="#2563eb"/>
+<text x="936" y="213" font-size="10.5" fill="#334155">held</text>
+<rect x="24" y="224" width="952" height="30" fill="#f8fafc"/>
+<text x="32" y="243" font-size="11.5" fill="#0f172a">extinction ratio</text>
+<text x="380" y="243" font-size="11.5" fill="#0f172a">消光比</text>
+<text x="700" y="243" font-size="11" fill="#475569">1 unit</text>
+<circle cx="926" cy="239" r="4" fill="#2563eb"/>
+<text x="936" y="243" font-size="10.5" fill="#334155">held</text>
+<text x="32" y="273" font-size="11.5" fill="#0f172a">propagation loss</text>
+<text x="380" y="273" font-size="11.5" fill="#0f172a">传输损耗</text>
+<text x="700" y="273" font-size="11" fill="#475569">1 unit</text>
+<circle cx="926" cy="269" r="4" fill="#2563eb"/>
+<text x="936" y="273" font-size="10.5" fill="#334155">held</text>
+</svg>
