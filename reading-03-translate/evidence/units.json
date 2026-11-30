@@ -1,0 +1,333 @@
+{
+  "units": [
+    {
+      "unit_id": "u0001",
+      "role": "heading",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b000"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b000"
+        }
+      ],
+      "bbox": [
+        72.0,
+        72.0,
+        523.0,
+        86.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": 1,
+      "text": "Electro-optic Modulation in Thin-Film Lithium Niobate",
+      "status": "pending",
+      "token_estimate": 11,
+      "text_sha256": "a94362d91f69bbf240c1abe99d14fc597f9e64207b86a6c0f69c407a62dca514",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Electro-optic Modulation in Thin-Film Lithium Niobate",
+      "placeholder_count": 0
+    },
+    {
+      "unit_id": "u0002",
+      "role": "heading",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b001"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b001"
+        }
+      ],
+      "bbox": [
+        72.0,
+        86.0,
+        523.0,
+        100.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": 2,
+      "text": "Abstract",
+      "status": "pending",
+      "token_estimate": 1,
+      "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Abstract",
+      "placeholder_count": 0
+    },
+    {
+      "unit_id": "u0003",
+      "role": "body",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b002"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b002"
+        }
+      ],
+      "bbox": [
+        72.0,
+        100.0,
+        523.0,
+        114.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": null,
+      "text": "Thin-film lithium niobate enables electro-optic modulation with a bandwidth of 100 GHz at a drive voltage of 1.5 V. We measured an insertion loss of 2.3 dB and a V_pi of 1.8 V.",
+      "status": "pending",
+      "token_estimate": 58,
+      "text_sha256": "26087e246080895ac32796c5169c16e2d1780ab381d8b85c78e34dde6b6be0cd",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Thin-film lithium niobate enables electro-optic modulation with a bandwidth of ⟦N1⟧ at a drive voltage of ⟦N2⟧. We measured an insertion loss of ⟦N3⟧ and a V_pi of ⟦N4⟧.",
+      "placeholder_count": 4
+    },
+    {
+      "unit_id": "u0004",
+      "role": "heading",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b003"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b003"
+        }
+      ],
+      "bbox": [
+        72.0,
+        114.0,
+        523.0,
+        128.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": 2,
+      "text": "Introduction",
+      "status": "pending",
+      "token_estimate": 2,
+      "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Introduction",
+      "placeholder_count": 0
+    },
+    {
+      "unit_id": "u0005",
+      "role": "body",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b004"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b004"
+        }
+      ],
+      "bbox": [
+        72.0,
+        128.0,
+        523.0,
+        142.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": null,
+      "text": "Electro-optic modulators convert electrical signals into optical signals. Thin-film lithium niobate platforms confine light to a mode area of 0.2 um^2, which increases the electro-optic overlap and reduces the drive voltage (Fig. 1). Earlier bulk devices required 5 V and were limited to 40 GHz [12].",
+      "status": "pending",
+      "token_estimate": 86,
+      "text_sha256": "cacf40c2a12631a182fdcc5765521d8cf90a8e07d41cc576883718d1bcd51300",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Electro-optic modulators convert electrical signals into optical signals. Thin-film lithium niobate platforms confine light to a mode area of ⟦N1⟧^⟦N2⟧, which increases the electro-optic overlap and reduces the drive voltage ⟦R1⟧. Earlier bulk devices required ⟦N3⟧ and were limited to ⟦N4⟧ ⟦C1⟧.",
+      "placeholder_count": 6
+    },
+    {
+      "unit_id": "u0006",
+      "role": "heading",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b005"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b005"
+        }
+      ],
+      "bbox": [
+        72.0,
+        142.0,
+        523.0,
+        156.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": 2,
+      "text": "Results",
+      "status": "pending",
+      "token_estimate": 1,
+      "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Results",
+      "placeholder_count": 0
+    },
+    {
+      "unit_id": "u0007",
+      "role": "body",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b006"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b006"
+        }
+      ],
+      "bbox": [
+        72.0,
+        156.0,
+        523.0,
+        170.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": null,
+      "text": "The device showed a 3 dB bandwidth of 100 GHz and an extinction ratio of 20 dB. The measured half-wave voltage was 1.8 V, in agreement with theory (Table 2). The propagation loss remained below 3 dB/cm over the 10-20% tuning range, and the response stayed flat within 0.5 dB up to 90 GHz [13, 14].",
+      "status": "pending",
+      "token_estimate": 98,
+      "text_sha256": "f71dd61e3df458f03eb19908556cd753f4315ddec1c0216db1ed998a5b846c5e",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "The device showed a ⟦N1⟧ bandwidth of ⟦N2⟧ and an extinction ratio of ⟦N3⟧. The measured half-wave voltage was ⟦N4⟧, in agreement with theory ⟦R1⟧. The propagation loss remained below ⟦N5⟧ over the ⟦N6⟧ tuning range, and the response stayed flat within ⟦N7⟧ up to ⟦N8⟧ ⟦C1⟧.",
+      "placeholder_count": 10
+    },
+    {
+      "unit_id": "u0008",
+      "role": "heading",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b007"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b007"
+        }
+      ],
+      "bbox": [
+        72.0,
+        170.0,
+        523.0,
+        184.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": 2,
+      "text": "Conclusion",
+      "status": "pending",
+      "token_estimate": 1,
+      "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Conclusion",
+      "placeholder_count": 0
+    },
+    {
+      "unit_id": "u0009",
+      "role": "body",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "spans": [
+        "p0001_b008"
+      ],
+      "anchors": [
+        {
+          "page": 1,
+          "block_id": "p0001_b008"
+        }
+      ],
+      "bbox": [
+        72.0,
+        184.0,
+        523.0,
+        198.0
+      ],
+      "column": -1,
+      "section": [],
+      "level": null,
+      "text": "Thin-film lithium niobate electro-optic modulators can reach 100 GHz at 1.5 V, making them suitable for next-generation optical interconnects.",
+      "status": "pending",
+      "token_estimate": 35,
+      "text_sha256": "39c08a31001b1c593f07d9a38d149ea5acfba67a94ee992bcd8875bc64e1735f",
+      "doc": 1,
+      "material": "paper.md",
+      "masked": "Thin-film lithium niobate electro-optic modulators can reach ⟦N1⟧ at ⟦N2⟧, making them suitable for next-generation optical interconnects.",
+      "placeholder_count": 2
+    }
+  ],
+  "docs": [
+    {
+      "material": "D:\\DSH-work\\playground\\product-arena-01-5a9928c1\\demo\\input\\paper.md",
+      "title": "",
+      "pages": 1,
+      "text_layer": "present",
+      "issues": []
+    }
+  ],
+  "issues": [],
+  "stats": [
+    {
+      "units": 9,
+      "by_role": {
+        "heading": 5,
+        "body": 4
+      },
+      "pages": 1,
+      "duplicates": 0,
+      "tokens": 293,
+      "merged_across_pages": 0
+    }
+  ]
+}
