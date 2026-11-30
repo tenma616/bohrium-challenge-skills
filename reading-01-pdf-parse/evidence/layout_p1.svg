@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="816" viewBox="0 0 900 816" font-family="Segoe UI, Noto Sans SC, Arial, sans-serif">
+<rect width="900" height="816" fill="#fbfbfd"/>
+<text x="24" y="38" font-size="21" font-weight="700" fill="#1d2733">Page 1 reading order · 2 columns</text>
+<text x="24" y="63" font-size="13" font-family="Consolas, monospace" fill="#3d4b5c">blocks=11, columns=2, furniture=2</text>
+<text x="24" y="83" font-size="11.5" fill="#6c7786">Number in a box = its position in reading order (the `order` field in blocks.jsonl).  Colour = role.  Dashed grey = furniture, removed from the body.  Coordinates are PDF points, y down.</text>
+<rect x="27.0" y="99.0" width="480.5" height="680.0" fill="#dfe4ec"/>
+<rect x="24.0" y="96.0" width="480.5" height="680.0" fill="#ffffff" stroke="#a9b2bf" stroke-width="1"/>
+<rect x="25.0" y="497.1" width="478.5" height="247.7" fill="#f1f4f8"/>
+<rect x="156.3" y="610.0" width="216" height="16" fill="#f1f4f8"/>
+<text x="264.3" y="624.0" font-size="10" font-style="italic" fill="#9aa4b2" text-anchor="middle">blank area — no text (y 496-803 pt)</text>
+<text x="110.0" y="109.0" font-size="9.5" fill="#7c8796" text-anchor="middle" letter-spacing="1">col 1</text>
+<text x="387.0" y="109.0" font-size="9.5" fill="#7c8796" text-anchor="middle" letter-spacing="1">col 2</text>
+<line x1="232.8" y1="96.0" x2="232.8" y2="776.0" stroke="#8fb3d0" stroke-width="1" stroke-dasharray="4 4" opacity="0.8"/>
+<rect x="64.4" y="145.3" width="124.4" height="13.6" fill="#2f6fb2" fill-opacity="0.30" stroke="#2f6fb2" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="146.8" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="155.5" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">0</text>
+<rect x="64.4" y="177.6" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="179.1" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="187.8" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="64.4" y="242.2" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="243.7" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="252.4" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="64.4" y="306.8" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="308.3" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="317.0" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="64.4" y="371.4" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="372.9" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="381.6" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="64.4" y="436.0" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="65.9" y="437.5" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="72.5" y="446.2" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="270.3" y="209.9" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="271.8" y="211.4" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="278.4" y="220.1" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="270.3" y="274.5" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="271.8" y="276.0" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="278.4" y="284.7" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="270.3" y="339.1" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="271.8" y="340.6" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="278.4" y="349.3" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="270.3" y="403.7" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="271.8" y="405.2" width="13.2" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="278.4" y="413.9" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="270.3" y="468.3" width="130.8" height="28.8" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1.1" rx="2"/>
+<rect x="271.8" y="469.8" width="19.4" height="11" rx="2" fill="#1c2733" opacity="0.82"/>
+<text x="281.5" y="478.5" font-size="8.5" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">10</text>
+<rect x="64.4" y="121.4" width="118.1" height="8.9" fill="#eef1f5" fill-opacity="0.65" stroke="#8d939c" stroke-width="1" stroke-dasharray="5 3" rx="2"/>
+<text x="186.5" y="128.8" font-size="7.8" font-style="italic" fill="#6f7885" text-anchor="start">furniture</text>
+<rect x="64.4" y="744.8" width="395.3" height="8.9" fill="#eef1f5" fill-opacity="0.65" stroke="#8d939c" stroke-width="1" stroke-dasharray="5 3" rx="2"/>
+<text x="66.4" y="739.8" font-size="7.8" font-style="italic" fill="#6f7885" text-anchor="start">furniture</text>
+<text x="534.5" y="108.0" font-size="12.5" font-weight="700" fill="#1d2733">Role → colour</text>
+<rect x="534.5" y="117.0" width="13" height="10" rx="2" fill="#2f6fb2" fill-opacity="0.30" stroke="#2f6fb2" stroke-width="1"/>
+<text x="554.5" y="126.0" font-size="11.5" fill="#39434f">heading (1)</text>
+<rect x="534.5" y="137.0" width="13" height="10" rx="2" fill="#4f9160" fill-opacity="0.30" stroke="#4f9160" stroke-width="1"/>
+<text x="554.5" y="146.0" font-size="11.5" fill="#39434f">body (10)</text>
+<rect x="534.5" y="157.0" width="13" height="10" rx="2" fill="#8a63a8" fill-opacity="0.30" stroke="#8a63a8" stroke-width="1"/>
+<text x="554.5" y="166.0" font-size="11.5" fill="#39434f">abstract</text>
+<rect x="534.5" y="177.0" width="13" height="10" rx="2" fill="#d08a2e" fill-opacity="0.30" stroke="#d08a2e" stroke-width="1"/>
+<text x="554.5" y="186.0" font-size="11.5" fill="#39434f">caption</text>
+<rect x="534.5" y="197.0" width="13" height="10" rx="2" fill="#b04f4a" fill-opacity="0.30" stroke="#b04f4a" stroke-width="1"/>
+<text x="554.5" y="206.0" font-size="11.5" fill="#39434f">table_cell</text>
+<rect x="534.5" y="217.0" width="13" height="10" rx="2" fill="#b08c1f" fill-opacity="0.30" stroke="#b08c1f" stroke-width="1"/>
+<text x="554.5" y="226.0" font-size="11.5" fill="#39434f">footnote</text>
+<rect x="534.5" y="237.0" width="13" height="10" rx="2" fill="#3d8a8f" fill-opacity="0.30" stroke="#3d8a8f" stroke-width="1"/>
+<text x="554.5" y="246.0" font-size="11.5" fill="#39434f">reference</text>
+<rect x="534.5" y="257.0" width="13" height="10" rx="2" fill="#eef1f5" stroke="#8d939c" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="554.5" y="266.0" font-size="11.5" fill="#39434f">furniture (2)</text>
+<text x="534.5" y="296.0" font-size="11.5" font-weight="700" fill="#39434f">Detected columns</text>
+<text x="534.5" y="313.0" font-size="11" font-family="Consolas, monospace" fill="#4a5664">col 1: #0-5 (6 blocks)</text>
+<text x="534.5" y="330.0" font-size="11" font-family="Consolas, monospace" fill="#4a5664">col 2: #6-10 (5 blocks)</text>
+<text x="534.5" y="355.0" font-size="10.5" fill="#6c7786">A correct 2-column read runs down col 1,</text>
+<text x="534.5" y="369.0" font-size="10.5" fill="#6c7786">then col 2 — never left-right zig-zag.</text>
+<text x="24" y="802" font-size="10" fill="#6c7786">generated by skill/scripts/render.py from the layout pass · page 1 of 2</text>
+</svg>
