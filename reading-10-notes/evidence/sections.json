@@ -1,0 +1,100 @@
+{
+ "sections": [
+  {
+   "section_id": "s01",
+   "path": [
+    "Front matter"
+   ],
+   "chunks": 1,
+   "tokens": 19,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s02",
+   "path": [
+    "Abstract"
+   ],
+   "chunks": 1,
+   "tokens": 113,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s03",
+   "path": [
+    "1 Introduction"
+   ],
+   "chunks": 1,
+   "tokens": 132,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s04",
+   "path": [
+    "2 Methods"
+   ],
+   "chunks": 1,
+   "tokens": 183,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s05",
+   "path": [
+    "3 Results"
+   ],
+   "chunks": 1,
+   "tokens": 197,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s06",
+   "path": [
+    "4 Discussion"
+   ],
+   "chunks": 1,
+   "tokens": 101,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s07",
+   "path": [
+    "5 Limitations"
+   ],
+   "chunks": 1,
+   "tokens": 105,
+   "pages": [
+    1,
+    1
+   ]
+  },
+  {
+   "section_id": "s08",
+   "path": [
+    "References"
+   ],
+   "chunks": 1,
+   "tokens": 25,
+   "pages": [
+    1,
+    2
+   ]
+  }
+ ]
+}
