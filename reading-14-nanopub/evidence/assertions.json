@@ -1,0 +1,1258 @@
+{
+ "claims": [
+  {
+   "claim_id": "a0001",
+   "claim": "Low-cost GNSS receivers drift with temperature, which limits their use in centimetre-level positioning.",
+   "subject": "Low-cost GNSS receivers drift with temperature",
+   "relation": "is_associated_with",
+   "object": "temperature, which limits their use in centimetre-level positioning",
+   "claim_type": "theoretical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0005",
+    "quote": "Low-cost GNSS receivers drift with temperature, which limits their use in centimetre-level positioning.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 103,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0001",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0005",
+     "block_id": "p0001_b006#f4",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "Abstract",
+     "role": "abstract",
+     "char_start": 0,
+     "char_end": 103,
+     "quote_sha256": "d01480f53054b330ab612a545d599255fc749313ce518501ef1ffccb90bdac04"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/8a8b31a9e201092b",
+    "np_hash": "8a8b31a9e201092bebeea7f630a72fa7169e0396be1b80f2a78fbafd87c96619",
+    "trusty_like": "RAiosxqeIBCSvr7qf2MKcvpxaeA5a-G4Dyp4-6_YfJZhk",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0002",
+   "claim": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "subject": "We evaluate 12 receivers across 3",
+   "relation": "decreases",
+   "object": "reduces horizontal drift from 4.7 m to 1.2 m",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0005",
+    "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+    "role": "direct",
+    "char_start": 104,
+    "char_end": 242,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0002",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0005",
+     "block_id": "p0001_b006#f4",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "Abstract",
+     "role": "abstract",
+     "char_start": 104,
+     "char_end": 242,
+     "quote_sha256": "e1a858cb849be158cb6dad502adca7dce9c07b6632d251601e994db5f9ecfb97"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/bbfab6f266ff9284",
+    "np_hash": "bbfab6f266ff92843d557a7944e038611497f30f6665494cc811738972fb833a",
+    "trusty_like": "RAu_q28mb_koQ9VXp5ROA4YRSX8w9mZUlMyBFziXL7gzo",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0003",
+   "claim": "The compensation uses only the receiver's own temperature sensor and a 24-hour warm-up prior, so it can run on the device without a network connection.",
+   "subject": "The compensation uses only the receiver's",
+   "relation": "is_associated_with",
+   "object": "The compensation uses only the receiver's own temperature sensor and a 24-hour warm-up prior, so it can run on the devic",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0006",
+    "quote": "The compensation uses only the receiver's own temperature sensor and a 24-hour warm-up prior, so it can run on the device without a network connection.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 151,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0003",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0006",
+     "block_id": "p0001_b007#f5",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "Abstract",
+     "role": "abstract",
+     "char_start": 0,
+     "char_end": 151,
+     "quote_sha256": "ada048e80c4898efb3c7ed06432a4f35adb44852da7082d24a678f72a7808144"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/fb7d699a934c8ec7",
+    "np_hash": "fb7d699a934c8ec7fe6409c18815e5644b2db949501e4c115bc85cc9243f74bf",
+    "trusty_like": "RA-31pmpNMjsf-ZAnBiBXlZEstuUlQHkwRW8hcySQ_dL8",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0004",
+   "claim": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "subject": "Consumer-grade receivers",
+   "relation": "causes",
+   "object": "attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0008",
+    "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 145,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0004",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0008",
+     "block_id": "p0001_b009#f7",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "1 Introduction",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 145,
+     "quote_sha256": "22bfd30784574fa54513e75c316aed123eb1ee52c1c609ea87ecebdfcc9569ff"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/97648409d9768c4f",
+    "np_hash": "97648409d9768c4f75b537e845738a245eb965ece1d85ee96a3962fd32912cfe",
+    "trusty_like": "RAl2SECdl2jE91tTfoRXOKJF65Zezh2F7pajli_TKRLP4",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0005",
+   "claim": "Earlier work reported drift of 3-6 m over a diurnal cycle, which is too large for cadastral surveys.",
+   "subject": "Earlier work reported drift of 3-6",
+   "relation": "is_associated_with",
+   "object": "is too large for cadastral surveys",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0008",
+    "quote": "Earlier work reported drift of 3-6 m over a diurnal cycle, which is too large for cadastral surveys.",
+    "role": "direct",
+    "char_start": 146,
+    "char_end": 246,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0005",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0008",
+     "block_id": "p0001_b009#f7",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "1 Introduction",
+     "role": "body",
+     "char_start": 146,
+     "char_end": 246,
+     "quote_sha256": "91f204e23902b3c8c1c9460e8d62f015e63424afb1d930619fd4e322a53ddfee"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/806549951540b42f",
+    "np_hash": "806549951540b42f6470c19e9eb07af3c7dc5ef2b4e4be2b9e9b3e62dba8ec6b",
+    "trusty_like": "RAgGVJlRVAtC9kcMGenrB688fcXvK05L4rnps-Ytuo7Gs",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0006",
+   "claim": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "subject": "We deployed 12 u-blox receivers at",
+   "relation": "is_associated_with",
+   "object": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0011",
+    "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 82,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0006",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0011",
+     "block_id": "p0001_b012#f10",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "2 Methods",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 82,
+     "quote_sha256": "de4f201a10a2d4a9c72a16e25d791bd8fb4d13bd19fa186f8104dc08b93f432c"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/fb763eb3da7fd297",
+    "np_hash": "fb763eb3da7fd297356201c2d4efe4d16c634ff4cf9ed968280faf5577d2074e",
+    "trusty_like": "RA-3Y-s9p_0pc1YgHC1O_k0WxjT_TPntloKA-vVXfSB04",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0007",
+   "claim": "Each receiver logged at 10 Hz for 18 months and recorded its internal temperature every 60 s.",
+   "subject": "Each receiver logged at 10 Hz",
+   "relation": "is_associated_with",
+   "object": "18 months and recorded its internal temperature every 60 s",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0011",
+    "quote": "Each receiver logged at 10 Hz for 18 months and recorded its internal temperature every 60 s.",
+    "role": "direct",
+    "char_start": 83,
+    "char_end": 176,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0007",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0011",
+     "block_id": "p0001_b012#f10",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "2 Methods",
+     "role": "body",
+     "char_start": 83,
+     "char_end": 176,
+     "quote_sha256": "9d1be0352076954caec0da8b2b43d927acddeab131f0520e2dcff8e40a223c51"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/8a44dc53a3545548",
+    "np_hash": "8a44dc53a3545548118cc5528793ce577dfeaa5a07e84dc71daec88f862dc684",
+    "trusty_like": "RAikTcU6NUVUgRjMVSh5POV33-qloH6E3HHa7Ij4YtxoQ",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0008",
+   "claim": "The model is applied as a correction to the reported position.",
+   "subject": "The model",
+   "relation": "is_associated_with",
+   "object": "applied as a correction to the reported position",
+   "claim_type": "theoretical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0013",
+    "quote": "The model is applied as a correction to the reported position.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 62,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0008",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0013",
+     "block_id": "p0001_b014#f12",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "2 Methods",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 62,
+     "quote_sha256": "f2f9aa9e1e98c983182e62cc2d469ea54fa0ba2b2607c75c08b957fa801785f2"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/0229c75ad8bca2fb",
+    "np_hash": "0229c75ad8bca2fb7aed0182f1f640d7fb122e1a608bf4173b5fad9aed7bbc48",
+    "trusty_like": "RAAinHWti8ovt67QGC8fZA1_sSLhpgi_QXO1-tmu17vEg",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0009",
+   "claim": "We evaluate residual drift as the 95th percentile of horizontal error over rolling 6-hour windows.",
+   "subject": "We evaluate residual drift as the",
+   "relation": "is_associated_with",
+   "object": "We evaluate residual drift as the 95th percentile of horizontal error over rolling 6-hour windows.",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0013",
+    "quote": "We evaluate residual drift as the 95th percentile of horizontal error over rolling 6-hour windows.",
+    "role": "direct",
+    "char_start": 63,
+    "char_end": 161,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0009",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0013",
+     "block_id": "p0001_b014#f12",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "2 Methods",
+     "role": "body",
+     "char_start": 63,
+     "char_end": 161,
+     "quote_sha256": "9145015d786f03ff496c004feff32e42994f8afe9d10988788e0858bdc142a4d"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/2d7f65f52fc082ab",
+    "np_hash": "2d7f65f52fc082abf08b4bf94b2af25eba25e4242c9407fe2d9dc9f444599cbf",
+    "trusty_like": "RALX9l9S_Agqvwi0v5SyryXrol5CQslAf-LZ3J9ERZnL8",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c001"
+  },
+  {
+   "claim_id": "a0010",
+   "claim": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "subject": "Across all 12 receivers, the 95th",
+   "relation": "decreases",
+   "object": "4.7 m to 1.2 m, a 74% reduction",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0016",
+    "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 93,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0010",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0016",
+     "block_id": "p0001_b017#f15",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 93,
+     "quote_sha256": "dcea4879c96b4f6150fd4e77655e06996f808dcc2c8c8a556c4cdba8c62a3f63"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/91be58357b39a527",
+    "np_hash": "91be58357b39a527421f4f2274bc5d471b6b00d998ddd3ce09019dae5df53875",
+    "trusty_like": "RAkb5YNXs5pSdCH08idLxdRxtrANmY3dPOCQGdrl31OHU",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0011",
+   "claim": "The improvement was consistent at the coastal site, where temperature swings reached 31 degrees.",
+   "subject": "The improvement",
+   "relation": "outperforms",
+   "object": "consistent at the coastal site, where temperature swings reached 31 degrees",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0016",
+    "quote": "The improvement was consistent at the coastal site, where temperature swings reached 31 degrees.",
+    "role": "direct",
+    "char_start": 94,
+    "char_end": 190,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0011",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0016",
+     "block_id": "p0001_b017#f15",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "body",
+     "char_start": 94,
+     "char_end": 190,
+     "quote_sha256": "99e9a31b7678e3d6000a79160400cca0ec6221b4487ccff6fcf9e9fe7719f0c7"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/4c10f6a4c3b5c04c",
+    "np_hash": "4c10f6a4c3b5c04c5c7445ed3a5cd7d8fd68959cde8b0f3f8e83bb4496ec65c9",
+    "trusty_like": "RATBD2pMO1wExcdEXtOlzX2P1olZzeiw8_joO7RJbsZck",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0012",
+   "claim": "The fitted thermal coefficient k ranged from 0.08 to 0.21 m per degree, and tau from 40 to 95 minutes.",
+   "subject": "The fitted thermal coefficient k ranged",
+   "relation": "is_associated_with",
+   "object": "0.08 to 0.21 m per degree, and tau from 40 to 95 minutes",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0017",
+    "quote": "The fitted thermal coefficient k ranged from 0.08 to 0.21 m per degree, and tau from 40 to 95 minutes.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 102,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0012",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0017",
+     "block_id": "p0001_b018#f16",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 102,
+     "quote_sha256": "a41d5db0c93244a2319cc43e3271e20f50e801e3a81cfef4aeef675da701b36e"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/7aa285eb61484906",
+    "np_hash": "7aa285eb61484906b53ebcd264eebb32742dec6d461951478daf2cb9ca882ea6",
+    "trusty_like": "RAeqKF62FISQa1PrzSZO67MnQt7G1GGVFHja8sucqILqY",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0013",
+   "claim": "Residual error correlated with wind speed (r = 0.42, p < 0.01) but not with satellite count.",
+   "subject": "Residual error correlated with wind speed",
+   "relation": "correlates_with",
+   "object": "wind speed (r = 0.42, p < 0.01) but not with satellite count",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0017",
+    "quote": "Residual error correlated with wind speed (r = 0.42, p < 0.01) but not with satellite count.",
+    "role": "direct",
+    "char_start": 103,
+    "char_end": 195,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0013",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0017",
+     "block_id": "p0001_b018#f16",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "body",
+     "char_start": 103,
+     "char_end": 195,
+     "quote_sha256": "0c14394b332fa4ea4e8901582d7513264e750aa223bc2c1766a5f9680657c052"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/11c31866d8bdf539",
+    "np_hash": "11c31866d8bdf539310d03ca644ed03e9563209c3a34af0fa1975900f5759163",
+    "trusty_like": "RAEcMYZti99TkxDQPKZE7QPpVjIJw6NK8PoZdZAPV1kWM",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0014",
+   "claim": "Per-site median drift before and after compensation.",
+   "subject": "Per-site median drift before and after",
+   "relation": "is_associated_with",
+   "object": "Per-site median drift before and after compensation.",
+   "claim_type": "theoretical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0022",
+    "quote": "Per-site median drift before and after compensation.",
+    "role": "direct",
+    "char_start": 9,
+    "char_end": 61,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0014",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0022",
+     "block_id": "p0001_b023#f21",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "caption",
+     "char_start": 9,
+     "char_end": 61,
+     "quote_sha256": "2b6e090da23d685e5188ab9b901c201bd0abba9d9c6adf72c619eeb4919a3340"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/8750010d4e6c32fa",
+    "np_hash": "8750010d4e6c32fa5fc51db3caa92d7ebc761ec596edb0133b88367053139ee6",
+    "trusty_like": "RAh1ABDU5sMvpfxR2zyqktfrx2HsWW7bATO4g2cFMTnuY",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0015",
+   "claim": "Table 1 summarises the per-site medians.",
+   "subject": "Table 1 summarises the per-site medians",
+   "relation": "increases",
+   "object": "Table 1 summarises the per-site medians.",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0022",
+    "quote": "Table 1 summarises the per-site medians.",
+    "role": "direct",
+    "char_start": 62,
+    "char_end": 102,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0015",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0022",
+     "block_id": "p0001_b023#f21",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "caption",
+     "char_start": 62,
+     "char_end": 102,
+     "quote_sha256": "3c94752be3dffe1431f7486800b3686514fd01c6314069d109b01e6126a1e774"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/e21cdfcfeb8565df",
+    "np_hash": "e21cdfcfeb8565df3767836c5e7a48d679d95374d3c771a81445aab72a884033",
+    "trusty_like": "RA4hzfz-uFZd83Z4NsXnpI1nnZU3TTx3GoFEWqtyqIQDM",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0016",
+   "claim": "The courtyard site improved least because its temperature range was only 9 degrees.",
+   "subject": "The courtyard site improved least because",
+   "relation": "causes",
+   "object": "only 9 degrees",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0022",
+    "quote": "The courtyard site improved least because its temperature range was only 9 degrees.",
+    "role": "direct",
+    "char_start": 103,
+    "char_end": 186,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0016",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0022",
+     "block_id": "p0001_b023#f21",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "3 Results",
+     "role": "caption",
+     "char_start": 103,
+     "char_end": 186,
+     "quote_sha256": "19f571bbe9fdde64c8474db7b25c31ea6995b52b79e33c7f1835f7ca76e5dc4f"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/3c532510b99ae1f2",
+    "np_hash": "3c532510b99ae1f2e6cd706b570cf870785e1e5231057dd224911abd403a9c2f",
+    "trusty_like": "RAPFMlELma4fLmzXBrVwz4cHheHlIxBX3SJJEavUA6nC8",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0017",
+   "claim": "The results suggest that most thermal drift is deterministic and can be modelled from a single on-board sensor.",
+   "subject": "The results",
+   "relation": "is_associated_with",
+   "object": "most thermal drift is deterministic and can be modelled from a single on-board sensor",
+   "claim_type": "theoretical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0024",
+    "quote": "The results suggest that most thermal drift is deterministic and can be modelled from a single on-board sensor.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 111,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0017",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0024",
+     "block_id": "p0001_b025#f23",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "4 Discussion",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 111,
+     "quote_sha256": "85e751d4acff9206d2ed5c89e283f3be0267f35b638abfe1e03c2971d588c308"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/c5a0758b38248801",
+    "np_hash": "c5a0758b38248801b59f018c59c93d0a3728b0d445ffd5dd5fa8425fd8e8adc0",
+    "trusty_like": "RAxaB1izgkiAG1nwGMWck9CjcosNRF_9XdX6hCX9jorcA",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0018",
+   "claim": "This matters for low-cost networks that cannot afford survey-grade hardware at every node.",
+   "subject": "This matters for low-cost networks that",
+   "relation": "is_associated_with",
+   "object": "low-cost networks that cannot afford survey-grade hardware at every node",
+   "claim_type": "theoretical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0024",
+    "quote": "This matters for low-cost networks that cannot afford survey-grade hardware at every node.",
+    "role": "direct",
+    "char_start": 112,
+    "char_end": 202,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0018",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0024",
+     "block_id": "p0001_b025#f23",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "4 Discussion",
+     "role": "body",
+     "char_start": 112,
+     "char_end": 202,
+     "quote_sha256": "391b38408ac4a88caec14cb2d551a0f6c9bea5c4e67b6bb64abc8bccd9208817"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/3e69ed5f5b02aa5b",
+    "np_hash": "3e69ed5f5b02aa5b058d4b7362523d0a738fad9ca7a211abf0e98d0e4d8a0e7d",
+    "trusty_like": "RAPmntX1sCqlsFjUtzYlI9CnOPrZynohGr8OmNDk2KDn0",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  },
+  {
+   "claim_id": "a0019",
+   "claim": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "subject": "Finally, the 24-hour warm-up requirement means",
+   "relation": "requires",
+   "object": "last less than a day",
+   "claim_type": "empirical",
+   "qualifiers": {
+    "condition": "as reported for the evaluated setup",
+    "population": "not reported"
+   },
+   "evidence": {
+    "unit_id": "u0028",
+    "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+    "role": "direct",
+    "char_start": 0,
+    "char_end": 116,
+    "verbatim": true
+   },
+   "confidence": 0.6,
+   "confidence_basis": "extracted offline by the fixture harness from the quoted sentence",
+   "uncertainty": [
+    "fixture harness output; not a model judgement"
+   ],
+   "provenance": {
+    "assertion_id": "a0019",
+    "source": {
+     "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+     "authors": [
+      "Alice Chen",
+      "Bob Li"
+     ],
+     "year": 2019,
+     "doi": null,
+     "file_name": "paper.pdf",
+     "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+     "source_uri": "file:///input/paper.pdf"
+    },
+    "locator": {
+     "unit_id": "u0028",
+     "block_id": "p0001_b029#f27",
+     "page": 1,
+     "pages": [
+      1
+     ],
+     "section": "5 Limitations",
+     "role": "body",
+     "char_start": 0,
+     "char_end": 116,
+     "quote_sha256": "61f09a5e819568f82eea26628c307be70c9c49724501e88727ff71831be7ce09"
+    },
+    "evidence_role": "direct",
+    "verbatim": true,
+    "run": {
+     "skill": "nanopub-claims"
+    }
+   },
+   "nanopub": {
+    "np_uri": "https://w3id.org/np/local/c11799379fb00b54",
+    "np_hash": "c11799379fb00b549f8b01065eec98c835e05a436b208e7e11ed7075c4a057e2",
+    "trusty_like": "RAwReZN5-wC1SfiwEGXuyYyDXgWkNrII5-Ee1wdcSgV-I",
+    "quads": 48,
+    "assertion_quads": 10
+   },
+   "chunk_id": "c002"
+  }
+ ]
+}
