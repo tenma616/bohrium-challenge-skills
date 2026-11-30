@@ -1,0 +1,74 @@
+# Entry point and runtime for the paper-notes-builder skill.
+entrypoint: SKILL.md
+
+runtime:
+  python: ">=3.10"
+  note: "pure-Python; no network access required at run time"
+
+optional_packages:
+  - name: pymupdf
+    why: PDF layout, headings, table grid and page rendering
+    fallback: pdftotext -bbox-layout via scripts/extract_basic.py
+  - name: rapidocr-onnxruntime
+    why: OCR for scanned pages (no text layer)
+    fallback: pages are reported as unreadable instead of guessed
+  - name: pillow
+    why: image decoding for OCR
+    fallback: scanned pages stay unreadable
+
+system_tools:
+  - name: pdftotext
+    optional: true
+    purpose: text fallback when pymupdf is unavailable
+  - name: pdftoppm
+    optional: true
+    purpose: page rendering fallback for OCR
+
+environment:
+  NOTES_INPUT: "/input"
+  NOTES_WORK: "/app/work"
+  NOTES_OUT: "/app/output"
+
+resources:
+  - path: SKILL.md
+    kind: instructions
+  - path: scripts/cli.py
+    kind: entrypoint
+  - path: scripts/sections.py
+  - path: scripts/notes.py
+  - path: scripts/prompts.py
+  - path: scripts/apply.py
+  - path: scripts/knowledge.py
+  - path: scripts/verify.py
+  - path: scripts/finalize.py
+  - path: scripts/readers.py
+  - path: scripts/extract.py
+  - path: scripts/extract_basic.py
+  - path: scripts/ocr.py
+  - path: scripts/tables.py
+  - path: scripts/layout.py
+  - path: scripts/formulas.py
+  - path: scripts/segment.py
+  - path: scripts/docmodel.py
+  - path: scripts/protect.py
+  - path: docs/
+    kind: documentation
+  - path: examples/
+    kind: examples
+
+limits:
+  files: 50
+  file_bytes: 512000
+  total_bytes: 2097152
+  symlinks: false
+  allowed_extensions: [.md, .py, .yaml, .yml, .json, .txt, .sh]
+
+degradation:
+  - when: pymupdf missing
+    then: use pdftotext -bbox-layout (scripts/extract_basic.py); anchors still resolve to blocks
+  - when: no text layer and no OCR backend
+    then: page marked unreadable, status partial, uncertainty records the page numbers
+  - when: OCR confidence below 0.60
+    then: page text_layer=ocr_low_confidence, notes must quote the section or be marked provisional
+  - when: section has no heading
+    then: content is grouped as Front matter / Part N instead of inventing titles
