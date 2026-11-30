@@ -1,0 +1,15 @@
+{
+  "case_id": "demo-en-to-zh",
+  "task": "Translate the paper into Simplified Chinese, keeping terminology consistent and every paragraph traceable to its source page.",
+  "output_contract": {
+    "fields": [
+      "translated_markdown",
+      "glossary",
+      "qa_report",
+      "uncertainty"
+    ]
+  },
+  "materials": [
+    "paper.md"
+  ]
+}
