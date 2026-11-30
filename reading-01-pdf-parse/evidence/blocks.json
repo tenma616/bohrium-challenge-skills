@@ -1,0 +1,418 @@
+[
+ {
+  "page": 1,
+  "block_id": "p0001_b002#f0",
+  "role": "heading",
+  "bbox": [
+   50.0,
+   61.0,
+   204.0,
+   77.8
+  ],
+  "reading_index": 0,
+  "section": [],
+  "text": "中英混排双栏文献 标题",
+  "text_sha256": "f805d6ee92561771c20d7255ba060573eb00d630615423be7a81226985f0dcc8",
+  "lines": 1,
+  "garbled": false,
+  "index": 0
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b003#f1",
+  "role": "body",
+  "bbox": [
+   50.0,
+   101.0,
+   212.0,
+   136.69
+  ],
+  "reading_index": 1,
+  "section": [],
+  "text": "Z01L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.",
+  "text_sha256": "a74153c70944fd95f9ff906e9b641e95321dd8dcdf8cd3c1966eadfee3260e63",
+  "lines": 3,
+  "garbled": false,
+  "index": 1
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b005#f3",
+  "role": "body",
+  "bbox": [
+   50.0,
+   181.0,
+   212.0,
+   216.69
+  ],
+  "reading_index": 2,
+  "section": [],
+  "text": "Z01L01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.",
+  "text_sha256": "64962cce89a758c53850be02a45fe3b9bb7b61637a24f0364f03ad3729f9b401",
+  "lines": 3,
+  "garbled": false,
+  "index": 2
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b007#f5",
+  "role": "body",
+  "bbox": [
+   50.0,
+   261.0,
+   212.0,
+   296.69
+  ],
+  "reading_index": 3,
+  "section": [],
+  "text": "Z01L02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.",
+  "text_sha256": "e99cc82c9e45f414690b7179fb9d4e49f06518289da8c8716b273026850c67a3",
+  "lines": 3,
+  "garbled": false,
+  "index": 3
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b009#f7",
+  "role": "body",
+  "bbox": [
+   50.0,
+   341.0,
+   212.0,
+   376.69
+  ],
+  "reading_index": 4,
+  "section": [],
+  "text": "Z01L03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.",
+  "text_sha256": "619520744ddfff97fe53e4ff339c8887ecbb969ce4ef5cdc64848163f1e5e777",
+  "lines": 3,
+  "garbled": false,
+  "index": 4
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b011#f9",
+  "role": "body",
+  "bbox": [
+   50.0,
+   421.0,
+   212.0,
+   456.69
+  ],
+  "reading_index": 5,
+  "section": [],
+  "text": "Z01L04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.",
+  "text_sha256": "008b9c5d68ae9659d0920b31d84667c84394b5471241aa2f8e074062a68ca4c5",
+  "lines": 3,
+  "garbled": false,
+  "index": 5
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b004#f2",
+  "role": "body",
+  "bbox": [
+   305.0,
+   141.0,
+   467.0,
+   176.69
+  ],
+  "reading_index": 6,
+  "section": [],
+  "text": "Z01R00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.",
+  "text_sha256": "c71cac61a0dac8476a2c759b8c01f15fc3c57939964db587218f666c791ccf60",
+  "lines": 3,
+  "garbled": false,
+  "index": 6
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b006#f4",
+  "role": "body",
+  "bbox": [
+   305.0,
+   221.0,
+   467.0,
+   256.69
+  ],
+  "reading_index": 7,
+  "section": [],
+  "text": "Z01R01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.",
+  "text_sha256": "14d9e36baba19dc9dd6d03fb7a17fd0288ab41054dfd5d2338d2291ecbd6ab73",
+  "lines": 3,
+  "garbled": false,
+  "index": 7
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b008#f6",
+  "role": "body",
+  "bbox": [
+   305.0,
+   301.0,
+   467.0,
+   336.69
+  ],
+  "reading_index": 8,
+  "section": [],
+  "text": "Z01R02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.",
+  "text_sha256": "170fcdd28e978ef98cf6a37e553ee6f130779be0dab9c3bf5218cdbccf7a0f28",
+  "lines": 3,
+  "garbled": false,
+  "index": 8
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b010#f8",
+  "role": "body",
+  "bbox": [
+   305.0,
+   381.0,
+   467.0,
+   416.69
+  ],
+  "reading_index": 9,
+  "section": [],
+  "text": "Z01R03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.",
+  "text_sha256": "aae43714150f42e33f2e7f8424d9d62b61bc58782b4e12ba721d076b97067740",
+  "lines": 3,
+  "garbled": false,
+  "index": 9
+ },
+ {
+  "page": 1,
+  "block_id": "p0001_b012#f10",
+  "role": "body",
+  "bbox": [
+   305.0,
+   461.0,
+   467.0,
+   496.69
+  ],
+  "reading_index": 10,
+  "section": [],
+  "text": "Z01R04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.",
+  "text_sha256": "da518006d3bc3cb8cc4c4887f45a5c7d27eb4d9f45050955ee4e0dd9e23a6e64",
+  "lines": 3,
+  "garbled": false,
+  "index": 10
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b002#f0",
+  "role": "heading",
+  "bbox": [
+   50.0,
+   61.0,
+   204.0,
+   77.8
+  ],
+  "reading_index": 0,
+  "section": [],
+  "text": "中英混排双栏文献 标题",
+  "text_sha256": "f805d6ee92561771c20d7255ba060573eb00d630615423be7a81226985f0dcc8",
+  "lines": 1,
+  "garbled": false,
+  "index": 11
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b003#f1",
+  "role": "body",
+  "bbox": [
+   50.0,
+   101.0,
+   212.0,
+   136.69
+  ],
+  "reading_index": 1,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.",
+  "text_sha256": "9ee589ed527bc1e75b3171638b657a5f71ccc8f55ef05b6833be8f3db726ad08",
+  "lines": 3,
+  "garbled": false,
+  "index": 12
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b005#f3",
+  "role": "body",
+  "bbox": [
+   50.0,
+   181.0,
+   212.0,
+   216.69
+  ],
+  "reading_index": 2,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02L01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.",
+  "text_sha256": "0eed63e140e1542d9f6cb4cf9b530dbba9d179bbdd62626844bd604245af852e",
+  "lines": 3,
+  "garbled": false,
+  "index": 13
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b007#f5",
+  "role": "body",
+  "bbox": [
+   50.0,
+   261.0,
+   212.0,
+   296.69
+  ],
+  "reading_index": 3,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02L02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.",
+  "text_sha256": "63b99966a50b006167cdf533af6ce83e782c6a11cf4f3ba29ef3f051d85040f5",
+  "lines": 3,
+  "garbled": false,
+  "index": 14
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b009#f7",
+  "role": "body",
+  "bbox": [
+   50.0,
+   341.0,
+   212.0,
+   376.69
+  ],
+  "reading_index": 4,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02L03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.",
+  "text_sha256": "39fef0fe7b0b1fde045a7ce5b6cd618b090520219d0c35ba56138aa3b1dfc0d9",
+  "lines": 3,
+  "garbled": false,
+  "index": 15
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b011#f9",
+  "role": "body",
+  "bbox": [
+   50.0,
+   421.0,
+   212.0,
+   456.69
+  ],
+  "reading_index": 5,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02L04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.",
+  "text_sha256": "04fb9a6d526b064fb9555ebef4191647638c59ffc6e0d54895b076a445410596",
+  "lines": 3,
+  "garbled": false,
+  "index": 16
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b004#f2",
+  "role": "body",
+  "bbox": [
+   305.0,
+   141.0,
+   467.0,
+   176.69
+  ],
+  "reading_index": 6,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02R00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.",
+  "text_sha256": "8f941fea9d8af56fa46b3925db5ede0c7278fc69244765d06965e728cdb42440",
+  "lines": 3,
+  "garbled": false,
+  "index": 17
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b006#f4",
+  "role": "body",
+  "bbox": [
+   305.0,
+   221.0,
+   467.0,
+   256.69
+  ],
+  "reading_index": 7,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02R01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.",
+  "text_sha256": "4376d5f3973870305a6c94878885f1a7ef27ed996de59a931401a8148eae68ae",
+  "lines": 3,
+  "garbled": false,
+  "index": 18
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b008#f6",
+  "role": "body",
+  "bbox": [
+   305.0,
+   301.0,
+   467.0,
+   336.69
+  ],
+  "reading_index": 8,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02R02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.",
+  "text_sha256": "8cc8df20758069b115598be93b6961c150dcc738fcd73e05316ece6abd26ef88",
+  "lines": 3,
+  "garbled": false,
+  "index": 19
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b010#f8",
+  "role": "body",
+  "bbox": [
+   305.0,
+   381.0,
+   467.0,
+   416.69
+  ],
+  "reading_index": 9,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02R03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.",
+  "text_sha256": "8067a02ffb1123684062a45d8c66b0de81ca242f9529b69283dc67faa116d8ef",
+  "lines": 3,
+  "garbled": false,
+  "index": 20
+ },
+ {
+  "page": 2,
+  "block_id": "p0002_b012#f10",
+  "role": "body",
+  "bbox": [
+   305.0,
+   461.0,
+   467.0,
+   496.69
+  ],
+  "reading_index": 10,
+  "section": [
+   "中英混排双栏文献 标题"
+  ],
+  "text": "Z02R04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.",
+  "text_sha256": "998c07069aa5070419a0d75336ccc55e19995474ecc281bdf2f7a40d494a3051",
+  "lines": 3,
+  "garbled": false,
+  "index": 21
+ }
+]
