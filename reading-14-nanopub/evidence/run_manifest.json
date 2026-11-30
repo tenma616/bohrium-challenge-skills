@@ -1,0 +1,64 @@
+{
+ "skill": "nanopub-claims",
+ "skill_version": "1.1.0",
+ "generated_at": "2026-11-29T10:24:33Z",
+ "started_at": "2026-11-29T10:24:30Z",
+ "finished_at": "2026-11-29T10:24:33Z",
+ "document": {
+  "file_name": "paper.pdf",
+  "file_sha256": "c3069f92b57478519eca24c483f7df4a889fee3b2d6ebe21c2858d445355c9fe",
+  "pages": 2,
+  "language": "en"
+ },
+ "budget": {
+  "model_requests_used": 2,
+  "model_requests_limit": 64,
+  "chunks": 2
+ },
+ "counts": {
+  "claims": 19,
+  "quads": 912,
+  "nanopublications": 19
+ },
+ "qa": {
+  "claims": 19,
+  "verified_evidence": 19,
+  "evidence_verbatim_rate": 1.0,
+  "atomicity_rate": 1.0,
+  "coverage": 1.0,
+  "candidate_units": 10,
+  "covered_units": 10,
+  "issues": 1,
+  "by_severity": {
+   "medium": 1
+  },
+  "by_kind": {
+   "compound_assertion": 1
+  },
+  "score": 0.982,
+  "threshold": 0.8,
+  "passed": true
+ },
+ "nanopub_ids": [
+  "https://w3id.org/np/local/8a8b31a9e201092b",
+  "https://w3id.org/np/local/bbfab6f266ff9284",
+  "https://w3id.org/np/local/fb7d699a934c8ec7",
+  "https://w3id.org/np/local/97648409d9768c4f",
+  "https://w3id.org/np/local/806549951540b42f",
+  "https://w3id.org/np/local/fb763eb3da7fd297",
+  "https://w3id.org/np/local/8a44dc53a3545548",
+  "https://w3id.org/np/local/0229c75ad8bca2fb",
+  "https://w3id.org/np/local/2d7f65f52fc082ab",
+  "https://w3id.org/np/local/91be58357b39a527",
+  "https://w3id.org/np/local/4c10f6a4c3b5c04c",
+  "https://w3id.org/np/local/7aa285eb61484906",
+  "https://w3id.org/np/local/11c31866d8bdf539",
+  "https://w3id.org/np/local/8750010d4e6c32fa",
+  "https://w3id.org/np/local/e21cdfcfeb8565df",
+  "https://w3id.org/np/local/3c532510b99ae1f2",
+  "https://w3id.org/np/local/c5a0758b38248801",
+  "https://w3id.org/np/local/3e69ed5f5b02aa5b",
+  "https://w3id.org/np/local/c11799379fb00b54"
+ ],
+ "notes": []
+}
