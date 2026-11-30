@@ -1,0 +1,73 @@
+entrypoint: SKILL.md
+skill_name: paper-translator
+runtime: python3 (>=3.9), standard library only for the deterministic path
+optional_packages:
+  - name: pymupdf
+    used_for: PDF parsing, page rendering for OCR, table geometry
+    fallback: pdftotext -bbox-layout (extract_basic.py)
+  - name: rapidocr-onnxruntime
+    used_for: OCR of image-only pages (no text layer)
+    fallback: pytesseract if installed, otherwise pages are marked unreadable
+  - name: pillow
+    used_for: image handling inside the OCR path
+    fallback: not required when pages have a text layer
+system_tools:
+  - name: pdftotext
+    used_for: fallback PDF text extraction with bounding boxes
+  - name: pdftoppm
+    used_for: fallback page rendering when PyMuPDF is unavailable
+degradation:
+  - condition: PyMuPDF missing but pdftotext present
+    behaviour: parse via extract_basic.py; layout/segmentation/QA unchanged
+  - condition: no PDF engine at all
+    behaviour: status failed with reason no_pdf_engine, no invented text
+  - condition: scanned page and no OCR engine
+    behaviour: page marked unreadable, listed in document.md, status partial
+  - condition: OCR confidence below 0.60
+    behaviour: text_layer=ocr_low_confidence plus an uncertainty entry per page
+resources:
+  - path: scripts/cli.py
+    role: command line entry point (probe, prepare, terms, lock, next, apply, check, finalize, all)
+  - path: scripts/readers.py
+    role: document readers for pdf, docx, md, txt
+  - path: scripts/segment.py
+    role: unit segmentation with cross-page and cross-column merging
+  - path: scripts/protect.py
+    role: placeholder protection, restoration, multiset audit
+  - path: scripts/terms.py
+    role: glossary candidates, locking, violation checks
+  - path: scripts/chunks.py
+    role: chunking, masked prompts, answer parsing
+  - path: scripts/apply.py
+    role: restore answers and record per-unit issues
+  - path: scripts/qa.py
+    role: whole document gate and score
+  - path: scripts/finalize.py
+    role: result.json, document.md, qa_report.json, units.json
+  - path: docs/01-approach.md
+    role: method and design decisions
+  - path: docs/02-usage.md
+    role: command reference and environment variables
+  - path: docs/03-contract.md
+    role: output fields, anchors, status semantics
+  - path: docs/04-benchmark.md
+    role: measured coverage, verification recall, budget
+  - path: docs/05-limitations.md
+    role: what this skill deliberately does not do
+limits:
+  max_units_per_chunk: 8
+  max_source_tokens_per_chunk: 900
+  max_text_files: 50
+  max_file_bytes: 500000
+  max_total_bytes: 2000000
+  symlinks_allowed: false
+environment_variables:
+  - name: TRANSLATE_INPUT
+    default: /input
+  - name: TRANSLATE_WORK
+    default: /app/work
+  - name: TRANSLATE_OUT
+    default: /app/output
+  - name: PDF_PARSE_RENDER_DPI
+    default: "200"
+    used_for: page rendering DPI before OCR (boxes are rescaled back to PDF points)
