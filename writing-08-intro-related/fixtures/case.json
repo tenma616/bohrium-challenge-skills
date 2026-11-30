@@ -1,0 +1,15 @@
+{
+  "case_id": "demo-intro-lowcost-gnss",
+  "language": "en",
+  "output_contract": {
+    "fields": [
+      "introduction",
+      "related_work",
+      "gap",
+      "contributions",
+      "references",
+      "evidence",
+      "uncertainty"
+    ]
+  }
+}
