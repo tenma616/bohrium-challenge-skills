@@ -1,0 +1,106 @@
+@article{smith2019kalman,
+  author = {Smith, John A. and Kim, Hana},
+  title = {Thermal drift correction for low-cost {GNSS} receivers with an adaptive Kalman filter},
+  journal = {Journal of Navigation},
+  year = {2019}, volume = {72}, number = {3}, pages = {611--628},
+  doi = {10.1017/S0373463318000912},
+  keywords = {GNSS; thermal drift; Kalman filter},
+  abstract = {We correct thermal drift with an adaptive Kalman filter. The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath.}
+}
+@article{kumar2020convex,
+  author = {Kumar, Ravi and Okafor, Ada},
+  title = {A convex formulation for temperature-induced bias in satellite positioning},
+  journal = {GPS Solutions},
+  year = {2020}, volume = {24}, number = {2}, pages = {44--59},
+  doi = {10.1007/s10291-020-0944-x},
+  keywords = {GNSS; convex optimization; temperature bias},
+  abstract = {We cast temperature bias as a convex program. The approach is limited to low-cost receivers with a single frequency; latency stays above 200 ms per epoch.}
+}
+@article{brown2018thermal,
+  author = {Brown, Emily},
+  title = {A physical model of antenna phase-centre drift with temperature},
+  journal = {Measurement Science and Technology},
+  year = {2018}, volume = {29}, number = {9}, pages = {095011},
+  doi = {10.1088/1361-6501/aad3f1},
+  keywords = {antenna; phase centre; thermal model},
+  abstract = {We derive a physical model of phase-centre drift from material expansion. The model assumes a stable mounting and cannot represent field installations.}
+}
+@article{wang2021deep,
+  author = {Wang, Lei and Chen, Yu},
+  title = {Deep sequence models for {GNSS} drift compensation},
+  journal = {IEEE Transactions on Instrumentation and Measurement},
+  year = {2021}, volume = {70}, pages = {1--12},
+  doi = {10.1109/TIM.2021.3051234},
+  keywords = {deep learning; transformer; GNSS},
+  abstract = {A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset.}
+}
+@article{liu2022lstm,
+  author = {Liu, Mei and Park, Jin},
+  title = {Recurrent networks for thermal bias under multipath},
+  journal = {Navigation},
+  year = {2022}, volume = {69}, number = {4}, pages = {655--670},
+  doi = {10.1002/navi.451},
+  keywords = {LSTM; multipath; GNSS},
+  abstract = {An LSTM is trained on urban traces. Error degrades by 8 percent under multipath, because the training signal does not separate thermal and multipath effects.}
+}
+@inproceedings{chen2020dataset,
+  author = {Chen, Yu and Novak, Petra},
+  title = {OpenTherm: a public dataset for thermal drift in handheld receivers},
+  booktitle = {Proceedings of the International Technical Meeting of the Institute of Navigation},
+  year = {2020}, pages = {1120--1133},
+  doi = {10.33012/2020.17201},
+  keywords = {dataset; benchmark; handheld},
+  abstract = {We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model.}
+}
+@inproceedings{zhao2021benchmark,
+  author = {Zhao, Qian and Meyer, Lukas},
+  title = {A benchmark for drift compensation across receiver classes},
+  booktitle = {Proceedings of the International Technical Meeting of the Institute of Navigation},
+  year = {2021}, pages = {88--101},
+  doi = {10.33012/2021.17455},
+  keywords = {benchmark; evaluation; receivers},
+  abstract = {We propose a benchmark with five receiver classes and three metrics. The benchmark does not include low-cost modules below fifty dollars.}
+}
+@article{gao2019embedded,
+  author = {Gao, Wei and Rossi, Marco},
+  title = {An embedded compensation unit for low-cost {GNSS} modules},
+  journal = {Sensors},
+  year = {2019}, volume = {19}, number = {14}, pages = {3172},
+  doi = {10.3390/s19143172},
+  keywords = {embedded; low-cost; hardware},
+  abstract = {We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes.}
+}
+@inproceedings{miller2022field,
+  author = {Miller, Sarah},
+  title = {Field trial of thermal compensation on a surveying fleet},
+  booktitle = {Proceedings of the Institute of Navigation GNSS+},
+  year = {2022}, pages = {402--415},
+  doi = {10.33012/2022.18110},
+  keywords = {field trial; surveying; deployment},
+  abstract = {A fleet trial over 18 months shows stable improvement. The trial requires a calibration run per device and does not generalise to uncalibrated units.}
+}
+@article{zhang2018review,
+  author = {Zhang, Hui},
+  title = {A review of temperature effects in {GNSS} positioning},
+  journal = {Survey Review},
+  year = {2018}, volume = {50}, number = {362}, pages = {401--416},
+  doi = {10.1080/00396265.2017.1300001},
+  keywords = {review; temperature; GNSS},
+  abstract = {We survey temperature effects and mitigation methods. The review notes that comparisons across papers use incompatible metrics.}
+}
+@article{ito2023bounds,
+  author = {Ito, Kenji},
+  title = {Error bounds for temperature-compensated positioning},
+  journal = {IEEE Transactions on Aerospace and Electronic Systems},
+  year = {2023}, volume = {59}, number = {2}, pages = {1201--1214},
+  doi = {10.1109/TAES.2022.3200123},
+  keywords = {theory; bounds; error analysis},
+  abstract = {We prove a bound on residual bias after compensation. The bound assumes ideal temperature sensing and cannot be evaluated from field data alone.}
+}
+@misc{lee2017note,
+  author = {Lee, An},
+  title = {A note on receiver warm-up and drift},
+  year = {2017}, url = {https://example.org/lee2017},
+  keywords = {note; warm-up},
+  abstract = {We observe that drift stabilises after a 24-hour warm-up in a chamber.}
+}
