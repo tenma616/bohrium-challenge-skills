@@ -1,0 +1,47 @@
+{
+ "main": "main.tex",
+ "engines_found": [
+  {
+   "name": "tectonic",
+   "path": "D:\\DSH-work\\playground\\tools\\tectonic\\tectonic.EXE",
+   "version": "tectonic 0.15.0Tectonic 0.15.0"
+  }
+ ],
+ "engine": {
+  "name": "tectonic",
+  "path": "D:\\DSH-work\\playground\\tools\\tectonic\\tectonic.EXE",
+  "version": "tectonic 0.15.0Tectonic 0.15.0"
+ },
+ "available": true,
+ "compile_not_verified": false,
+ "commands": [
+  "tectonic --keep-logs main.tex"
+ ],
+ "rounds": [
+  {
+   "cmd": "tectonic --keep-logs main.tex",
+   "exit": 0,
+   "seconds": 75.1,
+   "stdout_tail": "note: downloading intcalc.sty\nnote: downloading etexcmds.sty\nnote: downloading puenc.def\nnote: downloading url.sty\nnote: downloading pzdr.tfm\nnote: downloading bitset.sty\nnote: downloading bigintcalc.sty\nnote: downloading hxetex.def\nnote: downloading stringenc.sty\nnote: downloading rerunfilecheck.sty\nnote: downloading uniquecounter.sty\nnote: downloading cleveref.sty\nnote: downloading natbib.sty\nnote: downloading nameref.sty\nnote: downloading refcount.sty\nnote: downloading gettitlestring.sty\nnote: downloading lmroman17-regular.otf\nnote: downloading lmroman12-regular.otf\nnote: downloading cmr12.tfm\nnote: downloading cmr8.tfm\nnote: downloading cmr6.tfm\nnote: downloading cmmi12.tfm\nnote: downloading cmmi8.tfm\nnote: downloading cmmi6.tfm\nnote: downloading cmsy8.tfm\nnote: downloading cmsy6.tfm\nnote: downloading lmroman10-bold.otf\nnote: downloading lmroman12-bold.otf\nnote: Running BibTeX on main.aux ...\nnote: downloading plainnat.bst\nnote: Rerunning TeX because bibtex was run ...\nnote: downloading lmroman10-italic.otf\nnote: Rerunning TeX because \"main.bbl\" changed ...\nnote: Rerunning TeX because \"main.bbl\" changed ...\nnote: Rerunning TeX because \"main.bbl\" changed ...\nnote: Rerunning TeX because \"main.bbl\" changed ...\nnote: Rerunning TeX because \"main.bbl\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `main.blg` (188 B)\nnote: Writing `main.log` (10.51 KiB)\nnote: Writing `main.pdf` (19.84 KiB)\nnote: Skipped writing 3 intermediate files (use --keep-intermediates to keep them)\n",
+   "stderr_tail": "Fontconfig error: Cannot load default config file: No such file: (null)\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: internal consistency problem when checking if main.bbl changed\nwarning: TeX rerun seems needed, but stopping at 6 passes\n",
+   "round": 1,
+   "log_errors": 0,
+   "log_excerpt": "kage hyperref Info: Link coloring OFF on input line 13.\n(nameref.sty\nPackage: nameref 2021-04-02 v2.47 Cross-referencing by name of section\n (refcount.sty\nPackage: refcount 2019/12/15 v3.6 Data extraction from label references (HO)\n) (gettitlestring.sty\nPackage: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)\n)\n\\c@section@level=\\count282\n)\nLaTeX Info: Redefining \\ref on input line 13.\nLaTeX Info: Redefining \\pageref on input line 13.\nLaTeX Info: Redefining \\nameref on input line 13.\n (main.out) (main.out)\n\\@outlinefile=\\write3\n\\openout3 = `main.out'.\n\nLaTeX Font Info:    External font `cmex10' loaded for size\n(Font)              <12> on input line 15.\nLaTeX Font Info:    External font `cmex10' loaded for size\n(Font)              <8> on input line 15.\nLaTeX Font Info:    External font `cmex10' loaded for size\n(Font)              <6> on input line 15.\nLaTeX Font Info:    External font `cmex10' loaded for size\n(Font)              <10.95> on input line 24.\n\n(main.bbl) [1\n\n] (main.aux)\nPackage rerunfilecheck Info: File `main.out' has not changed.\n(rerunfilecheck)             Checksum: 9814C2D956916ADB9290ECA4E25C967A;103.\n )\nOutput written on main.xdv (1 page, 6012 bytes).\n"
+  }
+ ],
+ "pdf": {
+  "path": "D:\\DSH-work\\playground\\product-arena-07-865de7e4\\tmp\\wtex\\fixed\\src\\main.pdf",
+  "bytes": 20320,
+  "pages": 1
+ },
+ "converged": true,
+ "first_error": null,
+ "log": {
+  "undefined_references": [],
+  "undefined_citations": [],
+  "missing_files": [],
+  "overfull": [],
+  "errors": 0
+ },
+ "notes": []
+}
