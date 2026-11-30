@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "source_lang": "en",
+    "target_lang": "zh",
+    "created": "2026-11-28T01:18:36+00:00",
+    "policy": "locked terms must be used verbatim"
+  },
+  "terms": [
+    {
+      "source": "thin-film lithium niobate",
+      "target": "薄膜铌酸锂",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    },
+    {
+      "source": "electro-optic modulator",
+      "target": "电光调制器",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    },
+    {
+      "source": "insertion loss",
+      "target": "插入损耗",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    },
+    {
+      "source": "half-wave voltage",
+      "target": "半波电压",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    },
+    {
+      "source": "extinction ratio",
+      "target": "消光比",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    },
+    {
+      "source": "propagation loss",
+      "target": "传输损耗",
+      "kind": "term",
+      "locked_at": "2026-11-28T01:18:36+00:00",
+      "variants": [],
+      "evidence": [
+        "u0003"
+      ],
+      "note": ""
+    }
+  ]
+}
