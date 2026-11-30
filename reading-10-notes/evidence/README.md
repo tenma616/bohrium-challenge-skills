@@ -1,0 +1,1 @@
+Binary and log evidence was converted to text: the platform precheck accepts only text resources.
