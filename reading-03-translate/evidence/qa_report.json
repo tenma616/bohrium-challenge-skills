@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "units": 9,
+    "translated": 9,
+    "missing": 0,
+    "empty": 0,
+    "issues": 3,
+    "by_severity": {
+      "high": 0,
+      "medium": 0,
+      "low": 3
+    },
+    "by_kind": {
+      "placeholder_order": 3
+    },
+    "placeholders": {
+      "placeholders_expected": 22,
+      "placeholders_missing": 0,
+      "placeholders_extra": 0
+    },
+    "glossary_violations": 0,
+    "glossary_terms": 6,
+    "score": 0.956
+  },
+  "issues": [
+    {
+      "unit_id": "u0003",
+      "kind": "placeholder_order",
+      "severity": "low",
+      "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ got ⟦N2⟧ ⟦N1⟧ ⟦N3⟧ ⟦N4⟧"
+    },
+    {
+      "unit_id": "u0007",
+      "kind": "placeholder_order",
+      "severity": "low",
+      "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N5⟧ ⟦N6⟧ ⟦N7⟧ ⟦N8⟧ ⟦C1⟧ got ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N6⟧ ⟦N5⟧ ⟦N8⟧ ⟦N7⟧ ⟦C1⟧"
+    },
+    {
+      "unit_id": "u0009",
+      "kind": "placeholder_order",
+      "severity": "low",
+      "detail": "expected ⟦N1⟧ ⟦N2⟧ got ⟦N2⟧ ⟦N1⟧"
+    }
+  ]
+}
