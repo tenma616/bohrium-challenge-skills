@@ -1,0 +1,28 @@
+{
+ "main": "main.tex",
+ "engines_found": [],
+ "engine": null,
+ "available": false,
+ "compile_not_verified": true,
+ "commands": [
+  "xelatex -interaction=nonstopmode -file-line-error main.tex",
+  "bibtex main",
+  "xelatex -interaction=nonstopmode -file-line-error main.tex",
+  "xelatex -interaction=nonstopmode -file-line-error main.tex"
+ ],
+ "rounds": [],
+ "pdf": null,
+ "converged": false,
+ "first_error": null,
+ "log": {
+  "undefined_references": [],
+  "undefined_citations": [],
+  "missing_files": [],
+  "overfull": [],
+  "errors": 0
+ },
+ "notes": [
+  "No TeX engine on this machine (latexmk/tectonic/xelatex/lualatex/pdflatex all missing). Sources are statically checked and left ready to compile; nothing here claims a PDF was built."
+ ],
+ "expected_rounds": 4
+}
