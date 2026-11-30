@@ -1,0 +1,13 @@
+{
+  "case_id": "example-paper-notes",
+  "output_contract": {
+    "fields": [
+      {"name": "notes", "description": "structured reading notes, one block per section, every claim anchored to [page section | block]"},
+      {"name": "card", "description": "paper card: research question, data, methods, findings, limitations, conclusions"},
+      {"name": "knowledge", "description": "deduplicated knowledge points with kind and evidence"},
+      {"name": "qa_report", "description": "coverage, anchor validity, issues and score"},
+      {"name": "uncertainty", "description": "explicit reasons the notes may be incomplete"}
+    ]
+  },
+  "materials": ["paper.pdf"]
+}
