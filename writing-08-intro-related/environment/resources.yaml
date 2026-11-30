@@ -1,0 +1,88 @@
+name: intro-related-work
+version: 1.0.0
+entrypoint: python3 scripts/cli.py all --input /input --work /app/work --out /app/output
+language: en, zh
+summary: >
+  Drafts the introduction and the related-work section of a paper from the paper itself and
+  an exported reference library, with every sentence traceable to a record, a figure, a table
+  or a results item.
+
+inputs:
+  - path: /input/case.json
+    required: true
+    note: case_id and output_contract
+  - path: /input/paper.json
+    required: false
+    note: title, abstract, sections, figure/table captions, limitations; paper.md also accepted
+  - path: /input/library.bib
+    required: false
+    note: BibTeX; .ris, .csl.json and plain GB/T text are also accepted
+
+outputs:
+  - result.json
+  - draft.md
+  - self_report.md
+  - references.bib
+  - evidence_index.md
+  - gaps.json
+  - matrix.json
+  - matrix_svg.svg
+  - gap_svg.svg
+  - contribution_svg.svg
+  - coverage_svg.svg
+
+environment:
+  INTRO_INPUT: /input
+  INTRO_WORK: /app/work
+  INTRO_OUT: /app/output
+  INTRO_STYLE: gbt7714
+  INTRO_THRESHOLD: "0.8"
+
+resources:
+  - scripts/cli.py
+  - scripts/materials.py
+  - scripts/matrix.py
+  - scripts/gaps.py
+  - scripts/contributions.py
+  - scripts/compose.py
+  - scripts/check.py
+  - scripts/figures.py
+  - scripts/export.py
+  - scripts/report.py
+  - scripts/library.py
+  - scripts/styles.py
+  - docs/00-overview.md
+  - docs/01-method.md
+  - docs/02-usage.md
+  - docs/03-contract.md
+  - docs/04-benchmark.md
+  - docs/05-limitations.md
+  - docs/06-evidence-index.md
+  - docs/07-reviewer-guide.md
+  - examples/example-input.md
+  - examples/example-output.md
+  - examples/minimal_call.md
+
+runtime:
+  python: ">=3.10"
+  packages: []
+  network: false
+  model_requests: 0
+
+limits:
+  files: 50
+  file_bytes: 512000
+  total_bytes: 2097152
+  symlinks: forbidden
+
+degradation:
+  - condition: paper material missing
+    behaviour: exit 3 with {"error": "no_paper_material"}; no draft is invented
+  - condition: library missing or unparsable
+    behaviour: exit 3 with {"error": "empty_library"}
+  - condition: a record lacks a venue or year
+    behaviour: rendered as-is and reported in checks (low severity), never silently corrected
+  - condition: a contribution has no figure, table or results item
+    behaviour: kept with status section_only or author_judgment, printed in the draft and in result.json
+  - condition: checks fail
+    behaviour: exit 2; the draft and the failing issues are still written so a caller can inspect them
