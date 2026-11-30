@@ -1,0 +1,66 @@
+# Resource entry point for the nanopub-claims skill.
+# Nothing here is fetched at run time; the list describes what the skill uses.
+
+name: nanopub-claims
+version: "1.1.0"
+entrypoint:
+  command: python3 scripts/cli.py all --input /input --work /app/work --out /app/output
+  type: cli
+  interpreter: python3
+  requires: ["python>=3.11"]
+
+runtime:
+  python: "3.11+ (3.12 tested)"
+  stdlib_only_for: ["triG/n-quads writer and parser", "claim verification", "candidate selection", "export", "SVG figures (nanopub.svg, claims.svg)"]
+  optional_packages:
+    - name: pymupdf
+      used_for: "layout-preserving PDF text, tables, page rendering"
+      fallback: "pdftotext -bbox-layout via scripts/extract_basic.py, or DOCX/markdown/text readers"
+    - name: rapidocr-onnxruntime
+      used_for: "OCR for image-only pages"
+      fallback: "tesseract via pytesseract if installed; otherwise pages are reported as text_layer=absent"
+    - name: pillow
+      used_for: "image handling for the OCR path"
+      fallback: "none needed without OCR"
+  system_tools:
+    - name: pdftotext
+      optional: true
+      used_for: "fallback text extraction with word bounding boxes"
+    - name: pdftoppm
+      optional: true
+      used_for: "fallback page rendering for OCR"
+
+environment:
+  NP_INPUT: {default: /input, description: "case.json + paper.pdf/task.md"}
+  NP_WORK: {default: /app/work, description: "intermediate state; a run resumes from here"}
+  NP_OUT: {default: /app/output, description: "final artefacts"}
+  PDF_PARSE_RENDER_DPI: {default: 200, description: "OCR render resolution"}
+  SKILL_STRICT_EXIT: {default: unset, description: "1 restores strict exit codes (2/3/4) instead of demoting them to 0 once result.json exists"}
+
+commands:
+  - probe
+  - prepare
+  - next
+  - apply
+  - check
+  - export
+  - "all (prepare + apply answers + export)"
+
+limits:
+  skill_text_files: "<=50"
+  skill_file_bytes: "<=500KB each, <=2MB total"
+  symlinks: "not used"
+  model_requests_per_case: 64
+  wall_clock_seconds: 900
+
+degradation:
+  - when: "no PDF engine and no pdftotext"
+    behaviour: "no material read: result.json + report.md + self_report.md are still written, status=partial, uncertainty kind=material_issue; nothing is fabricated"
+  - when: "image-only page and no OCR engine"
+    behaviour: "page text_layer=absent and listed in uncertainty; claims never quote it"
+  - when: "encrypted PDF"
+    behaviour: "the material is listed with an error and reported in uncertainty; if nothing else yields claims the run is status=partial and the same artefacts are written"
+  - when: "answer missing for a chunk"
+    behaviour: "status=partial, missing chunks listed; coverage drops and is reported"
+  - when: "no material / unreadable input"
+    behaviour: "always-emit path: result.json, report.md and self_report.md written with status=partial and a status_reason; exit 0 unless SKILL_STRICT_EXIT=1"
