@@ -1,0 +1,18 @@
+{
+ "research_question": "Can a low-cost GNSS receiver reach centimetre-level positioning once thermal drift is compensated?",
+ "data": "12 receivers across 3 sites, 18 months of observations",
+ "method_conditions": [
+  "Offline compensation model fitted on the receiver's own temperature records; no external correction service."
+ ],
+ "main_findings": [
+  "Horizontal drift fell from 4.7 m to 1.2 m, with residual error below 0.21 m in 74% of epochs."
+ ],
+ "limitations": [
+  "Only 3 sites, no sub-zero temperatures, and the model was not tested on other receiver models."
+ ],
+ "preconditions": [],
+ "contributions": [],
+ "evidence": [],
+ "missing_fields": [],
+ "completeness": 1.0
+}
