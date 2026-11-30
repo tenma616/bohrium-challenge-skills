@@ -1,0 +1,985 @@
+{
+  "case_id": "demo-en-to-zh",
+  "task": "translate the paper into Simplified Chinese",
+  "status": "ok",
+  "document": {
+    "title": "Electro-optic Modulation in Thin-Film Lithium Niobate",
+    "source_language": "en",
+    "target_language": "zh",
+    "units": 9,
+    "pages": 1,
+    "glossary_terms": 6
+  },
+  "translation": [
+    {
+      "unit_id": "u0001",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b000"
+      ],
+      "source": "Electro-optic Modulation in Thin-Film Lithium Niobate",
+      "source_sha256": "a94362d91f69bbf240c1abe99d14fc597f9e64207b86a6c0f69c407a62dca514",
+      "target": "薄膜铌酸锂中的电光调制",
+      "raw_target": "薄膜铌酸锂中的电光调制",
+      "counts": {
+        "numbers": 0,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0002",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b001"
+      ],
+      "source": "Abstract",
+      "source_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
+      "target": "摘要",
+      "raw_target": "摘要",
+      "counts": {
+        "numbers": 0,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0003",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b002"
+      ],
+      "source": "Thin-film lithium niobate enables electro-optic modulation with a bandwidth of 100 GHz at a drive voltage of 1.5 V. We measured an insertion loss of 2.3 dB and a V_pi of 1.8 V.",
+      "source_sha256": "26087e246080895ac32796c5169c16e2d1780ab381d8b85c78e34dde6b6be0cd",
+      "target": "薄膜铌酸锂可在 1.5 V 的驱动电压下实现带宽达 100 GHz 的电光调制。我们测得插入损耗为 2.3 dB，半波电压 V_pi 为 1.8 V。",
+      "raw_target": "薄膜铌酸锂可在 ⟦N2⟧ 的驱动电压下实现带宽达 ⟦N1⟧ 的电光调制。我们测得插入损耗为 ⟦N3⟧，半波电压 V_pi 为 ⟦N4⟧。",
+      "counts": {
+        "numbers": 4,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0004",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b003"
+      ],
+      "source": "Introduction",
+      "source_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+      "target": "引言",
+      "raw_target": "引言",
+      "counts": {
+        "numbers": 0,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0005",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b004"
+      ],
+      "source": "Electro-optic modulators convert electrical signals into optical signals. Thin-film lithium niobate platforms confine light to a mode area of 0.2 um^2, which increases the electro-optic overlap and reduces the drive voltage (Fig. 1). Earlier bulk devices required 5 V and were limited to 40 GHz [12].",
+      "source_sha256": "cacf40c2a12631a182fdcc5765521d8cf90a8e07d41cc576883718d1bcd51300",
+      "target": "电光调制器把电信号转换为光信号。薄膜铌酸锂平台将光场限制在 0.2 um^2 的模场面积内，从而增大电光重叠并降低驱动电压 (Fig. 1)。早期的体材料器件需要 5 V，且带宽被限制在 40 GHz [12]。",
+      "raw_target": "电光调制器把电信号转换为光信号。薄膜铌酸锂平台将光场限制在 ⟦N1⟧^⟦N2⟧ 的模场面积内，从而增大电光重叠并降低驱动电压 ⟦R1⟧。早期的体材料器件需要 ⟦N3⟧，且带宽被限制在 ⟦N4⟧ ⟦C1⟧。",
+      "counts": {
+        "numbers": 6,
+        "citations": 1,
+        "figrefs": 1
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0006",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b005"
+      ],
+      "source": "Results",
+      "source_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "target": "结果",
+      "raw_target": "结果",
+      "counts": {
+        "numbers": 0,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0007",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b006"
+      ],
+      "source": "The device showed a 3 dB bandwidth of 100 GHz and an extinction ratio of 20 dB. The measured half-wave voltage was 1.8 V, in agreement with theory (Table 2). The propagation loss remained below 3 dB/cm over the 10-20% tuning range, and the response stayed flat within 0.5 dB up to 90 GHz [13, 14].",
+      "source_sha256": "f71dd61e3df458f03eb19908556cd753f4315ddec1c0216db1ed998a5b846c5e",
+      "target": "该器件表现出 3 dB 的带宽，即 100 GHz，消光比为 20 dB。实测半波电压为 1.8 V，与理论一致 (Table 2)。在 10-20% 的调谐范围内，传输损耗始终低于 3 dB/cm；直至 90 GHz，响应起伏仍保持在 0.5 dB 以内 [13, 14]。",
+      "raw_target": "该器件表现出 ⟦N1⟧ 的带宽，即 ⟦N2⟧，消光比为 ⟦N3⟧。实测半波电压为 ⟦N4⟧，与理论一致 ⟦R1⟧。在 ⟦N6⟧ 的调谐范围内，传输损耗始终低于 ⟦N5⟧；直至 ⟦N8⟧，响应起伏仍保持在 ⟦N7⟧ 以内 ⟦C1⟧。",
+      "counts": {
+        "numbers": 11,
+        "citations": 1,
+        "figrefs": 1
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0008",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b007"
+      ],
+      "source": "Conclusion",
+      "source_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3",
+      "target": "结论",
+      "raw_target": "结论",
+      "counts": {
+        "numbers": 0,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    },
+    {
+      "unit_id": "u0009",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b008"
+      ],
+      "source": "Thin-film lithium niobate electro-optic modulators can reach 100 GHz at 1.5 V, making them suitable for next-generation optical interconnects.",
+      "source_sha256": "39c08a31001b1c593f07d9a38d149ea5acfba67a94ee992bcd8875bc64e1735f",
+      "target": "薄膜铌酸锂电光调制器可在 1.5 V 下达到 100 GHz，因而适用于下一代光互连。",
+      "raw_target": "薄膜铌酸锂电光调制器可在 ⟦N2⟧ 下达到 ⟦N1⟧，因而适用于下一代光互连。",
+      "counts": {
+        "numbers": 2,
+        "citations": 0,
+        "figrefs": 0
+      },
+      "issues": []
+    }
+  ],
+  "units_source": [
+    {
+      "unit_id": "u0001",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b000"
+      ],
+      "text_sha256": "a94362d91f69bbf240c1abe99d14fc597f9e64207b86a6c0f69c407a62dca514"
+    },
+    {
+      "unit_id": "u0002",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b001"
+      ],
+      "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+    },
+    {
+      "unit_id": "u0003",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b002"
+      ],
+      "text_sha256": "26087e246080895ac32796c5169c16e2d1780ab381d8b85c78e34dde6b6be0cd"
+    },
+    {
+      "unit_id": "u0004",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b003"
+      ],
+      "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+    },
+    {
+      "unit_id": "u0005",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b004"
+      ],
+      "text_sha256": "cacf40c2a12631a182fdcc5765521d8cf90a8e07d41cc576883718d1bcd51300"
+    },
+    {
+      "unit_id": "u0006",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b005"
+      ],
+      "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd"
+    },
+    {
+      "unit_id": "u0007",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b006"
+      ],
+      "text_sha256": "f71dd61e3df458f03eb19908556cd753f4315ddec1c0216db1ed998a5b846c5e"
+    },
+    {
+      "unit_id": "u0008",
+      "page": 1,
+      "role": "heading",
+      "spans": [
+        "p0001_b007"
+      ],
+      "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3"
+    },
+    {
+      "unit_id": "u0009",
+      "page": 1,
+      "role": "body",
+      "spans": [
+        "p0001_b008"
+      ],
+      "text_sha256": "39c08a31001b1c593f07d9a38d149ea5acfba67a94ee992bcd8875bc64e1735f"
+    }
+  ],
+  "glossary": {
+    "meta": {
+      "source_lang": "en",
+      "target_lang": "zh",
+      "created": "2026-11-28T01:18:36+00:00",
+      "policy": "locked terms must be used verbatim"
+    },
+    "terms": [
+      {
+        "source": "thin-film lithium niobate",
+        "target": "薄膜铌酸锂",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      },
+      {
+        "source": "electro-optic modulator",
+        "target": "电光调制器",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      },
+      {
+        "source": "insertion loss",
+        "target": "插入损耗",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      },
+      {
+        "source": "half-wave voltage",
+        "target": "半波电压",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      },
+      {
+        "source": "extinction ratio",
+        "target": "消光比",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      },
+      {
+        "source": "propagation loss",
+        "target": "传输损耗",
+        "kind": "term",
+        "locked_at": "2026-11-28T01:18:36+00:00",
+        "variants": [],
+        "evidence": [
+          "u0003"
+        ],
+        "note": ""
+      }
+    ]
+  },
+  "qa": {
+    "summary": {
+      "units": 9,
+      "translated": 9,
+      "missing": 0,
+      "empty": 0,
+      "issues": 3,
+      "by_severity": {
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      },
+      "by_kind": {
+        "placeholder_order": 3
+      },
+      "placeholders": {
+        "placeholders_expected": 22,
+        "placeholders_missing": 0,
+        "placeholders_extra": 0
+      },
+      "glossary_violations": 0,
+      "glossary_terms": 6,
+      "score": 0.956
+    },
+    "issues": [
+      {
+        "unit_id": "u0003",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ got ⟦N2⟧ ⟦N1⟧ ⟦N3⟧ ⟦N4⟧"
+      },
+      {
+        "unit_id": "u0007",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N5⟧ ⟦N6⟧ ⟦N7⟧ ⟦N8⟧ ⟦C1⟧ got ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N6⟧ ⟦N5⟧ ⟦N8⟧ ⟦N7⟧ ⟦C1⟧"
+      },
+      {
+        "unit_id": "u0009",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ got ⟦N2⟧ ⟦N1⟧"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "unit_id": "u0001",
+      "page": 1,
+      "spans": [
+        "p0001_b000"
+      ],
+      "text_sha256": "a94362d91f69bbf240c1abe99d14fc597f9e64207b86a6c0f69c407a62dca514"
+    },
+    {
+      "unit_id": "u0002",
+      "page": 1,
+      "spans": [
+        "p0001_b001"
+      ],
+      "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+    },
+    {
+      "unit_id": "u0003",
+      "page": 1,
+      "spans": [
+        "p0001_b002"
+      ],
+      "text_sha256": "26087e246080895ac32796c5169c16e2d1780ab381d8b85c78e34dde6b6be0cd"
+    },
+    {
+      "unit_id": "u0004",
+      "page": 1,
+      "spans": [
+        "p0001_b003"
+      ],
+      "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+    },
+    {
+      "unit_id": "u0005",
+      "page": 1,
+      "spans": [
+        "p0001_b004"
+      ],
+      "text_sha256": "cacf40c2a12631a182fdcc5765521d8cf90a8e07d41cc576883718d1bcd51300"
+    },
+    {
+      "unit_id": "u0006",
+      "page": 1,
+      "spans": [
+        "p0001_b005"
+      ],
+      "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd"
+    },
+    {
+      "unit_id": "u0007",
+      "page": 1,
+      "spans": [
+        "p0001_b006"
+      ],
+      "text_sha256": "f71dd61e3df458f03eb19908556cd753f4315ddec1c0216db1ed998a5b846c5e"
+    },
+    {
+      "unit_id": "u0008",
+      "page": 1,
+      "spans": [
+        "p0001_b007"
+      ],
+      "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3"
+    },
+    {
+      "unit_id": "u0009",
+      "page": 1,
+      "spans": [
+        "p0001_b008"
+      ],
+      "text_sha256": "39c08a31001b1c593f07d9a38d149ea5acfba67a94ee992bcd8875bc64e1735f"
+    }
+  ],
+  "uncertainty": [],
+  "notes": [
+    "translation produced by the agent through chunked, glossary-locked prompts",
+    "protected placeholders were restored deterministically by protect.py"
+  ],
+  "artifacts": {
+    "document_md": "document.md",
+    "result_json": "result.json",
+    "glossary_json": "glossary.json",
+    "qa_json": "qa_report.json",
+    "units_json": "units.json",
+    "self_report_md": "self_report.md",
+    "report_md": "report.md"
+  },
+  "translated_markdown": "document.md",
+  "qa_report": {
+    "summary": {
+      "units": 9,
+      "translated": 9,
+      "missing": 0,
+      "empty": 0,
+      "issues": 3,
+      "by_severity": {
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      },
+      "by_kind": {
+        "placeholder_order": 3
+      },
+      "placeholders": {
+        "placeholders_expected": 22,
+        "placeholders_missing": 0,
+        "placeholders_extra": 0
+      },
+      "glossary_violations": 0,
+      "glossary_terms": 6,
+      "score": 0.956
+    },
+    "issues": [
+      {
+        "unit_id": "u0003",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ got ⟦N2⟧ ⟦N1⟧ ⟦N3⟧ ⟦N4⟧"
+      },
+      {
+        "unit_id": "u0007",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N5⟧ ⟦N6⟧ ⟦N7⟧ ⟦N8⟧ ⟦C1⟧ got ⟦N1⟧ ⟦N2⟧ ⟦N3⟧ ⟦N4⟧ ⟦R1⟧ ⟦N6⟧ ⟦N5⟧ ⟦N8⟧ ⟦N7⟧ ⟦C1⟧"
+      },
+      {
+        "unit_id": "u0009",
+        "kind": "placeholder_order",
+        "severity": "low",
+        "detail": "expected ⟦N1⟧ ⟦N2⟧ got ⟦N2⟧ ⟦N1⟧"
+      }
+    ]
+  },
+  "searched_materials": [
+    "D:\\DSH-work\\playground\\product-arena-01-5a9928c1\\demo\\input\\paper.md"
+  ],
+  "contract_completeness": {
+    "contract_path": "output_contract",
+    "mode": "fields",
+    "required": 4,
+    "covered": 4,
+    "complete": true,
+    "fields": [
+      {
+        "field": "translated_markdown",
+        "present": true,
+        "value_type": "str",
+        "locator": "result.json:translated_markdown"
+      },
+      {
+        "field": "glossary",
+        "present": true,
+        "value_type": "dict",
+        "locator": "result.json:glossary"
+      },
+      {
+        "field": "qa_report",
+        "present": true,
+        "value_type": "dict",
+        "locator": "result.json:qa_report"
+      },
+      {
+        "field": "uncertainty",
+        "present": true,
+        "value_type": "list",
+        "locator": "result.json:uncertainty"
+      }
+    ],
+    "missing": [],
+    "note": ""
+  },
+  "contract_uncertainty": [],
+  "decisions": {
+    "glossary_locks": [
+      {
+        "term": "thin-film lithium niobate",
+        "target": "薄膜铌酸锂",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:thin-film lithium niobate"
+        }
+      },
+      {
+        "term": "electro-optic modulator",
+        "target": "电光调制器",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:electro-optic modulator"
+        }
+      },
+      {
+        "term": "insertion loss",
+        "target": "插入损耗",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:insertion loss"
+        }
+      },
+      {
+        "term": "half-wave voltage",
+        "target": "半波电压",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:half-wave voltage"
+        }
+      },
+      {
+        "term": "extinction ratio",
+        "target": "消光比",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:extinction ratio"
+        }
+      },
+      {
+        "term": "propagation loss",
+        "target": "传输损耗",
+        "why": "candidate term was confirmed once and locked with evidence; every prompt for a unit containing the source term must use this target verbatim",
+        "evidence": {
+          "locked_at": "2026-11-28T01:18:36+00:00",
+          "evidence_units": [
+            "u0003"
+          ],
+          "variants": [],
+          "kind": "term",
+          "locator": "glossary.json:propagation loss"
+        }
+      }
+    ],
+    "insertions": [
+      {
+        "chunk_id": "c001",
+        "position": 1,
+        "units": [
+          "u0001",
+          "u0002",
+          "u0003",
+          "u0004",
+          "u0005",
+          "u0006",
+          "u0007",
+          "u0008"
+        ],
+        "why": "the chunk answer was parsed, placeholders were restored from the unit map and each unit was inserted into document.md at its source position",
+        "evidence": {
+          "accepted": 8,
+          "missing": [],
+          "issues": 0,
+          "source_tokens": 181
+        }
+      },
+      {
+        "chunk_id": "c002",
+        "position": 2,
+        "units": [
+          "u0009"
+        ],
+        "why": "the chunk answer was parsed, placeholders were restored from the unit map and each unit was inserted into document.md at its source position",
+        "evidence": {
+          "accepted": 1,
+          "missing": [],
+          "issues": 0,
+          "source_tokens": 27
+        }
+      }
+    ],
+    "placeholder_restorations": [
+      {
+        "unit_id": "u0003",
+        "token": "⟦N1⟧",
+        "kind": "quantity",
+        "raw": "100 GHz",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0003",
+        "token": "⟦N2⟧",
+        "kind": "quantity",
+        "raw": "1.5 V",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0003",
+        "token": "⟦N3⟧",
+        "kind": "quantity",
+        "raw": "2.3 dB",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0003",
+        "token": "⟦N4⟧",
+        "kind": "quantity",
+        "raw": "1.8 V",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦N1⟧",
+        "kind": "quantity",
+        "raw": "0.2 um",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦N2⟧",
+        "kind": "number",
+        "raw": "2",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦R1⟧",
+        "kind": "figure",
+        "raw": "(Fig. 1)",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦N3⟧",
+        "kind": "quantity",
+        "raw": "5 V",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦N4⟧",
+        "kind": "quantity",
+        "raw": "40 GHz",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0005",
+        "token": "⟦C1⟧",
+        "kind": "citation",
+        "raw": "[12]",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N1⟧",
+        "kind": "quantity",
+        "raw": "3 dB",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N2⟧",
+        "kind": "quantity",
+        "raw": "100 GHz",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N3⟧",
+        "kind": "quantity",
+        "raw": "20 dB",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N4⟧",
+        "kind": "quantity",
+        "raw": "1.8 V",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦R1⟧",
+        "kind": "figure",
+        "raw": "(Table 2)",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N5⟧",
+        "kind": "quantity",
+        "raw": "3 dB/cm",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N6⟧",
+        "kind": "quantity",
+        "raw": "10-20%",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N7⟧",
+        "kind": "quantity",
+        "raw": "0.5 dB",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦N8⟧",
+        "kind": "quantity",
+        "raw": "90 GHz",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0007",
+        "token": "⟦C1⟧",
+        "kind": "citation",
+        "raw": "[13, 14]",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0009",
+        "token": "⟦N1⟧",
+        "kind": "quantity",
+        "raw": "100 GHz",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      },
+      {
+        "unit_id": "u0009",
+        "token": "⟦N2⟧",
+        "kind": "quantity",
+        "raw": "1.5 V",
+        "why": "protected span was masked before translation and restored verbatim afterwards",
+        "evidence": {
+          "occurrences_in_answer": 1,
+          "raw_present_in_target": true
+        }
+      }
+    ]
+  },
+  "quality": {
+    "verdict": "clean",
+    "unresolved": [],
+    "unresolved_count": 0,
+    "missing_units": [],
+    "high_severity_issues": 0,
+    "by_severity": {
+      "high": 0,
+      "medium": 0,
+      "low": 3
+    },
+    "placeholders": {
+      "placeholders_expected": 22,
+      "placeholders_missing": 0,
+      "placeholders_extra": 0
+    },
+    "glossary": {
+      "terms": 6,
+      "violations": 0,
+      "unconfirmed_candidates": []
+    },
+    "contract": {
+      "complete": true,
+      "missing": [],
+      "required": 4,
+      "covered": 4
+    },
+    "source_issues": [],
+    "missing_placeholder_tokens": [],
+    "note": "status describes whether the run delivered the promised artifacts; unresolved quality items are listed here and in uncertainty instead of being folded into a silent 'partial' status"
+  },
+  "rubric_evidence": [
+    {
+      "criterion": "任务完成度",
+      "claim": "所有原文单元都已翻译并写入交付文档；未交付的单元会被显式标记，而不是静默省略。",
+      "artifact": "document.md",
+      "locator": "document.md:u0001",
+      "value": "9/9 units translated (100%); status=ok"
+    },
+    {
+      "criterion": "结果正确性",
+      "claim": "受保护的数字、单位、引文、图表引用与公式逐字还原且各出现一次；锁定术语在译文中强制执行。",
+      "artifact": "qa_report.json",
+      "locator": "qa_report.json:placeholders_missing",
+      "value": "protected spans restored 22/22; placeholders_missing=0; glossary_violations=0; score=0.956"
+    },
+    {
+      "criterion": "完整性",
+      "claim": "交付物覆盖 case 声明的全部输出字段，并包含全文所有单元与全部锁定术语。",
+      "artifact": "document.md",
+      "locator": "document.md:## Terminology used",
+      "value": "contract fields 4/4; glossary terms 6; document units 9"
+    },
+    {
+      "criterion": "可核验性",
+      "claim": "每个单元都带页码、源块 id 与源文哈希；document.md 中每段译文都能回溯到源页与源块。",
+      "artifact": "units.json",
+      "locator": "units.json:u0001",
+      "value": "9 units with page + span ids + sha256; 9 anchored units in document.md"
+    }
+  ],
+  "self_report_markdown": "# Self-report: paper-translator run\n\nGenerated by `scripts/report.py` from the run's own artifacts; every number below is recomputed from `result.json`, `qa_report.json`, `glossary.json` and `units.json`.\n\n## Outcome\n\n| item | value |\n| --- | --- |\n| case | `demo-en-to-zh` |\n| status | **ok** (the run delivered the promised artifacts; unresolved items are listed below) |\n| units translated | 9 / 9 |\n| source / target language | en / zh |\n| glossary terms locked | 6 |\n| protected spans restored | 22 / 22 |\n| QA score | 0.956 |\n| QA issues (high / medium / low) | 0 / 0 / 3 |\n| glossary violations | 0 |\n\n## Contract coverage\n\n| field | present | locator |\n| --- | --- | --- |\n| `translated_markdown` | yes | `result.json:translated_markdown` |\n| `glossary` | yes | `result.json:glossary` |\n| `qa_report` | yes | `result.json:qa_report` |\n| `uncertainty` | yes | `result.json:uncertainty` |\n\nCovered **4 / 4** contract fields; missing: none.\n\n## Rubric evidence\n\n| criterion | claim | artifact | locator | value |\n| --- | --- | --- | --- | --- |\n| 任务完成度 | 所有原文单元都已翻译并写入交付文档；未交付的单元会被显式标记，而不是静默省略。 | `document.md` | `document.md:u0001` | 9/9 units translated (100%); status=ok |\n| 结果正确性 | 受保护的数字、单位、引文、图表引用与公式逐字还原且各出现一次；锁定术语在译文中强制执行。 | `qa_report.json` | `qa_report.json:placeholders_missing` | protected spans restored 22/22; placeholders_missing=0; glossary_violations=0; score=0.956 |\n| 完整性 | 交付物覆盖 case 声明的全部输出字段，并包含全文所有单元与全部锁定术语。 | `document.md` | `document.md:## Terminology used` | contract fields 4/4; glossary terms 6; document units 9 |\n| 可核验性 | 每个单元都带页码、源块 id 与源文哈希；document.md 中每段译文都能回溯到源页与源块。 | `units.json` | `units.json:u0001` | 9 units with page + span ids + sha256; 9 anchored units in document.md |\n\n## Quality and uncertainty\n\n- verdict: **clean**; unresolved items: 0\n- missing units: none\n- unconfirmed glossary candidates: none\n- source issues: 0\n\n\n## Decisions taken\n\n- glossary locks: 6 (each carries `locked_at`, evidence units and variants)\n- chunk insertions: 2 (each carries accepted/missing units and issue count)\n- placeholder restorations: 22 (each carries occurrences and raw->target evidence)\n\n## Evidence files\n\n- `document.md` — document_md\n- `glossary.json` — glossary_json\n- `qa_report.json` — qa_json\n- `report.md` — report_md\n- `result.json` — result_json\n- `self_report.md` — self_report_md\n- `units.json` — units_json\n\n## Reproduce\n\n```bash\npython3 scripts/cli.py prepare  --input <input> --work <work> --target-lang zh\npython3 scripts/cli.py apply    --work <work> --chunk c001 --file answer.md\npython3 scripts/cli.py check    --work <work>\npython3 scripts/cli.py finalize --work <work> --out <out>\npython3 -m pytest tests -q\n```\n"
+}
