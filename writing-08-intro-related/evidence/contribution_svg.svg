@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='314' viewBox='0 0 1000 314'>
+<rect width='1000' height='314' fill='#ffffff'/>
+<text x='24' y='30' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='17' font-weight='600' fill='#0f172a'>Each contribution, and where the paper shows it</text>
+<text x='24' y='50' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#64748b'>blue = figure / table / results item, amber = section only, red = author judgment</text>
+<circle cx='30' cy='92' r='5' fill='#f59e0b'/>
+<text x='44' y='95' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#f59e0b' text-anchor='start' font-weight='700'>c01</text>
+<text x='84' y='95' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#0f172a' text-anchor='start' font-weight='400'>We propose a two-stage thermal drift compensation that first estimates…</text>
+<text x='84' y='111' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#f59e0b' text-anchor='start' font-weight='400'>section only</text>
+<rect x='640' y='84' width='67.2' height='18' rx='9' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='1'/>
+<text x='673.6' y='96.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#94a3b8' text-anchor='middle' font-weight='500'>2 Method</text>
+<circle cx='30' cy='150' r='5' fill='#2563eb'/>
+<text x='44' y='153' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#2563eb' text-anchor='start' font-weight='700'>c02</text>
+<text x='84' y='153' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#0f172a' text-anchor='start' font-weight='400'>The compensation uses only the receiver&#x27;s own temperature sensor, so no…</text>
+<text x='84' y='169' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#2563eb' text-anchor='start' font-weight='400'>mapped</text>
+<rect x='640' y='142' width='60.8' height='18' rx='9' fill='#7c3aed' fill-opacity='0.14' stroke='#7c3aed' stroke-width='1'/>
+<text x='670.4' y='154.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#7c3aed' text-anchor='middle' font-weight='500'>Table 1</text>
+<rect x='706.8' y='142' width='67.2' height='18' rx='9' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='1'/>
+<text x='740.4' y='154.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#94a3b8' text-anchor='middle' font-weight='500'>2 Method</text>
+<circle cx='30' cy='208' r='5' fill='#2563eb'/>
+<text x='44' y='211' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#2563eb' text-anchor='start' font-weight='700'>c03</text>
+<text x='84' y='211' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#0f172a' text-anchor='start' font-weight='400'>Across 3 sites and 18 months, the 95th percentile horizontal error falls…</text>
+<text x='84' y='227' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#2563eb' text-anchor='start' font-weight='400'>mapped</text>
+<rect x='640' y='200' width='67.2' height='18' rx='9' fill='#2563eb' fill-opacity='0.14' stroke='#2563eb' stroke-width='1'/>
+<text x='673.6' y='212.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#2563eb' text-anchor='middle' font-weight='500'>Figure 1</text>
+<rect x='713.2' y='200' width='73.6' height='18' rx='9' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='1'/>
+<text x='750.0' y='212.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#94a3b8' text-anchor='middle' font-weight='500'>3 Results</text>
+<rect x='792.8000000000001' y='200' width='112.0' height='18' rx='9' fill='#059669' fill-opacity='0.14' stroke='#059669' stroke-width='1'/>
+<text x='848.8000000000001' y='212.6' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#059669' text-anchor='middle' font-weight='500'>results item r1</text>
+<text x='84' y='242' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='9.5' fill='#64748b' text-anchor='start' font-weight='400'>scope: Results in dense urban canyons remain unverified.</text>
+<text x='20' y='296' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#64748b' text-anchor='start' font-weight='400'>a contribution with no pointer is visible here instead of being silently upgraded.</text>
+</svg>
