@@ -1,0 +1,68 @@
+{
+  "skill": {
+    "comparison_sentences": 2,
+    "groups_compared": 4,
+    "gaps": 4,
+    "gaps_with_evidence": 4,
+    "contributions": 3,
+    "contributions_mapped": 2,
+    "uncited_claims": 0,
+    "filler_phrases": 0,
+    "citations": 19,
+    "records_used": 12,
+    "model_requests": 0,
+    "seconds": 0.003,
+    "coverage": {
+      "problem": {
+        "review": 0,
+        "theory": 0,
+        "data": 2,
+        "system": 2,
+        "learning": 2,
+        "model": 2,
+        "other": 1
+      },
+      "method": {
+        "review": 0,
+        "theory": 0,
+        "data": 0,
+        "system": 0,
+        "learning": 2,
+        "model": 2,
+        "other": 0
+      },
+      "data": {
+        "review": 0,
+        "theory": 0,
+        "data": 0,
+        "system": 2,
+        "learning": 0,
+        "model": 1,
+        "other": 1
+      },
+      "metric": {
+        "review": 0,
+        "theory": 1,
+        "data": 2,
+        "system": 0,
+        "learning": 2,
+        "model": 3,
+        "other": 1
+      }
+    }
+  },
+  "baseline": {
+    "comparison_sentences": 0,
+    "groups_compared": 4,
+    "gaps": 0,
+    "gaps_with_evidence": 0,
+    "contributions": 0,
+    "contributions_mapped": 0,
+    "uncited_claims": 0,
+    "filler_phrases": 1,
+    "citations": 0,
+    "records_used": 0,
+    "model_requests": 1,
+    "seconds": 0.0
+  }
+}
