@@ -1,0 +1,93 @@
+[
+  {
+    "gap_id": "g01",
+    "kind": "unreported_axis",
+    "statement": "None of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material.",
+    "derivation": "coverage[method][data] == 0",
+    "why": "coverage[method][data] == 0",
+    "evidence": [
+      {
+        "rid": "r006",
+        "label": "Chen 2020",
+        "quote": "We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model."
+      },
+      {
+        "rid": "r007",
+        "label": "Zhao 2021",
+        "quote": "We propose a benchmark with five receiver classes and three metrics. The benchmark does not include low-cost modules below fifty dollars."
+      }
+    ],
+    "addressed_by": [
+      "c02"
+    ]
+  },
+  {
+    "gap_id": "g02",
+    "kind": "unreported_axis",
+    "statement": "None of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material.",
+    "derivation": "coverage[method][system] == 0",
+    "why": "coverage[method][system] == 0",
+    "evidence": [
+      {
+        "rid": "r008",
+        "label": "Gao 2019",
+        "quote": "We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes."
+      },
+      {
+        "rid": "r009",
+        "label": "Miller 2022",
+        "quote": "A fleet trial over 18 months shows stable improvement. The trial requires a calibration run per device and does not generalise to uncalibrated units."
+      }
+    ],
+    "addressed_by": [
+      "c02"
+    ]
+  },
+  {
+    "gap_id": "g03",
+    "kind": "unreported_axis",
+    "statement": "None of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material.",
+    "derivation": "coverage[data][learning] == 0",
+    "why": "coverage[data][learning] == 0",
+    "evidence": [
+      {
+        "rid": "r004",
+        "label": "Wang 2021",
+        "quote": "A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset."
+      },
+      {
+        "rid": "r005",
+        "label": "Liu 2022",
+        "quote": "An LSTM is trained on urban traces. Error degrades by 8 percent under multipath, because the training signal does not separate thermal and multipath effects."
+      }
+    ],
+    "addressed_by": [
+      "c03"
+    ]
+  },
+  {
+    "gap_id": "g04",
+    "kind": "recurring_limitation",
+    "statement": "3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope.",
+    "derivation": "limitation topic 'receiver-class' appears in 3 independent records",
+    "why": "limitation topic 'receiver-class' appears in 3 independent records",
+    "evidence": [
+      {
+        "rid": "r001",
+        "label": "Smith 2019",
+        "quote": "The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath."
+      },
+      {
+        "rid": "r002",
+        "label": "Kumar 2020",
+        "quote": "The approach is limited to low-cost receivers with a single frequency; latency stays above 200 ms per epoch."
+      },
+      {
+        "rid": "r007",
+        "label": "Zhao 2021",
+        "quote": "The benchmark does not include low-cost modules below fifty dollars."
+      }
+    ],
+    "addressed_by": []
+  }
+]
