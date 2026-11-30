@@ -1,0 +1,32 @@
+{
+ "rows": [
+  {
+   "material": "paper.pdf",
+   "pages": 2,
+   "skill": {
+    "claims": 19,
+    "atomicity_rate": 0.947,
+    "evidence_verbatim_rate": 1.0,
+    "locator_completeness": 1.0,
+    "export_valid": true,
+    "quads": 912,
+    "model_requests": 2,
+    "seconds": 4.93,
+    "qa_score": 0.982,
+    "status": "ok"
+   },
+   "baseline": {
+    "claims": 16,
+    "atomicity_rate": 0.812,
+    "evidence_verbatim_rate": 0.0,
+    "locator_completeness": 0.0,
+    "export_valid": false,
+    "quads": 0,
+    "model_requests": 1,
+    "seconds": null,
+    "qa_score": null,
+    "status": "unverified single pass"
+   }
+  }
+ ]
+}
