@@ -1,0 +1,13 @@
+{
+  "case_id": "example-case",
+  "task": "Read the attached paper and return atomic claims, each with a verbatim evidence quote and a page/block locator, plus a machine-readable nanopublication export.",
+  "output_contract": {
+    "fields": ["claims", "evidence", "provenance", "qa", "status"]
+  },
+  "materials": ["paper.pdf"],
+  "notes": [
+    "case_id is copied into result.json verbatim.",
+    "Every output_contract field is mapped to a real field of result.json, or set to null with a note in uncertainty.",
+    "Materials may be a single PDF, a DOCX, markdown or plain text file."
+  ]
+}
