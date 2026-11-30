@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='354' viewBox='0 0 760 354'>
+<rect width='760' height='354' fill='#ffffff'/>
+<text x='20' y='28' font-family='Segoe UI, sans-serif' font-size='16' font-weight='600' fill='#0f172a'>Same material, two drafting strategies</text>
+<text x='20' y='46' font-family='Segoe UI, sans-serif' font-size='11' fill='#64748b'>blue = this skill · grey = careful one-pass baseline · measured by the same checks</text>
+<text x='20' y='78' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>comparison sentences</text>
+<rect x='260' y='68' width='220.0' height='9' rx='4' fill='#2563eb'/>
+<text x='486.0' y='77' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>2</text>
+<rect x='260' y='79' width='2.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='268.0' y='88' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>0</text>
+<text x='20' y='118' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>groups actually compared</text>
+<rect x='260' y='108' width='220.0' height='9' rx='4' fill='#2563eb'/>
+<text x='486.0' y='117' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>4</text>
+<rect x='260' y='119' width='220.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='486.0' y='128' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>4</text>
+<text x='20' y='158' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>gaps with cited evidence</text>
+<rect x='260' y='148' width='220.0' height='9' rx='4' fill='#2563eb'/>
+<text x='486.0' y='157' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>4</text>
+<rect x='260' y='159' width='2.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='268.0' y='168' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>0</text>
+<text x='20' y='198' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>contributions mapped to art</text>
+<rect x='260' y='188' width='220.0' height='9' rx='4' fill='#2563eb'/>
+<text x='486.0' y='197' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>2</text>
+<rect x='260' y='199' width='2.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='268.0' y='208' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>0</text>
+<text x='20' y='238' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>filler phrases (lower is better)</text>
+<rect x='260' y='228' width='2.0' height='9' rx='4' fill='#2563eb'/>
+<text x='268.0' y='237' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>0</text>
+<rect x='260' y='239' width='220.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='486.0' y='248' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>1</text>
+<text x='20' y='278' font-family='Segoe UI, sans-serif' font-size='10.5' fill='#0f172a'>unbacked claims (lower is better)</text>
+<rect x='260' y='268' width='2.0' height='9' rx='4' fill='#2563eb'/>
+<text x='268.0' y='277' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#2563eb'>0</text>
+<rect x='260' y='279' width='2.0' height='9' rx='4' fill='#94a3b8'/>
+<text x='268.0' y='288' font-family='Segoe UI, sans-serif' font-size='9.5' fill='#94a3b8'>0</text>
+</svg>
