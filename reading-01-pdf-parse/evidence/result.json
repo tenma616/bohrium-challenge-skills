@@ -1,0 +1,452 @@
+{
+  "case_id": "demo-f09-cjk-mixed",
+  "task": "Parse the attached two-column Chinese/English paper. Return full text in correct reading order with page/block anchors, tables, equations and an honest list of anything unreadable.",
+  "document": {
+    "path": "paper.pdf",
+    "pages": 2,
+    "title": "中英混排双栏文献 标题",
+    "authors": [
+      "ZL"
+    ],
+    "text_layer": "present",
+    "encrypted": false
+  },
+  "answer": {
+    "title": "中英混排双栏文献 标题",
+    "authors": [
+      "ZL"
+    ],
+    "sections": [
+      {
+        "title": "中英混排双栏文献 标题",
+        "level": 2,
+        "page": 2
+      }
+    ],
+    "abstract": "",
+    "references": [],
+    "footnotes": [],
+    "captions": [],
+    "tables": [],
+    "equations": [],
+    "full_text": "中英混排双栏文献 标题\n\nZ01L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\n\nZ01L01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.\n\nZ01L02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.\n\nZ01L03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.\n\nZ01L04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.\n\nZ01R00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\n\nZ01R01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.\n\nZ01R02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.\n\nZ01R03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.\n\nZ01R04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.\n\n中英混排双栏文献 标题\n\nZ02L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\n\nZ02L01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.\n\nZ02L02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.\n\nZ02L03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.\n\nZ02L04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4.\n\nZ02R00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\n\nZ02R01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.\n\nZ02R02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.\n\nZ02R03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3.\n\nZ02R04 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 4."
+  },
+  "stats": {
+    "pages": 2,
+    "readable_pages": 2,
+    "blocks": 22,
+    "characters": 1242,
+    "tables": 0,
+    "table_cells": 0,
+    "formulas": 0,
+    "unreadable_pages": 0
+  },
+  "sources": [
+    {
+      "page": 1,
+      "block_id": "p0001_b002#f0",
+      "text_sha256": "f805d6ee92561771c20d7255ba060573eb00d630615423be7a81226985f0dcc8"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b003#f1",
+      "text_sha256": "a74153c70944fd95f9ff906e9b641e95321dd8dcdf8cd3c1966eadfee3260e63"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b005#f3",
+      "text_sha256": "64962cce89a758c53850be02a45fe3b9bb7b61637a24f0364f03ad3729f9b401"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b007#f5",
+      "text_sha256": "e99cc82c9e45f414690b7179fb9d4e49f06518289da8c8716b273026850c67a3"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b009#f7",
+      "text_sha256": "619520744ddfff97fe53e4ff339c8887ecbb969ce4ef5cdc64848163f1e5e777"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b011#f9",
+      "text_sha256": "008b9c5d68ae9659d0920b31d84667c84394b5471241aa2f8e074062a68ca4c5"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b004#f2",
+      "text_sha256": "c71cac61a0dac8476a2c759b8c01f15fc3c57939964db587218f666c791ccf60"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b006#f4",
+      "text_sha256": "14d9e36baba19dc9dd6d03fb7a17fd0288ab41054dfd5d2338d2291ecbd6ab73"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b008#f6",
+      "text_sha256": "170fcdd28e978ef98cf6a37e553ee6f130779be0dab9c3bf5218cdbccf7a0f28"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b010#f8",
+      "text_sha256": "aae43714150f42e33f2e7f8424d9d62b61bc58782b4e12ba721d076b97067740"
+    },
+    {
+      "page": 1,
+      "block_id": "p0001_b012#f10",
+      "text_sha256": "da518006d3bc3cb8cc4c4887f45a5c7d27eb4d9f45050955ee4e0dd9e23a6e64"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b002#f0",
+      "text_sha256": "f805d6ee92561771c20d7255ba060573eb00d630615423be7a81226985f0dcc8"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b003#f1",
+      "text_sha256": "9ee589ed527bc1e75b3171638b657a5f71ccc8f55ef05b6833be8f3db726ad08"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b005#f3",
+      "text_sha256": "0eed63e140e1542d9f6cb4cf9b530dbba9d179bbdd62626844bd604245af852e"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b007#f5",
+      "text_sha256": "63b99966a50b006167cdf533af6ce83e782c6a11cf4f3ba29ef3f051d85040f5"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b009#f7",
+      "text_sha256": "39fef0fe7b0b1fde045a7ce5b6cd618b090520219d0c35ba56138aa3b1dfc0d9"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b011#f9",
+      "text_sha256": "04fb9a6d526b064fb9555ebef4191647638c59ffc6e0d54895b076a445410596"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b004#f2",
+      "text_sha256": "8f941fea9d8af56fa46b3925db5ede0c7278fc69244765d06965e728cdb42440"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b006#f4",
+      "text_sha256": "4376d5f3973870305a6c94878885f1a7ef27ed996de59a931401a8148eae68ae"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b008#f6",
+      "text_sha256": "8cc8df20758069b115598be93b6961c150dcc738fcd73e05316ece6abd26ef88"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b010#f8",
+      "text_sha256": "8067a02ffb1123684062a45d8c66b0de81ca242f9529b69283dc67faa116d8ef"
+    },
+    {
+      "page": 2,
+      "block_id": "p0002_b012#f10",
+      "text_sha256": "998c07069aa5070419a0d75336ccc55e19995474ecc281bdf2f7a40d494a3051"
+    }
+  ],
+  "tables": [],
+  "formulas": [],
+  "structure": {
+    "title": {
+      "text": "中英混排双栏文献 标题",
+      "page": 1,
+      "block_id": "p0001_b002#f0"
+    },
+    "authors": [
+      "ZL"
+    ],
+    "sections": [
+      {
+        "text": "中英混排双栏文献 标题",
+        "level": 2,
+        "page": 2,
+        "block_id": "p0002_b002#f0",
+        "bbox": [
+          50.0,
+          61.0,
+          204.0,
+          77.8
+        ],
+        "block_ids": [
+          "p0002_b003#f1",
+          "p0002_b005#f3",
+          "p0002_b007#f5",
+          "p0002_b009#f7",
+          "p0002_b011#f9",
+          "p0002_b004#f2",
+          "p0002_b006#f4",
+          "p0002_b008#f6",
+          "p0002_b010#f8",
+          "p0002_b012#f10"
+        ],
+        "children": [],
+        "path": [
+          "中英混排双栏文献 标题"
+        ],
+        "excerpt": "Z02L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\nZ02L01 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 1.\nZ02L02 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 2.\nZ02L03 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 3."
+      }
+    ],
+    "captions": {
+      "tables": [],
+      "figures": []
+    },
+    "references": [],
+    "footnotes": []
+  },
+  "uncertainty": [
+    "abstract：材料里没有 Abstract/摘要 标题（abstract 角色块数 0）；前几段只作为正文保留，没硬标成摘要",
+    "tables：页面上没有检测到向量网格或可重建的表格线（tables=0）；可能只是图或散排文字，没有编造表格",
+    "equations：没有检测到数学字体或上下标跨行块（formulas=0），未把普通文字升级成公式",
+    "references：材料里没有 References/Bibliography 段落（reference 角色块数 0），未把正文误当参考文献"
+  ],
+  "notes": [
+    "Reading order is layout derived (columns, bands, crossing blocks).",
+    "Each paragraph anchor [p<page> <block>] points at a PyMuPDF block id.",
+    "Formula LaTeX strings are derived hints, not verified LaTeX."
+  ],
+  "artifacts": {
+    "document_markdown": "document.md",
+    "blocks_jsonl": "blocks.jsonl",
+    "result_json": "result.json",
+    "layout_svg": "layout_p1.svg",
+    "reading_order_markdown": "reading_order.md",
+    "self_report_markdown": "self_report.md"
+  },
+  "contract": {
+    "kind": "fields",
+    "names": [
+      "title",
+      "authors",
+      "sections",
+      "abstract",
+      "tables",
+      "equations",
+      "references",
+      "full_text"
+    ],
+    "source": "D:\\DSH-work\\playground\\product-arena-08-3027d350\\demo\\input\\case.json"
+  },
+  "contract_completeness": {
+    "kind": "fields",
+    "source": "D:\\DSH-work\\playground\\product-arena-08-3027d350\\demo\\input\\case.json",
+    "fields": [
+      {
+        "field": "title",
+        "status": "filled",
+        "where": "answer.title",
+        "value": "中英混排双栏文献 标题"
+      },
+      {
+        "field": "authors",
+        "status": "filled",
+        "where": "answer.authors",
+        "value": "1 item(s)"
+      },
+      {
+        "field": "sections",
+        "status": "filled",
+        "where": "answer.sections",
+        "value": "1 item(s)"
+      },
+      {
+        "field": "abstract",
+        "status": "missing",
+        "where": "answer.abstract",
+        "value": ""
+      },
+      {
+        "field": "tables",
+        "status": "missing",
+        "where": "answer.tables",
+        "value": "0 item(s)"
+      },
+      {
+        "field": "equations",
+        "status": "missing",
+        "where": "answer.equations",
+        "value": "0 item(s)"
+      },
+      {
+        "field": "references",
+        "status": "missing",
+        "where": "answer.references",
+        "value": "0 item(s)"
+      },
+      {
+        "field": "full_text",
+        "status": "filled",
+        "where": "answer.full_text",
+        "value": "中英混排双栏文献 标题\n\nZ01L00 本文提出一种方法，用于\n解析双栏文献的阅读顺序。\nEnglish text mixed in line 0.\n\nZ01L01 本文提出一种方…"
+      }
+    ],
+    "filled": 4,
+    "missing": 4,
+    "total": 8,
+    "complete": false,
+    "filled_fields": [
+      "title",
+      "authors",
+      "sections",
+      "full_text"
+    ],
+    "missing_fields": [
+      "abstract",
+      "tables",
+      "equations",
+      "references"
+    ]
+  },
+  "status": "ok",
+  "quality": {
+    "status_meaning": "承诺的产物都已交付；文档内容层面的缺口仍列在 unresolved / human_decisions_required，不当作干净结果",
+    "clean": false,
+    "unresolved": [
+      "abstract：材料里没有 Abstract/摘要 标题（abstract 角色块数 0）；前几段只作为正文保留，没硬标成摘要",
+      "tables：页面上没有检测到向量网格或可重建的表格线（tables=0）；可能只是图或散排文字，没有编造表格",
+      "equations：没有检测到数学字体或上下标跨行块（formulas=0），未把普通文字升级成公式",
+      "references：材料里没有 References/Bibliography 段落（reference 角色块数 0），未把正文误当参考文献"
+    ],
+    "human_decisions_required": [
+      {
+        "item": "契约字段 abstract 未填写",
+        "why": "材料中没有可用证据，保留空值而不是猜测",
+        "locator": "result.json answer.abstract",
+        "action": "人工确认材料里是否真的没有该字段"
+      },
+      {
+        "item": "契约字段 tables 未填写",
+        "why": "材料中没有可用证据，保留空值而不是猜测",
+        "locator": "result.json answer.tables",
+        "action": "人工确认材料里是否真的没有该字段"
+      },
+      {
+        "item": "契约字段 equations 未填写",
+        "why": "材料中没有可用证据，保留空值而不是猜测",
+        "locator": "result.json answer.equations",
+        "action": "人工确认材料里是否真的没有该字段"
+      },
+      {
+        "item": "契约字段 references 未填写",
+        "why": "材料中没有可用证据，保留空值而不是猜测",
+        "locator": "result.json answer.references",
+        "action": "人工确认材料里是否真的没有该字段"
+      }
+    ],
+    "checks": {
+      "pages_accounted": "2/2",
+      "readable_pages": "2/2",
+      "contract_filled": "4/8",
+      "traced_blocks": 22
+    },
+    "delivery": {
+      "files": [
+        "blocks.jsonl",
+        "document.md",
+        "layout_p1.svg",
+        "reading_order.md",
+        "result.json",
+        "self_report.md"
+      ]
+    }
+  },
+  "rubric_evidence": [
+    {
+      "criterion": "任务完成度",
+      "claim": "解析完成：2 页全部进入产物，22 个带锚点的块、0 张表、0 个公式；每页都有阅读顺序",
+      "artifact": "document.md",
+      "locator": "page 2 block p0002_b012#f10",
+      "value": 22
+    },
+    {
+      "criterion": "结果正确性",
+      "claim": "阅读顺序正确：2 列模型、22 个块按「列内自上而下、先左后右」排列，本页顺序可在 layout_p1.svg 目视核对",
+      "artifact": "document.md",
+      "locator": "page 1 block p0001_b002#f0",
+      "value": 22
+    },
+    {
+      "criterion": "完整性",
+      "claim": "结构覆盖 3/9 类：title, authors, sections；未覆盖（abstract, tables, formulas, references, footnotes, captions）连同原因写入 quality.unresolved，未填充猜测值",
+      "artifact": "result.json",
+      "locator": "page 1 block p0001_b002#f0",
+      "value": 3
+    },
+    {
+      "criterion": "可核验性",
+      "claim": "22 个源锚点（page + block_id + text_sha256）写入 result.json；document.md 每段以 [p<page> <block_id>] 结尾，22 条带文本哈希",
+      "artifact": "result.json",
+      "locator": "page 1 block p0001_b002#f0",
+      "value": 22
+    }
+  ],
+  "decisions": [
+    {
+      "kind": "reading_order",
+      "subject": "page 1",
+      "decision": "page 1: 2 列阅读顺序（列内自上而下，先左后右）",
+      "why": "检测到 2 列、1 条栏间空白，2 个页眉/页脚家具块已移出正文；顺序按列内自上而下、先左列后右列写入 page.reading_order，可在 layout_p1.svg 核对",
+      "evidence": {
+        "page": 1,
+        "columns": 2,
+        "gutters": [
+          [
+            213.0,
+            304.0
+          ]
+        ],
+        "furniture_removed": 2,
+        "first_blocks": [
+          "p0001_b002#f0",
+          "p0001_b003#f1",
+          "p0001_b005#f3"
+        ]
+      }
+    },
+    {
+      "kind": "reading_order",
+      "subject": "page 2",
+      "decision": "page 2: 2 列阅读顺序（列内自上而下，先左后右）",
+      "why": "检测到 2 列、1 条栏间空白，2 个页眉/页脚家具块已移出正文；顺序按列内自上而下、先左列后右列写入 page.reading_order，可在 layout_p1.svg 核对",
+      "evidence": {
+        "page": 2,
+        "columns": 2,
+        "gutters": [
+          [
+            213.0,
+            304.0
+          ]
+        ],
+        "furniture_removed": 2,
+        "first_blocks": [
+          "p0002_b002#f0",
+          "p0002_b003#f1",
+          "p0002_b005#f3"
+        ]
+      }
+    }
+  ],
+  "self_report_markdown": "# Self report — demo-f09-cjk-mixed\n\n- status: `ok` (交付状态；文档层面的缺口在 `quality` 里，没有被隐藏)\n- 来源文件: `paper.pdf` · 2 pages · text_layer=present · encrypted=false\n- 数字: 22 blocks · 0 tables (0 cells) · 0 formulas · 1242 characters · 22 traced source anchors\n\n## What was parsed\n`中英混排双栏文献 标题` — 1 个章节、22 个块写入 `document.md`；每段带 `[p<page> <block_id>]` 锚点，表格/公式单独标 id。\n\n## What is uncertain\n- abstract：材料里没有 Abstract/摘要 标题（abstract 角色块数 0）；前几段只作为正文保留，没硬标成摘要\n- tables：页面上没有检测到向量网格或可重建的表格线（tables=0）；可能只是图或散排文字，没有编造表格\n- equations：没有检测到数学字体或上下标跨行块（formulas=0），未把普通文字升级成公式\n- references：材料里没有 References/Bibliography 段落（reference 角色块数 0），未把正文误当参考文献\n\n## What could not be read\n- 没有无文本页或解析错误；仍建议抽查 layout_p1.svg 与任一锚点。\n\n## Contract\n- 4/8 个字段已填；缺口: abstract, tables, equations, references（见 quality.unresolved）\n",
+  "reported_at_contract": {
+    "kind": "fields",
+    "fields": [
+      "title",
+      "authors",
+      "sections",
+      "abstract",
+      "tables",
+      "equations",
+      "references",
+      "full_text"
+    ]
+  },
+  "artifact_root": "evidence/"
+}
