@@ -1,0 +1,810 @@
+{
+ "case_id": "demo-notes-gnss-drift",
+ "task": "",
+ "status": "ok",
+ "document": {
+  "path": "D:\\DSH-work\\playground\\product-arena-06-6d8cf72b\\demo\\input\\paper.pdf",
+  "pages": 2,
+  "title": "Thermal Drift Compensation in Low-Cost GNSS Receivers",
+  "authors": [
+   "Alice Chen",
+   "Bob Li"
+  ],
+  "text_layer": "present",
+  "encrypted": false
+ },
+ "card": {
+  "research_question": "Can a low-cost GNSS receiver reach centimetre-level positioning once thermal drift is compensated?",
+  "data": "12 receivers across 3 sites, 18 months of observations",
+  "method_conditions": [
+   "Offline compensation model fitted on the receiver's own temperature records; no external correction service."
+  ],
+  "main_findings": [
+   "Horizontal drift fell from 4.7 m to 1.2 m, with residual error below 0.21 m in 74% of epochs."
+  ],
+  "limitations": [
+   "Only 3 sites, no sub-zero temperatures, and the model was not tested on other receiver models."
+  ],
+  "preconditions": [],
+  "contributions": [],
+  "evidence": [],
+  "missing_fields": [],
+  "completeness": 1.0
+ },
+ "sections": [
+  {
+   "section_id": "s01",
+   "path": [
+    "Front matter"
+   ],
+   "title": "Front matter",
+   "level": 0,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "purpose": "",
+    "approach": "",
+    "results": "",
+    "conclusions": "",
+    "data": "Authors: Alice Chen, Bob Li. Source: Thermal Drift Compensation in Low-Cost GNSS Receivers.",
+    "key_numbers": [],
+    "preconditions": [],
+    "limitations": [],
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b003#f1",
+      "quote": "Alice Chen, Bob Li"
+     }
+    ],
+    "auto": "front_matter"
+   }
+  },
+  {
+   "section_id": "s02",
+   "path": [
+    "Abstract"
+   ],
+   "title": "Abstract",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s02",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b006#f4",
+      "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "Low-cost GNSS receivers drift with temperature, which limits their use in centimetre-level positioning.",
+    "results": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+    "conclusions": "not reported",
+    "data": "Low-cost GNSS receivers drift with temperature, which limits their use in centimetre-level positioning. We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that",
+    "key_numbers": [
+     "12 receivers",
+     "3 s",
+     "18 m",
+     "4.7 m",
+     "1.2 m"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s02c1"
+   }
+  },
+  {
+   "section_id": "s03",
+   "path": [
+    "1 Introduction"
+   ],
+   "title": "1 Introduction",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s03",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b009#f7",
+      "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+    "results": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+    "conclusions": "not reported",
+    "data": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees. Earlier work reported drift of 3-6 m over a diurnal",
+    "key_numbers": [
+     "200",
+     "3",
+     "6 m"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s03c1"
+   }
+  },
+  {
+   "section_id": "s04",
+   "path": [
+    "2 Methods"
+   ],
+   "title": "2 Methods",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s04",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b012#f10",
+      "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier)."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+    "results": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+    "conclusions": "not reported",
+    "data": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier). Each receiver logged at 10 Hz for 18 months and recorded its internal temperature every 60 s.",
+    "key_numbers": [
+     "12",
+     "3 s",
+     "10 Hz",
+     "18 m",
+     "60 s"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s04c1"
+   }
+  },
+  {
+   "section_id": "s05",
+   "path": [
+    "3 Results"
+   ],
+   "title": "3 Results",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s05",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b017#f15",
+      "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+    "results": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+    "conclusions": "not reported",
+    "data": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction. The improvement was consistent at the coastal site, where temperature swings reached 31 degrees.",
+    "key_numbers": [
+     "12 receivers",
+     "95",
+     "4.7 m",
+     "1.2 m",
+     "74%",
+     "31 degrees"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s05c1"
+   }
+  },
+  {
+   "section_id": "s06",
+   "path": [
+    "4 Discussion"
+   ],
+   "title": "4 Discussion",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s06",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b026#f24",
+      "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+    "results": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+    "conclusions": "not reported",
+    "data": "The results suggest that most thermal drift is deterministic and can be modelled from a single on-board sensor. This matters for low-cost networks that cannot afford survey-grade hardware at every",
+    "key_numbers": [
+     "8 s"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s06c1"
+   }
+  },
+  {
+   "section_id": "s07",
+   "path": [
+    "5 Limitations"
+   ],
+   "title": "5 Limitations",
+   "level": 1,
+   "pages": [
+    1,
+    1
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s07",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b029#f27",
+      "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+    "results": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+    "conclusions": "not reported",
+    "data": "Our campaign covers one climate zone and no ionospheric storm periods, so the coefficients should not be transferred to high-latitude sites without refitting. We also did not test receivers older",
+    "key_numbers": [
+     "24"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s07c1"
+   }
+  },
+  {
+   "section_id": "s08",
+   "path": [
+    "References"
+   ],
+   "title": "References",
+   "level": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "chunks": 1,
+   "note": {
+    "section_id": "s08",
+    "evidence": [
+     {
+      "page": 1,
+      "block_id": "p0001_b031#f29",
+      "quote": "[1] Example, A."
+     }
+    ],
+    "purpose": "not reported",
+    "approach": "[1] Example, A.",
+    "results": "[1] Example, A.",
+    "conclusions": "not reported",
+    "data": "[1] Example, A. (2019). Thermal effects in consumer GNSS. J. Nav. 66, 1-14.",
+    "key_numbers": [
+     "1",
+     "2019",
+     "66",
+     "14"
+    ],
+    "preconditions": [],
+    "limitations": [],
+    "confidence": "medium",
+    "chunk_id": "s08c1"
+   }
+  }
+ ],
+ "knowledge": [
+  {
+   "kind": "concept",
+   "term": "GNSS",
+   "aliases": [],
+   "statement": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "section_id": "s02",
+   "chunk_id": "s02c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b006#f4",
+     "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m."
+    },
+    {
+     "page": 1,
+     "block_id": "p0001_b031#f29",
+     "quote": "[1] Example, A."
+    }
+   ],
+   "merged_from": [
+    "s02",
+    "s08"
+   ],
+   "kp_id": "k001"
+  },
+  {
+   "kind": "concept",
+   "term": "Centimetre Level",
+   "aliases": [],
+   "statement": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "section_id": "s02",
+   "chunk_id": "s02c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b006#f4",
+     "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m."
+    }
+   ],
+   "merged_from": [
+    "s02"
+   ],
+   "kp_id": "k002"
+  },
+  {
+   "kind": "concept",
+   "term": "USD",
+   "aliases": [],
+   "statement": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "section_id": "s03",
+   "chunk_id": "s03c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b009#f7",
+     "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees."
+    }
+   ],
+   "merged_from": [
+    "s03"
+   ],
+   "kp_id": "k003"
+  },
+  {
+   "kind": "concept",
+   "term": "Attractive",
+   "aliases": [],
+   "statement": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "section_id": "s03",
+   "chunk_id": "s03c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b009#f7",
+     "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees."
+    }
+   ],
+   "merged_from": [
+    "s03"
+   ],
+   "kp_id": "k004"
+  },
+  {
+   "kind": "concept",
+   "term": "Deployed",
+   "aliases": [],
+   "statement": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "section_id": "s04",
+   "chunk_id": "s04c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b012#f10",
+     "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier)."
+    }
+   ],
+   "merged_from": [
+    "s04"
+   ],
+   "kp_id": "k005"
+  },
+  {
+   "kind": "concept",
+   "term": "Rooftop",
+   "aliases": [],
+   "statement": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "section_id": "s04",
+   "chunk_id": "s04c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b012#f10",
+     "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier)."
+    }
+   ],
+   "merged_from": [
+    "s04"
+   ],
+   "kp_id": "k006"
+  },
+  {
+   "kind": "concept",
+   "term": "Percentile",
+   "aliases": [],
+   "statement": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "section_id": "s05",
+   "chunk_id": "s05c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b017#f15",
+     "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction."
+    }
+   ],
+   "merged_from": [
+    "s05"
+   ],
+   "kp_id": "k007"
+  },
+  {
+   "kind": "concept",
+   "term": "Reduction",
+   "aliases": [],
+   "statement": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "section_id": "s05",
+   "chunk_id": "s05c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b017#f15",
+     "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction."
+    }
+   ],
+   "merged_from": [
+    "s05"
+   ],
+   "kp_id": "k008"
+  },
+  {
+   "kind": "concept",
+   "term": "Satellites",
+   "aliases": [],
+   "statement": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+   "section_id": "s06",
+   "chunk_id": "s06c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b026#f24",
+     "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled."
+    }
+   ],
+   "merged_from": [
+    "s06"
+   ],
+   "kp_id": "k009"
+  },
+  {
+   "kind": "concept",
+   "term": "Visible",
+   "aliases": [],
+   "statement": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+   "section_id": "s06",
+   "chunk_id": "s06c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b026#f24",
+     "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled."
+    }
+   ],
+   "merged_from": [
+    "s06"
+   ],
+   "kp_id": "k010"
+  },
+  {
+   "kind": "concept",
+   "term": "Warm Up",
+   "aliases": [],
+   "statement": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "section_id": "s07",
+   "chunk_id": "s07c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b029#f27",
+     "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day."
+    }
+   ],
+   "merged_from": [
+    "s07"
+   ],
+   "kp_id": "k011"
+  },
+  {
+   "kind": "concept",
+   "term": "Requirement",
+   "aliases": [],
+   "statement": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "section_id": "s07",
+   "chunk_id": "s07c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b029#f27",
+     "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day."
+    }
+   ],
+   "merged_from": [
+    "s07"
+   ],
+   "kp_id": "k012"
+  },
+  {
+   "kind": "concept",
+   "term": "Effects",
+   "aliases": [],
+   "statement": "[1] Example, A.",
+   "section_id": "s08",
+   "chunk_id": "s08c1",
+   "evidence": [
+    {
+     "page": 1,
+     "block_id": "p0001_b031#f29",
+     "quote": "[1] Example, A."
+    }
+   ],
+   "merged_from": [
+    "s08"
+   ],
+   "kp_id": "k013"
+  }
+ ],
+ "knowledge_count": 13,
+ "tables": [
+  {
+   "table_id": "p0001_t01",
+   "page": 1,
+   "last_page": 1,
+   "rows": [
+    [
+     "Site",
+     "Median drift before (m)",
+     "Median drift after (m)"
+    ],
+    [
+     "Rooftop",
+     "4.9",
+     "1.1"
+    ],
+    [
+     "Courtyard",
+     "4.1",
+     "1.6"
+    ],
+    [
+     "Coastal pier",
+     "5.2",
+     "1.0"
+    ]
+   ],
+   "markdown": "| Site | Median drift before (m) | Median drift after (m) |\n|---|---|---|\n| Rooftop | 4.9 | 1.1 |\n| Courtyard | 4.1 | 1.6 |\n| Coastal pier | 5.2 | 1.0 |",
+   "continued": null
+  }
+ ],
+ "equations": [
+  {
+   "formula_id": "p0001_b015#f13",
+   "page": 1,
+   "block_id": "p0001_b015#f13",
+   "bbox": [
+    60.0,
+    723.1,
+    213.14,
+    739.64
+   ],
+   "text": "sigma = sqrt(k²* dT²+ tau²) (1)",
+   "structured": "sigma = sqrt(k^{2}* dT^{2}+ tau^{2}) (1)",
+   "latex_hint": "sigma = sqrt(k^{2}* dT^{2}+ tau^{2}) (1)",
+   "latex_hint_kind": "derived_not_verified",
+   "segments": [
+    {
+     "t": "sigma = sqrt(k",
+     "kind": "inline",
+     "font": "Times-Roman"
+    },
+    {
+     "t": "2",
+     "kind": "sup",
+     "font": "Times-Roman"
+    },
+    {
+     "t": "* dT",
+     "kind": "inline",
+     "font": "Times-Roman"
+    },
+    {
+     "t": "2",
+     "kind": "sup",
+     "font": "Times-Roman"
+    },
+    {
+     "t": "+ tau",
+     "kind": "inline",
+     "font": "Times-Roman"
+    },
+    {
+     "t": "2",
+     "kind": "sup",
+     "font": "Times-Roman"
+    },
+    {
+     "t": ") (1)",
+     "kind": "inline",
+     "font": "Times-Roman"
+    }
+   ],
+   "eqno": "1",
+   "display": true,
+   "symbols": [
+    "+",
+    "="
+   ]
+  },
+  {
+   "formula_id": "p0001_b023#f21",
+   "page": 1,
+   "block_id": "p0001_b023#f21",
+   "bbox": [
+    306.5,
+    324.75,
+    516.8,
+    375.51
+   ],
+   "text": "Table ¹. Per⁻sⁱte medⁱaⁿ drⁱft before aⁿd after compeⁿsatⁱoⁿ.Table 1 summarises the per-site medians. Thecourtyard site improved least because itstemperature range was only 9 degrees.",
+   "structured": "^{Table 1. Per-site median drift before and after compensation.}Table 1 summarises the per-site medians. Thecourtyard site improved least because itstemperature range was only 9 degrees.",
+   "latex_hint": "^{Table 1. Per-site median drift before and after compensation.}Table 1 summarises the per-site medians. Thecourtyard site improved least because itstemperature range was only 9 degrees.",
+   "latex_hint_kind": "derived_not_verified",
+   "segments": [
+    {
+     "t": "Table 1. Per-site median drift before and after compensation.",
+     "kind": "sup",
+     "font": "Helvetica"
+    },
+    {
+     "t": "Table 1 summarises the per-site medians. Thecourtyard site improved least because itstemperature range was only 9 degrees.",
+     "kind": "inline",
+     "font": "Helvetica"
+    }
+   ],
+   "eqno": null,
+   "display": false,
+   "symbols": [
+    "-"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "page": 1,
+   "block_id": "p0001_b003#f1",
+   "section_id": "s01",
+   "quote": "Alice Chen, Bob Li",
+   "text_sha256": "43edf15703fa199848a64b1af8dd18efb0157ff8078573705a08a0c8fa4cbf0c"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b006#f4",
+   "section_id": "s02",
+   "quote": "We evaluate 12 receivers across 3 sites over 18 months and propose a compensation model that reduces horizontal drift from 4.7 m to 1.2 m.",
+   "text_sha256": "e1a858cb849be158cb6dad502adca7dce9c07b6632d251601e994db5f9ecfb97"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b009#f7",
+   "section_id": "s03",
+   "quote": "Consumer-grade receivers are attractive because they cost less than 200 USD, but their oscillators react to temperature changes of a few degrees.",
+   "text_sha256": "22bfd30784574fa54513e75c316aed123eb1ee52c1c609ea87ecebdfcc9569ff"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b012#f10",
+   "section_id": "s04",
+   "quote": "We deployed 12 u-blox receivers at 3 sites (rooftop, courtyard, and coastal pier).",
+   "text_sha256": "de4f201a10a2d4a9c72a16e25d791bd8fb4d13bd19fa186f8104dc08b93f432c"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b017#f15",
+   "section_id": "s05",
+   "quote": "Across all 12 receivers, the 95th percentile drift fell from 4.7 m to 1.2 m, a 74% reduction.",
+   "text_sha256": "dcea4879c96b4f6150fd4e77655e06996f808dcc2c8c8a556c4cdba8c62a3f63"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b026#f24",
+   "section_id": "s06",
+   "quote": "The compensation is only valid while at least 8 satellites are visible; below that threshold the fit becomes unstable and the correction should be disabled.",
+   "text_sha256": "4c6623d274b4f28d06ac9569979a492890323dc089418abcfe0e04e3ac180f64"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b029#f27",
+   "section_id": "s07",
+   "quote": "Finally, the 24-hour warm-up requirement means the method cannot be used in short surveys that last less than a day.",
+   "text_sha256": "61f09a5e819568f82eea26628c307be70c9c49724501e88727ff71831be7ce09"
+  },
+  {
+   "page": 1,
+   "block_id": "p0001_b031#f29",
+   "section_id": "s08",
+   "quote": "[1] Example, A.",
+   "text_sha256": "7ac03ce48ae05d87244c689b10a6d8a71ddab8a8158ee37cd087fad2686cd289"
+  }
+ ],
+ "qa": {
+  "sections": 8,
+  "covered": 8,
+  "coverage": 1.0,
+  "anchors": 22,
+  "anchor_validity": 1.0,
+  "issues": 0,
+  "by_kind": {},
+  "by_severity": {
+   "high": 0,
+   "medium": 0,
+   "low": 0
+  },
+  "knowledge_items": 13,
+  "score": 1.0,
+  "threshold": 0.8,
+  "passed": true
+ },
+ "uncertainty": [
+  "contract field 'uncertainty' has no direct artifact; see notes.md"
+ ],
+ "notes": [
+  "notes in the paper's own section order",
+  "every field carries a page+block anchor"
+ ],
+ "artifacts": {
+  "notes_md": "notes.md",
+  "card": "card.json",
+  "knowledge": "knowledge.json",
+  "qa_report": "qa_report.json",
+  "sections": "sections.json",
+  "coverage_svg": "coverage.svg"
+ },
+ "contract": {
+  "mode": "fields",
+  "fields": {
+   "notes": "notes.md",
+   "card": "card.json",
+   "knowledge": "knowledge.json",
+   "qa_report": "qa_report.json",
+   "uncertainty": null
+  }
+ }
+}
