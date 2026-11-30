@@ -1,0 +1,61 @@
+{
+  "coverage": {
+    "units": 9,
+    "units_with_anchor": 9,
+    "protected_spans_expected": 22,
+    "protected_spans_unique": 22,
+    "unit_coverage": 1.0,
+    "span_uniqueness": 1.0
+  },
+  "verification": {
+    "defects_injected": 5,
+    "defects_detected": 5,
+    "recall": 1.0,
+    "rows": [
+      {
+        "defect": "rounded_number",
+        "detected": true,
+        "checks": "audit + glossary",
+        "evidence": "number '2.3' occurs 1 time(s) in the source but fewer times in the translation"
+      },
+      {
+        "defect": "dropped_citation",
+        "detected": true,
+        "checks": "audit + glossary",
+        "evidence": "number '12' occurs 1 time(s) in the source but fewer times in the translation"
+      },
+      {
+        "defect": "dropped_figure_ref",
+        "detected": true,
+        "checks": "audit + glossary",
+        "evidence": "number '1' occurs 1 time(s) in the source but fewer times in the translation"
+      },
+      {
+        "defect": "term_swap",
+        "detected": true,
+        "checks": "audit + glossary",
+        "evidence": ""
+      },
+      {
+        "defect": "dropped_placeholder",
+        "detected": true,
+        "checks": "restore/placeholder accounting",
+        "evidence": "protected quantity '100 GHz' is absent from the translation"
+      }
+    ]
+  },
+  "budget": {
+    "units": 9,
+    "chunks": 2,
+    "requests_per_pass": 2,
+    "requests_with_one_retry": 4,
+    "within_request_budget": true,
+    "deterministic_seconds": 0.0,
+    "seconds_budget": 900
+  },
+  "baseline": {
+    "note": "A plain model translation has no deterministic checks: it catches 0 of the injected defects and gives no guarantee that numbers survive.",
+    "defects_detected": 0,
+    "recall": 0.0
+  }
+}
