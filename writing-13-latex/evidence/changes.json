@@ -1,0 +1,191 @@
+{
+ "changes": [
+  {
+   "file": "main.tex",
+   "kind": "move_cleveref",
+   "line": 4,
+   "before": "\\usepackage{cleveref}",
+   "after": "\\usepackage{cleveref} (moved after hyperref)",
+   "basis": "cleveref patches hyperref's reference format; loading it first makes \\cref print raw labels.",
+   "risk": "low",
+   "reason": "cleveref patches hyperref's reference format; loading it first makes \\cref print raw labels.",
+   "reversible": true,
+   "hunk": {
+    "old_start": 3,
+    "old_lines": 4,
+    "new_start": 3,
+    "new_lines": 4,
+    "body": [
+     " \\usepackage{amsmath}\n",
+     "-\\usepackage{cleveref}\n",
+     "-\\usepackage{hyperref}\n",
+     "+\\usepackage{hyperref}\n",
+     "+\\usepackage{cleveref}\n",
+     " \\usepackage{natbib}\n"
+    ],
+    "delta": 0
+   }
+  },
+  {
+   "file": "main.tex",
+   "kind": "insert_packages",
+   "line": 7,
+   "offset": 172,
+   "insert": "\n\\usepackage{booktabs}\n\\usepackage{float}\n\\usepackage{comment}",
+   "before": "",
+   "after": "\\usepackage{booktabs} \\usepackage{float} \\usepackage{comment}",
+   "basis": "The document uses commands provided by booktabs, float, comment, but the packages are not loaded in the preamble.",
+   "risk": "low",
+   "reason": "The document uses commands provided by booktabs, float, comment, but the packages are not loaded in the preamble.",
+   "reversible": true,
+   "hunk": {
+    "old_start": 7,
+    "old_lines": 2,
+    "new_start": 7,
+    "new_lines": 5,
+    "body": [
+     " \\usepackage{graphicx}\n",
+     "+\\usepackage{booktabs}\n",
+     "+\\usepackage{float}\n",
+     "+\\usepackage{comment}\n",
+     " \n"
+    ],
+    "delta": 3
+   }
+  },
+  {
+   "file": "sections/methods.tex",
+   "kind": "deprecate_switch",
+   "line": 3,
+   "before": "\\bf",
+   "after": "\\bfseries",
+   "basis": "\\bf is a TeX-2 switch; the modern class-agnostic spelling is \\bfseries.",
+   "risk": "low",
+   "count": 1,
+   "reason": "\\bf is a TeX-2 switch; the modern class-agnostic spelling is \\bfseries.",
+   "reversible": true,
+   "hunk": {
+    "old_start": 2,
+    "old_lines": 3,
+    "new_start": 2,
+    "new_lines": 3,
+    "body": [
+     " Each receiver is placed in a thermal chamber and sampled every 30 s. The\n",
+     "-\\bf baseline is a plain least-squares fit.\n",
+     "+\\bfseries baseline is a plain least-squares fit.\n",
+     " \n"
+    ],
+    "delta": 0
+   }
+  },
+  {
+   "file": "main.tex",
+   "kind": "rename_label",
+   "line": 30,
+   "before": "\\label{sec:intro}",
+   "after": "\\label{sec:intro:dup}",
+   "basis": "Two definitions of the same label means the later one silently wins; renaming the later definition keeps every existing \\ref pointing at the original target.",
+   "risk": "low",
+   "reason": "Two definitions of the same label means the later one silently wins; renaming the later definition keeps every existing \\ref pointing at the original target.",
+   "reversible": true,
+   "hunk": {
+    "old_start": 29,
+    "old_lines": 3,
+    "new_start": 32,
+    "new_lines": 3,
+    "body": [
+     " \n",
+     "-\\section{Introduction}\\label{sec:intro}\n",
+     "+\\section{Introduction}\\label{sec:intro:dup}\n",
+     " The duplicated label above is deliberate: the second definition wins silently.\n"
+    ],
+    "delta": 0
+   }
+  },
+  {
+   "file": "main.tex",
+   "kind": "close_brace",
+   "line": 53,
+   "before": "unbalanced '{' (argument never closed)",
+   "after": "inserted '}' just before \\end{document}",
+   "basis": "A single net-unclosed brace cannot be closed at the opening line without cutting the argument short; closing immediately before \\end{document} restores balance for all text that follows.",
+   "risk": "medium",
+   "reason": "A single net-unclosed brace cannot be closed at the opening line without cutting the argument short; closing immediately before \\end{document} restores balance for all text that follows.",
+   "reversible": true,
+   "hunk": {
+    "old_start": 61,
+    "old_lines": 2,
+    "new_start": 64,
+    "new_lines": 3,
+    "body": [
+     " \\bibliography{refs}\n",
+     "+}\n",
+     " \\end{document}\n"
+    ],
+    "delta": 1
+   }
+  }
+ ],
+ "refused": [
+  {
+   "file": "main.tex",
+   "line": 24,
+   "kind": "undefined_citation",
+   "message": "citation key 'ghost2024' is not in any bibliography file",
+   "needs_human": true,
+   "reason": "The bibliography entry must be added with real metadata, not a stub."
+  },
+  {
+   "file": "main.tex",
+   "line": 27,
+   "kind": "undefined_reference",
+   "message": "\\ref{fig:results_missing} has no matching \\label",
+   "needs_human": true,
+   "reason": "The target label does not exist yet; inventing one would hide a real missing figure."
+  },
+  {
+   "file": "main.tex",
+   "line": 54,
+   "kind": "env_mismatch",
+   "message": "\\end{enumerate} at line 54 closes \\begin{itemize} opened at line 51",
+   "needs_human": true,
+   "reason": "Which side is wrong (the \\begin or the \\end) cannot be inferred safely."
+  },
+  {
+   "file": "sections/intro_extra.tex",
+   "line": 5,
+   "kind": "math_delimiter",
+   "message": "odd number of $ delimiters (unclosed inline math)",
+   "needs_human": true,
+   "reason": "A missing $ changes where math begins; only the author can say which side is math."
+  },
+  {
+   "file": "sections/intro_extra.tex",
+   "line": 9,
+   "kind": "graphics_missing",
+   "message": "figure file 'figures/missing_plot.png' not found",
+   "needs_human": true,
+   "reason": "The figure file is absent; a placeholder would compile but be wrong."
+  },
+  {
+   "file": "main.tex",
+   "line": 38,
+   "kind": "table_columns",
+   "message": "table rows have 4 cells but the column spec declares 3",
+   "needs_human": true,
+   "reason": "The extra '&' may be a real missing column or a typo; decided by the author."
+  }
+ ],
+ "counts": {
+  "applied": 5,
+  "refused": 6,
+  "files_touched": 2
+ },
+ "out_dir": "D:\\DSH-work\\playground\\product-arena-07-865de7e4\\tmp\\wdemo2\\fixed\\src",
+ "verification": {
+  "patch_verified": true,
+  "patch_hunks": 5,
+  "patch_location": "diff.patch",
+  "problems": []
+ }
+}
