@@ -1,0 +1,45 @@
+# Runtime description for the evaluation image.
+entrypoint: python3 scripts/cli.py all --input /input --work /app/work --out /app/output
+language: python
+python: ">=3.10"
+dependencies:
+  required: []            # standard library only
+  optional:
+    - name: none          # the checker never needs third-party packages
+system_tools:
+  - name: latexmk         # preferred single command when present
+  - name: xelatex
+  - name: pdflatex
+  - name: lualatex
+  - name: bibtex
+environment:
+  LATEX_INPUT: /input
+  LATEX_WORK: /app/work
+  LATEX_OUT: /app/output
+limits:
+  skill_text_files: 50
+  skill_file_bytes: 512000
+  skill_total_bytes: 2097152
+  symlinks: false
+degradation:
+  - condition: no TeX engine on PATH
+    behaviour: static diagnosis and repairs still run; build_report.compile_not_verified is true and the exact commands are recorded
+  - condition: no .bib file
+    behaviour: citation checks report missing_bibliography instead of undefined_citation noise
+  - condition: unreadable encoding
+    behaviour: file is read as utf-8, utf-8-sig, gb18030 then latin-1; undecodable bytes become U+FFFD and raise encoding_error
+  - condition: project has no main .tex
+    behaviour: exit code 3 with a message naming the directory searched
+  - condition: fixer cannot decide
+    behaviour: the finding goes to changes.json.refused with needs_human true and a written reason
+resources:
+  - docs/00-overview.md
+  - docs/01-method.md
+  - docs/02-usage.md
+  - docs/03-contract.md
+  - docs/04-benchmark.md
+  - docs/05-limitations.md
+  - docs/06-evidence-index.md
+  - docs/07-reviewer-guide.md
+  - examples/example-main.tex
+  - examples/example-run.md
