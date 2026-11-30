@@ -1,0 +1,238 @@
+{
+  "case_id": "example-minimal",
+  "status": "partial",
+  "self_check": {
+    "score": 0.8182,
+    "passed": false,
+    "threshold": 0.8,
+    "issues": [
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "settings.software"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "params.weight_decay"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.name"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.version"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.size"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.split"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.preprocessing"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "datasets.randomness"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "baselines.name"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "baselines.version"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "baselines.budget"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "baselines.metric"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "baselines.statistics"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "repro.code_version"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "repro.environment"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "repro.train_command"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "repro.data_access"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "repro.eval_command"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "limits.dataset_shift"
+      },
+      {
+        "check": "C02",
+        "title": "Seven element categories are filled (coverage matrix)",
+        "severity": "high",
+        "message": "limits.uncertainty"
+      },
+      {
+        "check": "C04",
+        "title": "No fabricated numbers (every number is in the materials)",
+        "severity": "high",
+        "message": "line 49: 2 (- **Seeds and repeats**: 5, 17 ^[src:config.yaml:3]; repeats: 2 ^[src:config.yaml:3].)"
+      },
+      {
+        "check": "C04",
+        "title": "No fabricated numbers (every number is in the materials)",
+        "severity": "high",
+        "message": "line 49: 2 (- **Seeds and repeats**: 5, 17 ^[src:config.yaml:3]; repeats: 2 ^[src:config.yaml:3].)"
+      }
+    ],
+    "counts": {
+      "high": 2,
+      "medium": 0,
+      "low": 0,
+      "failed": 2
+    },
+    "checks": 11,
+    "penalty": 6.0
+  },
+  "gap_counts": {
+    "total": 29,
+    "high": 13,
+    "medium": 11,
+    "low": 5,
+    "by_category": {
+      "repro": 6,
+      "settings": 1,
+      "params": 1,
+      "datasets": 12,
+      "baselines": 7,
+      "limits": 2
+    }
+  },
+  "uncertainty": [
+    "high-severity gap G01: repro.code_version",
+    "high-severity gap G02: repro.data_access",
+    "high-severity gap G03: repro.environment",
+    "high-severity gap G04: repro.eval_command",
+    "high-severity gap G05: repro.train_command",
+    "high-severity gap G08: params.weight_decay"
+  ],
+  "notes": [
+    "generated by methods-experiments-writer: deterministic extraction, no model call, no network",
+    "language=en; methods=15100 chars, experiments=2515 chars; 36 source markers, 0 conflict markers",
+    "evidence-only contract: every number in the sections carries ^[src:file:line] or ^[calc:file], or is listed as not stated; nothing was invented",
+    "follow-up checklist: 29 gap(s) (13 high); 3 material file(s) read",
+    "self-check: score 0.8182, passed=False, issues=22"
+  ],
+  "artifact_names": [
+    "methods.md",
+    "experiments.md",
+    "elements.json",
+    "gaps.md",
+    "evidence_index.md",
+    "self_report.md",
+    "self_check.md",
+    "pipeline.svg",
+    "coverage.svg",
+    "provenance.svg",
+    "design.svg"
+  ],
+  "output_contract": {
+    "fields": {
+      "methods": "produced",
+      "experiments": "produced",
+      "parameters": "produced",
+      "evidence": "produced",
+      "checks": "produced",
+      "uncertainty": "produced"
+    },
+    "unmapped": []
+  },
+  "rubric_evidence": [
+    {
+      "criterion_id": "completeness",
+      "artifact": "methods.md",
+      "locator": "methods.md:100-111"
+    },
+    {
+      "criterion_id": "accuracy",
+      "artifact": "methods.md",
+      "locator": "methods.md:66"
+    },
+    {
+      "criterion_id": "executability",
+      "artifact": "methods.md",
+      "locator": "methods.md:79-85"
+    },
+    {
+      "criterion_id": "accountability",
+      "artifact": "gaps.md",
+      "locator": "gaps.md:5-35"
+    }
+  ],
+  "completeness": {
+    "totals": {
+      "required": 35,
+      "filled": 15,
+      "followup": 0,
+      "missing": 20
+    },
+    "missing": 20,
+    "needs_followup": 0
+  },
+  "methods_markdown_excerpt": "see methods_excerpt.md (first 2600 characters of 15100)",
+  "experiments_markdown_excerpt": "## Experiments\n\n### Evaluation protocol\n\n- Checkpoint selection: per-epoch model selection (highest validation accuracy).\n- Final evaluation: final reported numbers only; selection must not use it; metrics: accuracy ^[src:config.yaml:12].\n\n### Metrics and how they are computed\n\n- not stated in the materials.\n\n### Results across seeds\n\n- not stated in the materials.\n\n### Comparison with the baselines\n\n- not stated in the materials.\n\n### What the reported numbers do and do not support\n\n- Conclusions are limited to the conditions measured above; the statements below name the scenario in which each number stops being valid.\n- results were measured on one hardware and software stack; changing the GPU model, cuDNN version or framework build may move accuracy beyond the reported seed spread\n- all numbers are from one dataset (gnss-drift v2.1) and one model family (resnet18); no cross-dataset or"
+}
