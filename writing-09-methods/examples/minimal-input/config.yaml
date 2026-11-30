@@ -1,0 +1,12 @@
+project: minimal-drift-classifier
+seed: 5
+seeds: [5, 17]
+data:
+  root: data/drift-mini
+training:
+  epochs: 12
+  batch_size: 32
+  optimizer: adamw
+  lr: 5.0e-4
+evaluation:
+  metrics: [accuracy]
