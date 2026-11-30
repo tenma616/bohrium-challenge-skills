@@ -1,0 +1,381 @@
+{
+ "findings": [
+  {
+   "kind": "package_order",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 4,
+   "message": "cleveref is loaded before hyperref",
+   "detail": "cleveref must come after hyperref; otherwise cross-references print the raw label name instead of 'Figure 3'.",
+   "fixable": true,
+   "rule": "packages/order/cleveref",
+   "col": 1,
+   "locator": "main.tex:4:1",
+   "snippet": "\\usepackage{cleveref}",
+   "rule_family": "packages",
+   "rule_family_label": "packages: declaration, load order, conflicts",
+   "suggestion": "Load cleveref immediately after hyperref (the mechanical case); other load-order changes are the author's call.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "duplicate_label",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 21,
+   "message": "label 'sec:intro' defined 2 times",
+   "detail": "Later definitions win in LaTeX, so the earlier reference silently points to the wrong object. Places: main.tex:21; main.tex:30",
+   "fixable": true,
+   "rule": "refs/duplicate",
+   "key": "sec:intro",
+   "places": [
+    {
+     "file": "main.tex",
+     "line": 21
+    },
+    {
+     "file": "main.tex",
+     "line": 30
+    }
+   ],
+   "col": 23,
+   "locator": "main.tex:21:23",
+   "snippet": "\\section{Introduction}\\label{sec:intro}",
+   "rule_family": "refs",
+   "rule_family_label": "cross references: labels and \\ref targets",
+   "suggestion": "Keep the first \\label{sec:intro} and rename the later definition to sec:intro:dup; references that meant the later object must be updated by hand.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "undefined_citation",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 24,
+   "message": "citation key 'ghost2024' is not in any bibliography file",
+   "detail": "TeX will print [?] and 'Citation undefined' unless a matching entry exists in the .bib file.",
+   "fixable": false,
+   "rule": "cites/undefined",
+   "key": "ghost2024",
+   "col": 45,
+   "locator": "main.tex:24:45",
+   "snippet": "30 $^\\circ$C range \\citep{smith2019thermal, ghost2024}.",
+   "rule_family": "cites",
+   "rule_family_label": "citations: \\cite keys versus the .bib records",
+   "suggestion": "Add a .bib record for 'ghost2024' with real metadata, or remove the citation; a stub record would compile but misattribute.",
+   "not_auto_fixable_reason": "The bibliography entry must be added with real metadata, not a stub.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "undefined_reference",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 27,
+   "message": "\\ref{fig:results_missing} has no matching \\label",
+   "detail": "TeX compiles but prints '??' and a warning; the reading copy then carries a broken pointer.",
+   "fixable": false,
+   "rule": "refs/undefined",
+   "col": 12,
+   "locator": "main.tex:27:12",
+   "snippet": "Figure~\\ref{fig:results_missing} shows the drift curve; Table~\\ref{tab:params} lists settings.",
+   "rule_family": "refs",
+   "rule_family_label": "cross references: labels and \\ref targets",
+   "suggestion": "Create the target with \\label{{{key}}} on the object the sentence means, or drop the \\ref if no such object exists.",
+   "not_auto_fixable_reason": "The target label does not exist yet; inventing one would hide a real missing figure.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "package_missing",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 39,
+   "message": "package 'booktabs' is not loaded but required by \\toprule, \\midrule, \\bottomrule",
+   "detail": "Add \\usepackage{booktabs} to the preamble (before \\begin{document}).",
+   "fixable": true,
+   "rule": "packages/booktabs",
+   "package": "booktabs",
+   "commands": [
+    "\\toprule",
+    "\\midrule",
+    "\\bottomrule"
+   ],
+   "col": 1,
+   "locator": "main.tex:39:1",
+   "snippet": "\\toprule",
+   "rule_family": "packages",
+   "rule_family_label": "packages: declaration, load order, conflicts",
+   "suggestion": "Add \\usepackage{booktabs} to the preamble before \\begin{document}; the commands that needed it then resolve.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "brace_imbalance",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 53,
+   "message": "1 unclosed '{' brace(s) at end of file",
+   "detail": "An unclosed brace swallows the rest of the file; TeX reports 'File ended while scanning use of ...' far from the real cause.",
+   "fixable": true,
+   "rule": "structure/brace",
+   "opener_line": 53,
+   "opener_offset": 1531,
+   "col": 16,
+   "locator": "main.tex:53:16",
+   "snippet": "\\item \\textbf{drift saturates",
+   "rule_family": "structure",
+   "rule_family_label": "structure: environment / brace / math delimiter balance",
+   "suggestion": "Close the macro argument opened on the cited line; a single net-open brace is closed immediately before \\end{document}.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "env_mismatch",
+   "severity": "high",
+   "file": "main.tex",
+   "line": 54,
+   "message": "\\end{enumerate} at line 54 closes \\begin{itemize} opened at line 51",
+   "detail": "Environment nesting must be balanced before TeX can typeset.",
+   "fixable": false,
+   "rule": "structure/env",
+   "col": 1,
+   "locator": "main.tex:54:1",
+   "snippet": "\\end{enumerate}",
+   "rule_family": "structure",
+   "rule_family_label": "structure: environment / brace / math delimiter balance",
+   "suggestion": "Decide which side is wrong: rename the \\end to the opener's name, or fix the \\begin it should close.",
+   "not_auto_fixable_reason": "Which side is wrong (the \\begin or the \\end) cannot be inferred safely.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "math_delimiter",
+   "severity": "high",
+   "file": "sections/intro_extra.tex",
+   "line": 5,
+   "message": "odd number of $ delimiters (unclosed inline math)",
+   "detail": "Unbalanced math delimiters break the following paragraph, not the line where the mistake is visible.",
+   "fixable": false,
+   "rule": "structure/math",
+   "offset": 177,
+   "col": 28,
+   "locator": "sections/intro_extra.tex:5:28",
+   "snippet": "Inline math is opened here $E = mc^2 and never closed on this line.",
+   "rule_family": "structure",
+   "rule_family_label": "structure: environment / brace / math delimiter balance",
+   "suggestion": "Add the missing '$' on the side where the sentence is mathematical, then re-read the paragraph after it -- TeX reports the failure there.",
+   "not_auto_fixable_reason": "A missing $ changes where math begins; only the author can say which side is math.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "graphics_missing",
+   "severity": "high",
+   "file": "sections/intro_extra.tex",
+   "line": 9,
+   "message": "figure file 'figures/missing_plot.png' not found",
+   "detail": "TeX aborts with 'File ... not found' only when the float is actually typeset, which can be pages later.",
+   "fixable": false,
+   "rule": "graphics/missing",
+   "col": 1,
+   "locator": "sections/intro_extra.tex:9:1",
+   "snippet": "\\includegraphics[width=0.8\\linewidth]{figures/missing_plot.png}",
+   "rule_family": "graphics",
+   "rule_family_label": "graphics: figure file presence and path",
+   "suggestion": "Put the figure file at the declared path, or correct the path/extension in \\includegraphics.",
+   "not_auto_fixable_reason": "The figure file is absent; a placeholder would compile but be wrong.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "float_H_without_float",
+   "severity": "medium",
+   "file": "main.tex",
+   "line": 36,
+   "message": "[H] placement is used without the float package",
+   "detail": "Without \\usepackage{float}, [H] is silently ignored and the float moves.",
+   "fixable": true,
+   "rule": "floats/H",
+   "col": 14,
+   "locator": "main.tex:36:14",
+   "snippet": "\\begin{table}[H]",
+   "rule_family": "floats",
+   "rule_family_label": "floats: placement specifiers",
+   "suggestion": "Add \\usepackage{float} after the last preamble package so [H] is honoured instead of silently ignored.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "table_columns",
+   "severity": "medium",
+   "file": "main.tex",
+   "line": 38,
+   "message": "table rows have 4 cells but the column spec declares 3",
+   "detail": "Extra '&' shifts every later cell right and usually produces 'Extra alignment tab has been changed to \\cr'.",
+   "fixable": false,
+   "rule": "tables/columns",
+   "col": 1,
+   "locator": "main.tex:38:1",
+   "snippet": "\\begin{tabular}{lcc}",
+   "rule_family": "tables",
+   "rule_family_label": "tables: column specification versus row cells",
+   "suggestion": "Remove the extra '&' in the cited row, or add the column to the tabular specification -- only the author knows which cells were intended.",
+   "not_auto_fixable_reason": "The extra '&' may be a real missing column or a typo; decided by the author.",
+   "fix_status": "refused"
+  },
+  {
+   "kind": "comment_env_without_package",
+   "severity": "medium",
+   "file": "main.tex",
+   "line": 56,
+   "message": "\\begin{comment} is used without the comment package",
+   "detail": "The environment is then undefined and TeX stops at the first line of it.",
+   "fixable": true,
+   "rule": "packages/comment",
+   "col": 1,
+   "locator": "main.tex:56:1",
+   "snippet": "\\begin{comment}",
+   "rule_family": "packages",
+   "rule_family_label": "packages: declaration, load order, conflicts",
+   "suggestion": "Add \\usepackage{comment} to the preamble.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  },
+  {
+   "kind": "unused_bib_entry",
+   "severity": "low",
+   "file": "refs.bib",
+   "line": 1,
+   "message": "bibliography entry 'smith2019dup' is never cited",
+   "detail": "Unused entries are not an error, but they mean the list and the text have drifted apart.",
+   "fixable": false,
+   "rule": "cites/unused",
+   "key": "smith2019dup",
+   "col": 1,
+   "locator": "refs.bib:1:1",
+   "snippet": "",
+   "rule_family": "cites",
+   "rule_family_label": "citations: \\cite keys versus the .bib records",
+   "suggestion": "Either cite 'smith2019dup' in the text or delete the record, whichever matches the author's intent.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "manual-review"
+  },
+  {
+   "kind": "unused_bib_entry",
+   "severity": "low",
+   "file": "refs.bib",
+   "line": 1,
+   "message": "bibliography entry 'never2022unused' is never cited",
+   "detail": "Unused entries are not an error, but they mean the list and the text have drifted apart.",
+   "fixable": false,
+   "rule": "cites/unused",
+   "key": "never2022unused",
+   "col": 1,
+   "locator": "refs.bib:1:1",
+   "snippet": "",
+   "rule_family": "cites",
+   "rule_family_label": "citations: \\cite keys versus the .bib records",
+   "suggestion": "Either cite 'never2022unused' in the text or delete the record, whichever matches the author's intent.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "manual-review"
+  },
+  {
+   "kind": "deprecated_command",
+   "severity": "low",
+   "file": "sections/methods.tex",
+   "line": 3,
+   "message": "deprecated command \\bf",
+   "detail": "use \\bfseries{} instead; the old two-letter switches break in modern classes.",
+   "fixable": true,
+   "rule": "style/deprecated",
+   "command": "\\bf",
+   "col": 1,
+   "locator": "sections/methods.tex:3:1",
+   "snippet": "\\bf baseline is a plain least-squares fit.",
+   "rule_family": "style",
+   "rule_family_label": "style: deprecated TeX-2 switches",
+   "suggestion": "Replace \\bf with its modern counterpart; the two-letter switches are not class-agnostic.",
+   "not_auto_fixable_reason": null,
+   "fix_status": "applied"
+  }
+ ],
+ "summary": {
+  "findings": 15,
+  "by_severity": {
+   "high": 9,
+   "medium": 3,
+   "low": 3
+  },
+  "by_kind": {
+   "package_order": 1,
+   "duplicate_label": 1,
+   "undefined_citation": 1,
+   "undefined_reference": 1,
+   "package_missing": 1,
+   "brace_imbalance": 1,
+   "env_mismatch": 1,
+   "math_delimiter": 1,
+   "graphics_missing": 1,
+   "float_H_without_float": 1,
+   "table_columns": 1,
+   "comment_env_without_package": 1,
+   "unused_bib_entry": 2,
+   "deprecated_command": 1
+  },
+  "fixable": 7,
+  "files_scanned": 3,
+  "bibliography_files": 1,
+  "bib_entries": 4,
+  "cited_keys": 3,
+  "main_file": "main.tex",
+  "static_score": 0.4526,
+  "passed": false
+ },
+ "graph": {
+  "main.tex": [
+   "sections/methods.tex"
+  ],
+  "sections/intro_extra.tex": [],
+  "sections/methods.tex": []
+ },
+ "cycles": [],
+ "unresolved": [],
+ "bib_keys": [
+  "chen2020dataset",
+  "never2022unused",
+  "smith2019dup",
+  "smith2019thermal"
+ ],
+ "cited_keys": [
+  "chen2020dataset",
+  "ghost2024",
+  "smith2019thermal"
+ ],
+ "labels": {
+  "sec:intro": [
+   {
+    "file": "main.tex",
+    "line": 21
+   },
+   {
+    "file": "main.tex",
+    "line": 30
+   }
+  ],
+  "tab:params": [
+   {
+    "file": "main.tex",
+    "line": 46
+   }
+  ],
+  "sec:results": [
+   {
+    "file": "main.tex",
+    "line": 49
+   }
+  ],
+  "fig:results": [
+   {
+    "file": "sections/intro_extra.tex",
+    "line": 10
+   }
+  ]
+ },
+ "main": "main.tex"
+}
