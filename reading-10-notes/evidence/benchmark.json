@@ -1,0 +1,41 @@
+{
+ "document": {
+  "path": "fixtures\\syn_two_column.pdf",
+  "pages": 2,
+  "sections": 8,
+  "chunks": 8
+ },
+ "skill": {
+  "section_coverage": 1.0,
+  "anchor_validity": 1.0,
+  "anchors": 22,
+  "issues": 1,
+  "score": 0.875,
+  "field_presence": 0.6,
+  "template_bias": 0.0,
+  "knowledge_items": 13,
+  "kp_unique_rate": 1.0,
+  "requests": 8,
+  "seconds": 0.0,
+  "apply_issues": 0
+ },
+ "baseline": {
+  "section_coverage": 0.125,
+  "anchor_validity": 0.0,
+  "anchors": 0,
+  "issues": 17,
+  "score": 0.0,
+  "field_presence": 0.8,
+  "template_bias": 0.0,
+  "knowledge_items": 0,
+  "kp_unique_rate": 0.0,
+  "requests": 1,
+  "seconds": 0.0
+ },
+ "parse_seconds": 2.11,
+ "budget": {
+  "model_requests": 8,
+  "limit": 64,
+  "within_budget": true
+ }
+}
