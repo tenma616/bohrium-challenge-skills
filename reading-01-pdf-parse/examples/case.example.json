@@ -1,0 +1,20 @@
+{
+  "case_id": "example-0001",
+  "task": "Parse the attached paper and return its structure.",
+  "attachments": ["paper.pdf"],
+  "output_contract": {
+    "fields": [
+      "title",
+      "authors",
+      "abstract",
+      "sections",
+      "tables",
+      "equations",
+      "references",
+      "full_text"
+    ],
+    "status_values": ["ok", "partial", "failed"],
+    "require_sources": true,
+    "require_uncertainty": true
+  }
+}
