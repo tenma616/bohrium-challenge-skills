@@ -1,0 +1,29 @@
+{
+ "summary": {
+  "claims": 19,
+  "verified_evidence": 19,
+  "evidence_verbatim_rate": 1.0,
+  "atomicity_rate": 1.0,
+  "coverage": 1.0,
+  "candidate_units": 10,
+  "covered_units": 10,
+  "issues": 1,
+  "by_severity": {
+   "medium": 1
+  },
+  "by_kind": {
+   "compound_assertion": 1
+  },
+  "score": 0.982,
+  "threshold": 0.8,
+  "passed": true
+ },
+ "issues": [
+  {
+   "kind": "compound_assertion",
+   "severity": "medium",
+   "detail": "second clause after 'and' carries its own verb",
+   "claim_id": "a0002"
+  }
+ ]
+}
