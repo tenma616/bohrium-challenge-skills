@@ -1,0 +1,254 @@
+{
+  "groups": [
+    {
+      "group": "review",
+      "label": "surveys and taxonomies",
+      "works": [
+        "r010"
+      ]
+    },
+    {
+      "group": "theory",
+      "label": "theory and bounds",
+      "works": [
+        "r011"
+      ]
+    },
+    {
+      "group": "data",
+      "label": "data and benchmarks",
+      "works": [
+        "r006",
+        "r007"
+      ]
+    },
+    {
+      "group": "system",
+      "label": "systems and deployment",
+      "works": [
+        "r008",
+        "r009"
+      ]
+    },
+    {
+      "group": "learning",
+      "label": "learned models",
+      "works": [
+        "r004",
+        "r005"
+      ]
+    },
+    {
+      "group": "model",
+      "label": "model-based methods",
+      "works": [
+        "r003",
+        "r001",
+        "r002"
+      ]
+    },
+    {
+      "group": "other",
+      "label": "other methods",
+      "works": [
+        "r012"
+      ]
+    }
+  ],
+  "works": {
+    "r001": {
+      "rid": "r001",
+      "label": "Smith 2019",
+      "title": "Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter",
+      "year": 2019,
+      "group": "model",
+      "dimensions": {
+        "problem": "urban",
+        "method": "kalman filter",
+        "data": "low-cost GNSS receivers",
+        "metric": "drift"
+      }
+    },
+    "r002": {
+      "rid": "r002",
+      "label": "Kumar 2020",
+      "title": "A convex formulation for temperature-induced bias in satellite positioning",
+      "year": 2020,
+      "group": "model",
+      "dimensions": {
+        "problem": "low-cost",
+        "method": "convex optimization",
+        "data": "",
+        "metric": "latency, bias"
+      }
+    },
+    "r003": {
+      "rid": "r003",
+      "label": "Brown 2018",
+      "title": "A physical model of antenna phase-centre drift with temperature",
+      "year": 2018,
+      "group": "model",
+      "dimensions": {
+        "problem": "",
+        "method": "",
+        "data": "",
+        "metric": "drift"
+      }
+    },
+    "r004": {
+      "rid": "r004",
+      "label": "Wang 2021",
+      "title": "Deep sequence models for GNSS drift compensation",
+      "year": 2021,
+      "group": "learning",
+      "dimensions": {
+        "problem": "open-field",
+        "method": "transformer, deep learning",
+        "data": "",
+        "metric": "accuracy, drift"
+      }
+    },
+    "r005": {
+      "rid": "r005",
+      "label": "Liu 2022",
+      "title": "Recurrent networks for thermal bias under multipath",
+      "year": 2022,
+      "group": "learning",
+      "dimensions": {
+        "problem": "urban",
+        "method": "lstm",
+        "data": "",
+        "metric": "error, bias"
+      }
+    },
+    "r006": {
+      "rid": "r006",
+      "label": "Chen 2020",
+      "title": "OpenTherm: a public dataset for thermal drift in handheld receivers",
+      "year": 2020,
+      "group": "data",
+      "dimensions": {
+        "problem": "handheld",
+        "method": "",
+        "data": "",
+        "metric": "drift"
+      }
+    },
+    "r007": {
+      "rid": "r007",
+      "label": "Zhao 2021",
+      "title": "A benchmark for drift compensation across receiver classes",
+      "year": 2021,
+      "group": "data",
+      "dimensions": {
+        "problem": "low-cost",
+        "method": "",
+        "data": "",
+        "metric": "drift"
+      }
+    },
+    "r008": {
+      "rid": "r008",
+      "label": "Gao 2019",
+      "title": "An embedded compensation unit for low-cost GNSS modules",
+      "year": 2019,
+      "group": "system",
+      "dimensions": {
+        "problem": "low-cost",
+        "method": "",
+        "data": "low-cost GNSS modules",
+        "metric": ""
+      }
+    },
+    "r009": {
+      "rid": "r009",
+      "label": "Miller 2022",
+      "title": "Field trial of thermal compensation on a surveying fleet",
+      "year": 2022,
+      "group": "system",
+      "dimensions": {
+        "problem": "field trial",
+        "method": "",
+        "data": "field trial",
+        "metric": ""
+      }
+    },
+    "r010": {
+      "rid": "r010",
+      "label": "Zhang 2018",
+      "title": "A review of temperature effects in GNSS positioning",
+      "year": 2018,
+      "group": "review",
+      "dimensions": {
+        "problem": "",
+        "method": "",
+        "data": "",
+        "metric": ""
+      }
+    },
+    "r011": {
+      "rid": "r011",
+      "label": "Ito 2023",
+      "title": "Error bounds for temperature-compensated positioning",
+      "year": 2023,
+      "group": "theory",
+      "dimensions": {
+        "problem": "",
+        "method": "",
+        "data": "",
+        "metric": "error, bias"
+      }
+    },
+    "r012": {
+      "rid": "r012",
+      "label": "Lee 2017",
+      "title": "A note on receiver warm-up and drift",
+      "year": 2017,
+      "group": "other",
+      "dimensions": {
+        "problem": "chamber",
+        "method": "",
+        "data": "chamber",
+        "metric": "drift"
+      }
+    }
+  },
+  "coverage": {
+    "problem": {
+      "review": 0,
+      "theory": 0,
+      "data": 2,
+      "system": 2,
+      "learning": 2,
+      "model": 2,
+      "other": 1
+    },
+    "method": {
+      "review": 0,
+      "theory": 0,
+      "data": 0,
+      "system": 0,
+      "learning": 2,
+      "model": 2,
+      "other": 0
+    },
+    "data": {
+      "review": 0,
+      "theory": 0,
+      "data": 0,
+      "system": 2,
+      "learning": 0,
+      "model": 1,
+      "other": 1
+    },
+    "metric": {
+      "review": 0,
+      "theory": 1,
+      "data": 2,
+      "system": 0,
+      "learning": 2,
+      "model": 3,
+      "other": 1
+    }
+  }
+}
