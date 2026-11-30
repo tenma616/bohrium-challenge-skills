@@ -1,0 +1,15 @@
+{
+  "_comment": "Example of the case file the platform supplies. The skill reads case_id and output_contract.fields and fills each named field in result.json.",
+  "case_id": "demo-tfln-two-paper",
+  "output_contract": {
+    "fields": [
+      "graph",
+      "entities",
+      "relations",
+      "aliases",
+      "conflicts",
+      "queries",
+      "evidence"
+    ]
+  }
+}
