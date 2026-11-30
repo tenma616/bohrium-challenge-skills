@@ -1,0 +1,8 @@
+﻿{
+  "case_id": "demo-refs-gnss",
+  "title": "References and citations: a two-paper GNSS fixture",
+  "output_contract": {
+    "format": "fields",
+    "fields": ["revised_markdown", "reference_list", "merges", "verification", "qa_report", "uncertainty"]
+  }
+}
