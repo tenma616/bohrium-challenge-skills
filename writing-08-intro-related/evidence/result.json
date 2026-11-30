@@ -1,0 +1,1140 @@
+{
+  "case_id": "demo-intro-lowcost-gnss",
+  "task": "introduction and related work",
+  "status": "ok",
+  "language": "en",
+  "document": {
+    "title": "Two-stage thermal drift compensation for low-cost GNSS receivers",
+    "parts": [
+      "background",
+      "related_work",
+      "gap",
+      "contributions"
+    ],
+    "words": 1164
+  },
+  "draft": {
+    "markdown": "# Introduction and related work — Two-stage thermal drift compensation for low-cost GNSS receivers\n\n## 1 Background\n\nLow-cost receivers drift with temperature, which limits centimetre-level use. Work on this problem reports results under low-cost, urban [1,2,3].\nReported settings differ: Gao 2019 reports low-cost GNSS modules [3]; Miller 2022 reports field trial [4]; Smith 2019 reports low-cost GNSS receivers [5]; Lee 2017 reports chamber [6].\nThe cited material falls into 7 approach groups: surveys and taxonomies, theory and bounds, data and benchmarks and 4 more (listed in section 2). Section 2 compares them on the same axes rather than one work at a time.\n\n## 2 Related work\n\nThe table is generated from the library records; a dash means the record does not report that dimension, not that the work did not do it.\n\n| work | year | group | problem | method | data | metric |\n|---|---|---|---|---|---|---|\n| Zhang 2018 | 2018 | surveys and taxonomies | — | — | — | — |\n| Ito 2023 | 2023 | theory and bounds | — | — | — | error, bias |\n| Chen 2020 | 2020 | data and benchmarks | handheld | — | — | drift |\n| Zhao 2021 | 2021 | data and benchmarks | low-cost | — | — | drift |\n| Gao 2019 | 2019 | systems and deployment | low-cost | — | low-cost GNSS modules | — |\n| Miller 2022 | 2022 | systems and deployment | field trial | — | field trial | — |\n| Wang 2021 | 2021 | learned models | open-field | transformer, deep learning | — | accuracy, drift |\n| Liu 2022 | 2022 | learned models | urban | lstm | — | error, bias |\n| Brown 2018 | 2018 | model-based methods | — | — | — | drift |\n| Smith 2019 | 2019 | model-based methods | urban | kalman filter | low-cost GNSS receivers | drift |\n| Kumar 2020 | 2020 | model-based methods | low-cost | convex optimization | — | latency, bias |\n| Lee 2017 | 2017 | other methods | chamber | — | chamber | drift |\n\n### surveys and taxonomies (1 work)\n\nZhang 2018 addresses this problem ([7]), and the library holds no second work in this group to compare it with.\n\n### theory and bounds (1 work)\n\nIto 2023 addresses this problem ([8]), and the library holds no second work in this group to compare it with.\n\n### data and benchmarks (2 works)\n\nChen 2020 uses handheld whereas Zhao 2021 uses low-cost — one comparable difference on problem setting ([1,2]).\n\nWhat no work in this group reports: method route, data and evaluation setting — treated as a gap in section 3.\n\n### systems and deployment (2 works)\n\nGao 2019 uses low-cost GNSS modules whereas Miller 2022 uses field trial — one comparable difference on data and evaluation setting ([3,4]).\n\nWhat no work in this group reports: method route, reported metric — treated as a gap in section 3.\n\n### learned models (2 works)\n\nWang 2021 uses transformer, deep learning whereas Liu 2022 uses lstm — one comparable difference on method route ([9,10]).\n\nWhat no work in this group reports: data and evaluation setting — treated as a gap in section 3.\n\n### model-based methods (3 works)\n\nSmith 2019 uses kalman filter whereas Kumar 2020 uses convex optimization — one comparable difference on method route ([5,11,12]).\n\n### other methods (1 work)\n\nLee 2017 addresses chamber ([6]), and the library holds no second work in this group to compare it with.\n\n\n## 3 Research gap\n\nNone of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model.”) ([1,2])\nNone of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes.”) ([3,4])\nNone of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material. (for example: “A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset.”) ([9,10])\n3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope. (for example: “The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath.”) ([2,5,12])\n\n## 4 Contributions\n\n- We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual. — stated in the section, not yet shown in a figure or table.\n- The compensation uses only the receiver's own temperature sensor, so no calibration run is required (Table 1). — shown in Table 1.\n- Across 3 sites and 18 months, the 95th percentile horizontal error falls from 4.7 m to 1.2 m (Figure 1), and availability improves under multipath conditions. — shown in Figure 1, results item r1, results item r2. Scope: Results in dense urban canyons remain unverified.\n\n## References\n\n[1] CHEN Y, NOVAK P. OpenTherm: a public dataset for thermal drift in handheld receivers[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2020: 1120-1133. https://doi.org/10.33012/2020.17201\n[2] ZHAO Q, MEYER L. A benchmark for drift compensation across receiver classes[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2021: 88-101. https://doi.org/10.33012/2021.17455\n[3] GAO W, ROSSI M. An embedded compensation unit for low-cost GNSS modules[J]. Sensors, 2019, 19(14): 3172. https://doi.org/10.3390/s19143172\n[4] MILLER S. Field trial of thermal compensation on a surveying fleet[C]. Proceedings of the Institute of Navigation GNSS+, 2022: 402-415. https://doi.org/10.33012/2022.18110\n[5] SMITH JA, KIM H. Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter[J]. Journal of Navigation, 2019, 72(3): 611-628. https://doi.org/10.1017/s0373463318000912\n[6] LEE A. A note on receiver warm-up and drift[Z]. 2017. https://example.org/lee2017\n[7] ZHANG H. A review of temperature effects in GNSS positioning[J]. Survey Review, 2018, 50(362): 401-416. https://doi.org/10.1080/00396265.2017.1300001\n[8] ITO K. Error bounds for temperature-compensated positioning[J]. IEEE Transactions on Aerospace and Electronic Systems, 2023, 59(2): 1201-1214. https://doi.org/10.1109/taes.2022.3200123\n[9] WANG L, CHEN Y. Deep sequence models for GNSS drift compensation[J]. IEEE Transactions on Instrumentation and Measurement, 2021, 70: 1-12. https://doi.org/10.1109/tim.2021.3051234\n[10] LIU M, PARK J. Recurrent networks for thermal bias under multipath[J]. Navigation, 2022, 69(4): 655-670. https://doi.org/10.1002/navi.451\n[11] BROWN E. A physical model of antenna phase-centre drift with temperature[J]. Measurement Science and Technology, 2018, 29(9): 095011. https://doi.org/10.1088/1361-6501/aad3f1\n[12] KUMAR R, OKAFOR A. A convex formulation for temperature-induced bias in satellite positioning[J]. GPS Solutions, 2020, 24(2): 44-59. https://doi.org/10.1007/s10291-020-0944-x\n",
+    "sections": {
+      "background": [
+        "Low-cost receivers drift with temperature, which limits centimetre-level use. Work on this problem reports results under low-cost, urban [1,2,3].",
+        "Reported settings differ: Gao 2019 reports low-cost GNSS modules [3]; Miller 2022 reports field trial [4]; Smith 2019 reports low-cost GNSS receivers [5]; Lee 2017 reports chamber [6].",
+        "The cited material falls into 7 approach groups: surveys and taxonomies, theory and bounds, data and benchmarks and 4 more (listed in section 2). Section 2 compares them on the same axes rather than one work at a time."
+      ],
+      "related_work": [
+        "### surveys and taxonomies (1 work)\n\nZhang 2018 addresses this problem ([7]), and the library holds no second work in this group to compare it with.",
+        "### theory and bounds (1 work)\n\nIto 2023 addresses this problem ([8]), and the library holds no second work in this group to compare it with.",
+        "### data and benchmarks (2 works)\n\nChen 2020 uses handheld whereas Zhao 2021 uses low-cost — one comparable difference on problem setting ([1,2]).\n\nWhat no work in this group reports: method route, data and evaluation setting — treated as a gap in section 3.",
+        "### systems and deployment (2 works)\n\nGao 2019 uses low-cost GNSS modules whereas Miller 2022 uses field trial — one comparable difference on data and evaluation setting ([3,4]).\n\nWhat no work in this group reports: method route, reported metric — treated as a gap in section 3.",
+        "### learned models (2 works)\n\nWang 2021 uses transformer, deep learning whereas Liu 2022 uses lstm — one comparable difference on method route ([9,10]).\n\nWhat no work in this group reports: data and evaluation setting — treated as a gap in section 3.",
+        "### model-based methods (3 works)\n\nSmith 2019 uses kalman filter whereas Kumar 2020 uses convex optimization — one comparable difference on method route ([5,11,12]).",
+        "### other methods (1 work)\n\nLee 2017 addresses chamber ([6]), and the library holds no second work in this group to compare it with."
+      ],
+      "comparison_table": "| work | year | group | problem | method | data | metric |\n|---|---|---|---|---|---|---|\n| Zhang 2018 | 2018 | surveys and taxonomies | — | — | — | — |\n| Ito 2023 | 2023 | theory and bounds | — | — | — | error, bias |\n| Chen 2020 | 2020 | data and benchmarks | handheld | — | — | drift |\n| Zhao 2021 | 2021 | data and benchmarks | low-cost | — | — | drift |\n| Gao 2019 | 2019 | systems and deployment | low-cost | — | low-cost GNSS modules | — |\n| Miller 2022 | 2022 | systems and deployment | field trial | — | field trial | — |\n| Wang 2021 | 2021 | learned models | open-field | transformer, deep learning | — | accuracy, drift |\n| Liu 2022 | 2022 | learned models | urban | lstm | — | error, bias |\n| Brown 2018 | 2018 | model-based methods | — | — | — | drift |\n| Smith 2019 | 2019 | model-based methods | urban | kalman filter | low-cost GNSS receivers | drift |\n| Kumar 2020 | 2020 | model-based methods | low-cost | convex optimization | — | latency, bias |\n| Lee 2017 | 2017 | other methods | chamber | — | chamber | drift |",
+      "gap": [
+        "None of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model.”) ([1,2])",
+        "None of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes.”) ([3,4])",
+        "None of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material. (for example: “A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset.”) ([9,10])",
+        "3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope. (for example: “The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath.”) ([2,5,12])"
+      ],
+      "contributions": [
+        "- We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual. — stated in the section, not yet shown in a figure or table.",
+        "- The compensation uses only the receiver's own temperature sensor, so no calibration run is required (Table 1). — shown in Table 1.",
+        "- Across 3 sites and 18 months, the 95th percentile horizontal error falls from 4.7 m to 1.2 m (Figure 1), and availability improves under multipath conditions. — shown in Figure 1, results item r1, results item r2. Scope: Results in dense urban canyons remain unverified."
+      ]
+    }
+  },
+  "matrix": {
+    "groups": [
+      {
+        "group": "review",
+        "label": "surveys and taxonomies",
+        "works": [
+          "r010"
+        ]
+      },
+      {
+        "group": "theory",
+        "label": "theory and bounds",
+        "works": [
+          "r011"
+        ]
+      },
+      {
+        "group": "data",
+        "label": "data and benchmarks",
+        "works": [
+          "r006",
+          "r007"
+        ]
+      },
+      {
+        "group": "system",
+        "label": "systems and deployment",
+        "works": [
+          "r008",
+          "r009"
+        ]
+      },
+      {
+        "group": "learning",
+        "label": "learned models",
+        "works": [
+          "r004",
+          "r005"
+        ]
+      },
+      {
+        "group": "model",
+        "label": "model-based methods",
+        "works": [
+          "r003",
+          "r001",
+          "r002"
+        ]
+      },
+      {
+        "group": "other",
+        "label": "other methods",
+        "works": [
+          "r012"
+        ]
+      }
+    ],
+    "works": {
+      "r001": {
+        "rid": "r001",
+        "label": "Smith 2019",
+        "title": "Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter",
+        "year": 2019,
+        "group": "model",
+        "dimensions": {
+          "problem": "urban",
+          "method": "kalman filter",
+          "data": "low-cost GNSS receivers",
+          "metric": "drift"
+        }
+      },
+      "r002": {
+        "rid": "r002",
+        "label": "Kumar 2020",
+        "title": "A convex formulation for temperature-induced bias in satellite positioning",
+        "year": 2020,
+        "group": "model",
+        "dimensions": {
+          "problem": "low-cost",
+          "method": "convex optimization",
+          "data": "",
+          "metric": "latency, bias"
+        }
+      },
+      "r003": {
+        "rid": "r003",
+        "label": "Brown 2018",
+        "title": "A physical model of antenna phase-centre drift with temperature",
+        "year": 2018,
+        "group": "model",
+        "dimensions": {
+          "problem": "",
+          "method": "",
+          "data": "",
+          "metric": "drift"
+        }
+      },
+      "r004": {
+        "rid": "r004",
+        "label": "Wang 2021",
+        "title": "Deep sequence models for GNSS drift compensation",
+        "year": 2021,
+        "group": "learning",
+        "dimensions": {
+          "problem": "open-field",
+          "method": "transformer, deep learning",
+          "data": "",
+          "metric": "accuracy, drift"
+        }
+      },
+      "r005": {
+        "rid": "r005",
+        "label": "Liu 2022",
+        "title": "Recurrent networks for thermal bias under multipath",
+        "year": 2022,
+        "group": "learning",
+        "dimensions": {
+          "problem": "urban",
+          "method": "lstm",
+          "data": "",
+          "metric": "error, bias"
+        }
+      },
+      "r006": {
+        "rid": "r006",
+        "label": "Chen 2020",
+        "title": "OpenTherm: a public dataset for thermal drift in handheld receivers",
+        "year": 2020,
+        "group": "data",
+        "dimensions": {
+          "problem": "handheld",
+          "method": "",
+          "data": "",
+          "metric": "drift"
+        }
+      },
+      "r007": {
+        "rid": "r007",
+        "label": "Zhao 2021",
+        "title": "A benchmark for drift compensation across receiver classes",
+        "year": 2021,
+        "group": "data",
+        "dimensions": {
+          "problem": "low-cost",
+          "method": "",
+          "data": "",
+          "metric": "drift"
+        }
+      },
+      "r008": {
+        "rid": "r008",
+        "label": "Gao 2019",
+        "title": "An embedded compensation unit for low-cost GNSS modules",
+        "year": 2019,
+        "group": "system",
+        "dimensions": {
+          "problem": "low-cost",
+          "method": "",
+          "data": "low-cost GNSS modules",
+          "metric": ""
+        }
+      },
+      "r009": {
+        "rid": "r009",
+        "label": "Miller 2022",
+        "title": "Field trial of thermal compensation on a surveying fleet",
+        "year": 2022,
+        "group": "system",
+        "dimensions": {
+          "problem": "field trial",
+          "method": "",
+          "data": "field trial",
+          "metric": ""
+        }
+      },
+      "r010": {
+        "rid": "r010",
+        "label": "Zhang 2018",
+        "title": "A review of temperature effects in GNSS positioning",
+        "year": 2018,
+        "group": "review",
+        "dimensions": {
+          "problem": "",
+          "method": "",
+          "data": "",
+          "metric": ""
+        }
+      },
+      "r011": {
+        "rid": "r011",
+        "label": "Ito 2023",
+        "title": "Error bounds for temperature-compensated positioning",
+        "year": 2023,
+        "group": "theory",
+        "dimensions": {
+          "problem": "",
+          "method": "",
+          "data": "",
+          "metric": "error, bias"
+        }
+      },
+      "r012": {
+        "rid": "r012",
+        "label": "Lee 2017",
+        "title": "A note on receiver warm-up and drift",
+        "year": 2017,
+        "group": "other",
+        "dimensions": {
+          "problem": "chamber",
+          "method": "",
+          "data": "chamber",
+          "metric": "drift"
+        }
+      }
+    },
+    "coverage": {
+      "problem": {
+        "review": 0,
+        "theory": 0,
+        "data": 2,
+        "system": 2,
+        "learning": 2,
+        "model": 2,
+        "other": 1
+      },
+      "method": {
+        "review": 0,
+        "theory": 0,
+        "data": 0,
+        "system": 0,
+        "learning": 2,
+        "model": 2,
+        "other": 0
+      },
+      "data": {
+        "review": 0,
+        "theory": 0,
+        "data": 0,
+        "system": 2,
+        "learning": 0,
+        "model": 1,
+        "other": 1
+      },
+      "metric": {
+        "review": 0,
+        "theory": 1,
+        "data": 2,
+        "system": 0,
+        "learning": 2,
+        "model": 3,
+        "other": 1
+      }
+    }
+  },
+  "gaps": [
+    {
+      "gap_id": "g01",
+      "kind": "unreported_axis",
+      "statement": "None of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material.",
+      "derivation": "coverage[method][data] == 0",
+      "why": "coverage[method][data] == 0",
+      "evidence": [
+        {
+          "rid": "r006",
+          "label": "Chen 2020",
+          "quote": "We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model."
+        },
+        {
+          "rid": "r007",
+          "label": "Zhao 2021",
+          "quote": "We propose a benchmark with five receiver classes and three metrics. The benchmark does not include low-cost modules below fifty dollars."
+        }
+      ],
+      "addressed_by": [
+        "c02"
+      ]
+    },
+    {
+      "gap_id": "g02",
+      "kind": "unreported_axis",
+      "statement": "None of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material.",
+      "derivation": "coverage[method][system] == 0",
+      "why": "coverage[method][system] == 0",
+      "evidence": [
+        {
+          "rid": "r008",
+          "label": "Gao 2019",
+          "quote": "We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes."
+        },
+        {
+          "rid": "r009",
+          "label": "Miller 2022",
+          "quote": "A fleet trial over 18 months shows stable improvement. The trial requires a calibration run per device and does not generalise to uncalibrated units."
+        }
+      ],
+      "addressed_by": [
+        "c02"
+      ]
+    },
+    {
+      "gap_id": "g03",
+      "kind": "unreported_axis",
+      "statement": "None of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material.",
+      "derivation": "coverage[data][learning] == 0",
+      "why": "coverage[data][learning] == 0",
+      "evidence": [
+        {
+          "rid": "r004",
+          "label": "Wang 2021",
+          "quote": "A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset."
+        },
+        {
+          "rid": "r005",
+          "label": "Liu 2022",
+          "quote": "An LSTM is trained on urban traces. Error degrades by 8 percent under multipath, because the training signal does not separate thermal and multipath effects."
+        }
+      ],
+      "addressed_by": [
+        "c03"
+      ]
+    },
+    {
+      "gap_id": "g04",
+      "kind": "recurring_limitation",
+      "statement": "3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope.",
+      "derivation": "limitation topic 'receiver-class' appears in 3 independent records",
+      "why": "limitation topic 'receiver-class' appears in 3 independent records",
+      "evidence": [
+        {
+          "rid": "r001",
+          "label": "Smith 2019",
+          "quote": "The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath."
+        },
+        {
+          "rid": "r002",
+          "label": "Kumar 2020",
+          "quote": "The approach is limited to low-cost receivers with a single frequency; latency stays above 200 ms per epoch."
+        },
+        {
+          "rid": "r007",
+          "label": "Zhao 2021",
+          "quote": "The benchmark does not include low-cost modules below fifty dollars."
+        }
+      ],
+      "addressed_by": []
+    }
+  ],
+  "contributions": [
+    {
+      "cid": "c01",
+      "text": "We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual.",
+      "status": "section_only",
+      "evidence": [
+        {
+          "kind": "section",
+          "id": "s03",
+          "label": "2 Method"
+        }
+      ],
+      "numbers": [],
+      "scope": [],
+      "addresses_gaps": []
+    },
+    {
+      "cid": "c02",
+      "text": "The compensation uses only the receiver's own temperature sensor, so no calibration run is required (Table 1).",
+      "status": "mapped",
+      "evidence": [
+        {
+          "kind": "table",
+          "id": "tab1",
+          "label": "Table 1"
+        },
+        {
+          "kind": "section",
+          "id": "s03",
+          "label": "2 Method"
+        }
+      ],
+      "numbers": [
+        "1"
+      ],
+      "scope": [],
+      "addresses_gaps": [
+        "g01",
+        "g02"
+      ]
+    },
+    {
+      "cid": "c03",
+      "text": "Across 3 sites and 18 months, the 95th percentile horizontal error falls from 4.7 m to 1.2 m (Figure 1), and availability improves under multipath conditions.",
+      "status": "mapped",
+      "evidence": [
+        {
+          "kind": "figure",
+          "id": "fig1",
+          "label": "Figure 1"
+        },
+        {
+          "kind": "section",
+          "id": "s04",
+          "label": "3 Results"
+        },
+        {
+          "kind": "results",
+          "id": "r1",
+          "label": "results item r1"
+        },
+        {
+          "kind": "results",
+          "id": "r2",
+          "label": "results item r2"
+        }
+      ],
+      "numbers": [
+        "3",
+        "18",
+        "4.7 m",
+        "1.2 m",
+        "1"
+      ],
+      "scope": [
+        "Results in dense urban canyons remain unverified.",
+        "The evaluation covers low-cost receivers in open-field and suburban settings."
+      ],
+      "addresses_gaps": [
+        "g03"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "rid": "r006",
+      "number": 1,
+      "label": "Chen 2020",
+      "title": "OpenTherm: a public dataset for thermal drift in handheld receivers",
+      "year": 2020
+    },
+    {
+      "rid": "r007",
+      "number": 2,
+      "label": "Zhao 2021",
+      "title": "A benchmark for drift compensation across receiver classes",
+      "year": 2021
+    },
+    {
+      "rid": "r008",
+      "number": 3,
+      "label": "Gao 2019",
+      "title": "An embedded compensation unit for low-cost GNSS modules",
+      "year": 2019
+    },
+    {
+      "rid": "r009",
+      "number": 4,
+      "label": "Miller 2022",
+      "title": "Field trial of thermal compensation on a surveying fleet",
+      "year": 2022
+    },
+    {
+      "rid": "r001",
+      "number": 5,
+      "label": "Smith 2019",
+      "title": "Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter",
+      "year": 2019
+    },
+    {
+      "rid": "r012",
+      "number": 6,
+      "label": "Lee 2017",
+      "title": "A note on receiver warm-up and drift",
+      "year": 2017
+    },
+    {
+      "rid": "r010",
+      "number": 7,
+      "label": "Zhang 2018",
+      "title": "A review of temperature effects in GNSS positioning",
+      "year": 2018
+    },
+    {
+      "rid": "r011",
+      "number": 8,
+      "label": "Ito 2023",
+      "title": "Error bounds for temperature-compensated positioning",
+      "year": 2023
+    },
+    {
+      "rid": "r004",
+      "number": 9,
+      "label": "Wang 2021",
+      "title": "Deep sequence models for GNSS drift compensation",
+      "year": 2021
+    },
+    {
+      "rid": "r005",
+      "number": 10,
+      "label": "Liu 2022",
+      "title": "Recurrent networks for thermal bias under multipath",
+      "year": 2022
+    },
+    {
+      "rid": "r003",
+      "number": 11,
+      "label": "Brown 2018",
+      "title": "A physical model of antenna phase-centre drift with temperature",
+      "year": 2018
+    },
+    {
+      "rid": "r002",
+      "number": 12,
+      "label": "Kumar 2020",
+      "title": "A convex formulation for temperature-induced bias in satellite positioning",
+      "year": 2020
+    }
+  ],
+  "references": {
+    "style": "gbt7714",
+    "list": "[1] CHEN Y, NOVAK P. OpenTherm: a public dataset for thermal drift in handheld receivers[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2020: 1120-1133. https://doi.org/10.33012/2020.17201\n[2] ZHAO Q, MEYER L. A benchmark for drift compensation across receiver classes[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2021: 88-101. https://doi.org/10.33012/2021.17455\n[3] GAO W, ROSSI M. An embedded compensation unit for low-cost GNSS modules[J]. Sensors, 2019, 19(14): 3172. https://doi.org/10.3390/s19143172\n[4] MILLER S. Field trial of thermal compensation on a surveying fleet[C]. Proceedings of the Institute of Navigation GNSS+, 2022: 402-415. https://doi.org/10.33012/2022.18110\n[5] SMITH JA, KIM H. Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter[J]. Journal of Navigation, 2019, 72(3): 611-628. https://doi.org/10.1017/s0373463318000912\n[6] LEE A. A note on receiver warm-up and drift[Z]. 2017. https://example.org/lee2017\n[7] ZHANG H. A review of temperature effects in GNSS positioning[J]. Survey Review, 2018, 50(362): 401-416. https://doi.org/10.1080/00396265.2017.1300001\n[8] ITO K. Error bounds for temperature-compensated positioning[J]. IEEE Transactions on Aerospace and Electronic Systems, 2023, 59(2): 1201-1214. https://doi.org/10.1109/taes.2022.3200123\n[9] WANG L, CHEN Y. Deep sequence models for GNSS drift compensation[J]. IEEE Transactions on Instrumentation and Measurement, 2021, 70: 1-12. https://doi.org/10.1109/tim.2021.3051234\n[10] LIU M, PARK J. Recurrent networks for thermal bias under multipath[J]. Navigation, 2022, 69(4): 655-670. https://doi.org/10.1002/navi.451\n[11] BROWN E. A physical model of antenna phase-centre drift with temperature[J]. Measurement Science and Technology, 2018, 29(9): 095011. https://doi.org/10.1088/1361-6501/aad3f1\n[12] KUMAR R, OKAFOR A. A convex formulation for temperature-induced bias in satellite positioning[J]. GPS Solutions, 2020, 24(2): 44-59. https://doi.org/10.1007/s10291-020-0944-x"
+  },
+  "evidence": {
+    "records": 12,
+    "files": [
+      "library.bib",
+      "paper.json"
+    ],
+    "cited_works": 12,
+    "uncited_works": []
+  },
+  "checks": {
+    "summary": {
+      "parts_present": [
+        "background",
+        "related_work",
+        "gap",
+        "contributions"
+      ],
+      "citations": 12,
+      "works_in_library": 12,
+      "coverage": 1.0,
+      "gaps": 4,
+      "gaps_with_evidence": 4,
+      "contributions": 3,
+      "contributions_mapped": 2,
+      "contributions_judgment": 0,
+      "issues": 2,
+      "by_kind": {
+        "citation_missing_venue": 1,
+        "unaddressed_gap": 1
+      },
+      "by_severity": {
+        "low": 1,
+        "medium": 1
+      },
+      "score": 0.946,
+      "passed": true,
+      "rubric_ready": true
+    },
+    "issues": [
+      {
+        "kind": "citation_missing_venue",
+        "rid": "r012",
+        "severity": "low"
+      },
+      {
+        "kind": "unaddressed_gap",
+        "detail": "g04",
+        "severity": "medium"
+      }
+    ],
+    "rubric_readiness": {
+      "ready": true,
+      "missing": []
+    }
+  },
+  "artifacts": {
+    "matrix_svg": "matrix_svg.svg",
+    "gap_svg": "gap_svg.svg",
+    "contribution_svg": "contribution_svg.svg",
+    "coverage_svg": "coverage_svg.svg",
+    "references_bib": "references.bib",
+    "draft": "draft.md",
+    "evidence_index": "evidence_index.md",
+    "gaps": "gaps.json",
+    "matrix": "matrix.json",
+    "self_report": "self_report.md"
+  },
+  "uncertainty": [
+    {
+      "topic": "contract field name",
+      "field": "contributions",
+      "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+    },
+    {
+      "topic": "contract field name",
+      "field": "references",
+      "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+    },
+    {
+      "topic": "contract field name",
+      "field": "evidence",
+      "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+    },
+    {
+      "topic": "contract field name",
+      "field": "uncertainty",
+      "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+    }
+  ],
+  "notes": [],
+  "contract": {
+    "mode": "fields",
+    "mapping": {
+      "introduction": "introduction",
+      "related_work": "related_work",
+      "gap": "gap",
+      "contributions": "contributions",
+      "references": "references",
+      "evidence": "evidence",
+      "uncertainty": "uncertainty"
+    }
+  },
+  "contract_fields": {
+    "contributions": [
+      "- We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual. — stated in the section, not yet shown in a figure or table.",
+      "- The compensation uses only the receiver's own temperature sensor, so no calibration run is required (Table 1). — shown in Table 1.",
+      "- Across 3 sites and 18 months, the 95th percentile horizontal error falls from 4.7 m to 1.2 m (Figure 1), and availability improves under multipath conditions. — shown in Figure 1, results item r1, results item r2. Scope: Results in dense urban canyons remain unverified."
+    ],
+    "references": "[1] CHEN Y, NOVAK P. OpenTherm: a public dataset for thermal drift in handheld receivers[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2020: 1120-1133. https://doi.org/10.33012/2020.17201\n[2] ZHAO Q, MEYER L. A benchmark for drift compensation across receiver classes[C]. Proceedings of the International Technical Meeting of the Institute of Navigation, 2021: 88-101. https://doi.org/10.33012/2021.17455\n[3] GAO W, ROSSI M. An embedded compensation unit for low-cost GNSS modules[J]. Sensors, 2019, 19(14): 3172. https://doi.org/10.3390/s19143172\n[4] MILLER S. Field trial of thermal compensation on a surveying fleet[C]. Proceedings of the Institute of Navigation GNSS+, 2022: 402-415. https://doi.org/10.33012/2022.18110\n[5] SMITH JA, KIM H. Thermal drift correction for low-cost GNSS receivers with an adaptive Kalman filter[J]. Journal of Navigation, 2019, 72(3): 611-628. https://doi.org/10.1017/s0373463318000912\n[6] LEE A. A note on receiver warm-up and drift[Z]. 2017. https://example.org/lee2017\n[7] ZHANG H. A review of temperature effects in GNSS positioning[J]. Survey Review, 2018, 50(362): 401-416. https://doi.org/10.1080/00396265.2017.1300001\n[8] ITO K. Error bounds for temperature-compensated positioning[J]. IEEE Transactions on Aerospace and Electronic Systems, 2023, 59(2): 1201-1214. https://doi.org/10.1109/taes.2022.3200123\n[9] WANG L, CHEN Y. Deep sequence models for GNSS drift compensation[J]. IEEE Transactions on Instrumentation and Measurement, 2021, 70: 1-12. https://doi.org/10.1109/tim.2021.3051234\n[10] LIU M, PARK J. Recurrent networks for thermal bias under multipath[J]. Navigation, 2022, 69(4): 655-670. https://doi.org/10.1002/navi.451\n[11] BROWN E. A physical model of antenna phase-centre drift with temperature[J]. Measurement Science and Technology, 2018, 29(9): 095011. https://doi.org/10.1088/1361-6501/aad3f1\n[12] KUMAR R, OKAFOR A. A convex formulation for temperature-induced bias in satellite positioning[J]. GPS Solutions, 2020, 24(2): 44-59. https://doi.org/10.1007/s10291-020-0944-x",
+    "evidence": {
+      "records": 12,
+      "files": [
+        "library.bib",
+        "paper.json"
+      ],
+      "cited_works": 12,
+      "uncited_works": []
+    },
+    "uncertainty": [
+      {
+        "topic": "contract field name",
+        "field": "contributions",
+        "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+      },
+      {
+        "topic": "contract field name",
+        "field": "references",
+        "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+      },
+      {
+        "topic": "contract field name",
+        "field": "evidence",
+        "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+      },
+      {
+        "topic": "contract field name",
+        "field": "uncertainty",
+        "detail": "the case asked for this field name; the structured value lives in contract_fields so the analytical objects keep their names"
+      }
+    ]
+  },
+  "introduction": "Low-cost receivers drift with temperature, which limits centimetre-level use. Work on this problem reports results under low-cost, urban [1,2,3].\n\nReported settings differ: Gao 2019 reports low-cost GNSS modules [3]; Miller 2022 reports field trial [4]; Smith 2019 reports low-cost GNSS receivers [5]; Lee 2017 reports chamber [6].\n\nThe cited material falls into 7 approach groups: surveys and taxonomies, theory and bounds, data and benchmarks and 4 more (listed in section 2). Section 2 compares them on the same axes rather than one work at a time.\n\nNone of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model.”) ([1,2])\n\nNone of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes.”) ([3,4])\n\nNone of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material. (for example: “A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset.”) ([9,10])\n\n3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope. (for example: “The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath.”) ([2,5,12])",
+  "related_work": "### surveys and taxonomies (1 work)\n\nZhang 2018 addresses this problem ([7]), and the library holds no second work in this group to compare it with.\n\n### theory and bounds (1 work)\n\nIto 2023 addresses this problem ([8]), and the library holds no second work in this group to compare it with.\n\n### data and benchmarks (2 works)\n\nChen 2020 uses handheld whereas Zhao 2021 uses low-cost — one comparable difference on problem setting ([1,2]).\n\nWhat no work in this group reports: method route, data and evaluation setting — treated as a gap in section 3.\n\n### systems and deployment (2 works)\n\nGao 2019 uses low-cost GNSS modules whereas Miller 2022 uses field trial — one comparable difference on data and evaluation setting ([3,4]).\n\nWhat no work in this group reports: method route, reported metric — treated as a gap in section 3.\n\n### learned models (2 works)\n\nWang 2021 uses transformer, deep learning whereas Liu 2022 uses lstm — one comparable difference on method route ([9,10]).\n\nWhat no work in this group reports: data and evaluation setting — treated as a gap in section 3.\n\n### model-based methods (3 works)\n\nSmith 2019 uses kalman filter whereas Kumar 2020 uses convex optimization — one comparable difference on method route ([5,11,12]).\n\n### other methods (1 work)\n\nLee 2017 addresses chamber ([6]), and the library holds no second work in this group to compare it with.",
+  "gap": "None of the 2 data and benchmarks work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We release a dataset of 40 hours of handheld traces with temperature logs. The dataset covers a single city and one receiver model.”) ([1,2])\n\nNone of the 2 systems and deployment work(s) in this library report the method route, so no comparison across that axis is possible from the cited material. (for example: “We implement compensation on a microcontroller. The unit is limited to the vendor's own module and cannot be retargeted without hardware changes.”) ([3,4])\n\nNone of the 2 learned models work(s) in this library report the data and evaluation setting, so no comparison across that axis is possible from the cited material. (for example: “A transformer maps temperature history to drift. Accuracy improves by 31 percent over the Kalman baseline on the open-field dataset.”) ([9,10])\n\n3 cited works (Smith 2019, Kumar 2020, Zhao 2021) report the same receiver-class limitation, which none of them removes within its own scope. (for example: “The approach is limited to low-cost receivers with a single frequency and does not cover urban multipath.”) ([2,5,12])",
+  "decisions": {
+    "placement_rule": "one paragraph per approach group; inside a group, compare on the first priority axis (method > data > metric > problem) that at least two members report with differing values; if no axis separates them, say so instead of inventing a difference; an axis that no member reports is written as an empty cell and becomes a gap candidate in section 3",
+    "counts": {
+      "groups": 7,
+      "groups_compared": 4,
+      "comparison_sentences": 4,
+      "unreported_axis_statements": 5,
+      "single_work_groups": 3,
+      "no_axis_groups": 0,
+      "empty_cells": 13,
+      "gaps": 4,
+      "gaps_with_2plus_evidence": 4,
+      "contributions": 3,
+      "contributions_mapped": 2,
+      "contract_fields": 7
+    },
+    "comparisons": [
+      {
+        "kind": "single_work",
+        "group": "review",
+        "group_label": "surveys and taxonomies",
+        "sentence": "Zhang 2018 addresses this problem ([7]), and the library holds no second work in this group to compare it with.",
+        "why": "the surveys and taxonomies group holds a single work, so no pair of works exists to compare on any axis",
+        "evidence": {
+          "works": [
+            "r010"
+          ],
+          "dimension": null,
+          "values": null,
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "single_work",
+        "group": "theory",
+        "group_label": "theory and bounds",
+        "sentence": "Ito 2023 addresses this problem ([8]), and the library holds no second work in this group to compare it with.",
+        "why": "the theory and bounds group holds a single work, so no pair of works exists to compare on any axis",
+        "evidence": {
+          "works": [
+            "r011"
+          ],
+          "dimension": null,
+          "values": null,
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "comparison",
+        "group": "data",
+        "group_label": "data and benchmarks",
+        "sentence": "Chen 2020 uses handheld whereas Zhao 2021 uses low-cost",
+        "why": "both works are in the data and benchmarks group and both report the problem setting, but with different values ('handheld' vs 'low-cost'), so a one-axis comparison is possible",
+        "evidence": {
+          "works": [
+            "r006",
+            "r007"
+          ],
+          "dimension": "problem",
+          "values": [
+            "handheld",
+            "low-cost"
+          ],
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "unreported_axis",
+        "group": "data",
+        "group_label": "data and benchmarks",
+        "sentence": "no work in data and benchmarks reports method route",
+        "why": "coverage[method][data] == 0: none of the 2 works in this group reports the method route, so the cell is empty and becomes a gap candidate instead of a comparison",
+        "evidence": {
+          "works": [
+            "r006",
+            "r007"
+          ],
+          "dimension": "method",
+          "values": null,
+          "empty_cell": {
+            "group": "data",
+            "axis": "method"
+          }
+        }
+      },
+      {
+        "kind": "unreported_axis",
+        "group": "data",
+        "group_label": "data and benchmarks",
+        "sentence": "no work in data and benchmarks reports data and evaluation setting",
+        "why": "coverage[data][data] == 0: none of the 2 works in this group reports the data and evaluation setting, so the cell is empty and becomes a gap candidate instead of a comparison",
+        "evidence": {
+          "works": [
+            "r006",
+            "r007"
+          ],
+          "dimension": "data",
+          "values": null,
+          "empty_cell": {
+            "group": "data",
+            "axis": "data"
+          }
+        }
+      },
+      {
+        "kind": "comparison",
+        "group": "system",
+        "group_label": "systems and deployment",
+        "sentence": "Gao 2019 uses low-cost GNSS modules whereas Miller 2022 uses field trial",
+        "why": "both works are in the systems and deployment group and both report the data and evaluation setting, but with different values ('low-cost GNSS modules' vs 'field trial'), so a one-axis comparison is possible",
+        "evidence": {
+          "works": [
+            "r008",
+            "r009"
+          ],
+          "dimension": "data",
+          "values": [
+            "low-cost GNSS modules",
+            "field trial"
+          ],
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "unreported_axis",
+        "group": "system",
+        "group_label": "systems and deployment",
+        "sentence": "no work in systems and deployment reports method route",
+        "why": "coverage[method][system] == 0: none of the 2 works in this group reports the method route, so the cell is empty and becomes a gap candidate instead of a comparison",
+        "evidence": {
+          "works": [
+            "r008",
+            "r009"
+          ],
+          "dimension": "method",
+          "values": null,
+          "empty_cell": {
+            "group": "system",
+            "axis": "method"
+          }
+        }
+      },
+      {
+        "kind": "unreported_axis",
+        "group": "system",
+        "group_label": "systems and deployment",
+        "sentence": "no work in systems and deployment reports reported metric",
+        "why": "coverage[metric][system] == 0: none of the 2 works in this group reports the reported metric, so the cell is empty and becomes a gap candidate instead of a comparison",
+        "evidence": {
+          "works": [
+            "r008",
+            "r009"
+          ],
+          "dimension": "metric",
+          "values": null,
+          "empty_cell": {
+            "group": "system",
+            "axis": "metric"
+          }
+        }
+      },
+      {
+        "kind": "comparison",
+        "group": "learning",
+        "group_label": "learned models",
+        "sentence": "Wang 2021 uses transformer, deep learning whereas Liu 2022 uses lstm",
+        "why": "both works are in the learned models group and both report the method route, but with different values ('transformer, deep learning' vs 'lstm'), so a one-axis comparison is possible",
+        "evidence": {
+          "works": [
+            "r004",
+            "r005"
+          ],
+          "dimension": "method",
+          "values": [
+            "transformer, deep learning",
+            "lstm"
+          ],
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "unreported_axis",
+        "group": "learning",
+        "group_label": "learned models",
+        "sentence": "no work in learned models reports data and evaluation setting",
+        "why": "coverage[data][learning] == 0: none of the 2 works in this group reports the data and evaluation setting, so the cell is empty and becomes a gap candidate instead of a comparison",
+        "evidence": {
+          "works": [
+            "r004",
+            "r005"
+          ],
+          "dimension": "data",
+          "values": null,
+          "empty_cell": {
+            "group": "learning",
+            "axis": "data"
+          }
+        }
+      },
+      {
+        "kind": "comparison",
+        "group": "model",
+        "group_label": "model-based methods",
+        "sentence": "Smith 2019 uses kalman filter whereas Kumar 2020 uses convex optimization",
+        "why": "both works are in the model-based methods group and both report the method route, but with different values ('kalman filter' vs 'convex optimization'), so a one-axis comparison is possible",
+        "evidence": {
+          "works": [
+            "r001",
+            "r002"
+          ],
+          "dimension": "method",
+          "values": [
+            "kalman filter",
+            "convex optimization"
+          ],
+          "empty_cell": null
+        }
+      },
+      {
+        "kind": "single_work",
+        "group": "other",
+        "group_label": "other methods",
+        "sentence": "Lee 2017 addresses chamber ([6]), and the library holds no second work in this group to compare it with.",
+        "why": "the other methods group holds a single work, so no pair of works exists to compare on any axis",
+        "evidence": {
+          "works": [
+            "r012"
+          ],
+          "dimension": null,
+          "values": null,
+          "empty_cell": null
+        }
+      }
+    ],
+    "gaps": [
+      {
+        "gap_id": "g01",
+        "kind": "unreported_axis",
+        "why": "coverage[method][data] == 0",
+        "evidence": {
+          "works": [
+            "r006",
+            "r007"
+          ],
+          "dimension": "method",
+          "dimension_kind": "matrix_dimension",
+          "empty_cell": {
+            "axis": "method",
+            "group": "data"
+          }
+        }
+      },
+      {
+        "gap_id": "g02",
+        "kind": "unreported_axis",
+        "why": "coverage[method][system] == 0",
+        "evidence": {
+          "works": [
+            "r008",
+            "r009"
+          ],
+          "dimension": "method",
+          "dimension_kind": "matrix_dimension",
+          "empty_cell": {
+            "axis": "method",
+            "group": "system"
+          }
+        }
+      },
+      {
+        "gap_id": "g03",
+        "kind": "unreported_axis",
+        "why": "coverage[data][learning] == 0",
+        "evidence": {
+          "works": [
+            "r004",
+            "r005"
+          ],
+          "dimension": "data",
+          "dimension_kind": "matrix_dimension",
+          "empty_cell": {
+            "axis": "data",
+            "group": "learning"
+          }
+        }
+      },
+      {
+        "gap_id": "g04",
+        "kind": "recurring_limitation",
+        "why": "limitation topic 'receiver-class' appears in 3 independent records",
+        "evidence": {
+          "works": [
+            "r001",
+            "r002",
+            "r007"
+          ],
+          "dimension": "receiver-class",
+          "dimension_kind": "gap_axis",
+          "empty_cell": null
+        }
+      }
+    ],
+    "contributions": [
+      {
+        "cid": "c01",
+        "status": "section_only",
+        "why": "a section pointer exists, but no figure, table or results item overlaps the statement, so it is not upgraded",
+        "evidence": {
+          "works": [],
+          "dimension": null,
+          "empty_cell": null,
+          "pointers": []
+        }
+      },
+      {
+        "cid": "c02",
+        "status": "mapped",
+        "why": "the statement shares enough words with table tab1 for that item to be printed as its pointer",
+        "evidence": {
+          "works": [],
+          "dimension": null,
+          "empty_cell": null,
+          "pointers": [
+            {
+              "kind": "table",
+              "id": "tab1"
+            }
+          ]
+        }
+      },
+      {
+        "cid": "c03",
+        "status": "mapped",
+        "why": "the statement shares enough words with figure fig1, results r1, results r2 for that item to be printed as its pointer",
+        "evidence": {
+          "works": [],
+          "dimension": null,
+          "empty_cell": null,
+          "pointers": [
+            {
+              "kind": "figure",
+              "id": "fig1"
+            },
+            {
+              "kind": "results",
+              "id": "r1"
+            },
+            {
+              "kind": "results",
+              "id": "r2"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "contract_completeness": {
+    "introduction": {
+      "status": "filled",
+      "where": "result.json#introduction",
+      "size": "1793 chars"
+    },
+    "related_work": {
+      "status": "filled",
+      "where": "result.json#related_work",
+      "size": "1384 chars"
+    },
+    "gap": {
+      "status": "filled",
+      "where": "result.json#gap",
+      "size": "1240 chars"
+    },
+    "contributions": {
+      "status": "filled",
+      "where": "result.json#contract_fields.contributions",
+      "size": "3 items"
+    },
+    "references": {
+      "status": "filled",
+      "where": "result.json#contract_fields.references",
+      "size": "2076 chars"
+    },
+    "evidence": {
+      "status": "filled",
+      "where": "result.json#contract_fields.evidence",
+      "size": "4 keys"
+    },
+    "uncertainty": {
+      "status": "filled",
+      "where": "result.json#contract_fields.uncertainty",
+      "size": "4 items"
+    }
+  },
+  "contract_uncertainty": [],
+  "rubric_evidence": [
+    {
+      "criterion": "完成度",
+      "claim": "The draft has 4 of the 4 requested parts (background, related_work, gap, contributions) and 1164 words.",
+      "artifact": "draft.md",
+      "locator": "## 4 Contributions",
+      "value": "4/4"
+    },
+    {
+      "criterion": "正确性",
+      "claim": "The run's own checks give score 0.946: 0 high-severity issues, 0 numbers absent from the material.",
+      "artifact": "result.json",
+      "locator": "checks.summary.score",
+      "value": 0.946
+    },
+    {
+      "criterion": "完整性",
+      "claim": "7/7 contract fields filled (contributions, evidence, gap, introduction, references, related_work, uncertainty); the run had a field contract so this is the completeness that matters.",
+      "artifact": "result.json",
+      "locator": "contract_completeness",
+      "value": "7/7"
+    },
+    {
+      "criterion": "可核验",
+      "claim": "9 work-level evidence links support the gaps and 2 contributions point at a figure/table/results item, so 11 links can be checked; 12 records are cited through 28 markers.",
+      "artifact": "evidence_index.md",
+      "locator": "## Gaps and their derivation",
+      "value": 11
+    }
+  ],
+  "self_report_markdown": "# Self-report - demo-intro-lowcost-gnss\n\nDeterministic run: no model request, standard library only. Every number below is\nread from this run's own objects; the `where` column names the key it came from in\n`result.json`, so a reviewer can recompute it.\n\n## What was produced\n\n| artifact | content |\n|---|---|\n| `draft.md` | 1164 words; parts: background, related_work, gap, contributions |\n| `result.json` | this file; 4 gaps, 3 contributions, 12 cited records |\n| `matrix_svg.svg`, `gap_svg.svg`, `contribution_svg.svg`, `coverage_svg.svg` | four reviewer figures, plain SVG |\n| `evidence_index.md` | one line per gap/contribution/record to check, 10 artifacts listed |\n| `self_report.md` | this page |\n\n## The numbers\n\n| number | value | where |\n|---|---|---|\n| works in the library | 12 | result.json#matrix.works |\n| approach groups | 7 | result.json#matrix.groups |\n| gaps | 4 | result.json#gaps |\n| gaps with >=2 evidence works | 4 | result.json#gaps[].evidence |\n| contributions | 3 | result.json#contributions |\n| contributions mapped / section_only / author_judgment | 2 / 1 / 0 | result.json#contributions[].status |\n| cited records | 12 | result.json#citations |\n| comparison decisions | 4 | result.json#decisions.comparisons |\n| unreported-axis decisions | 5 | result.json#decisions.comparisons |\n| contract fields filled | 7/7 | result.json#contract_completeness |\n| check score | 0.946 | result.json#checks.summary.score |\n| check issues (high / medium / low) | 0 / 1 / 1 | result.json#checks.issues |\n\n## Author judgement rather than sourced\n\n- `c01` (section_only): We propose a two-stage thermal drift compensation that first estimates the chamber response and then corrects the field residual. - a section pointer exists, but no figure, table or results item overlaps the statement.\n- Whether a statement is supported is decided by word overlap between the statement text\n  and a figure caption, table caption, results item or section text - plus the matrix\n  dimensions extracted by regex from titles/abstracts. There is no semantic model, so a\n  correctly worded claim can be labelled `section_only`, and coincidental shared words\n  can look like support. Treat the status as a pointer, not as a semantic verdict.\n- Gap wording is generated from the matrix and the quoted abstracts; it is accurate about\n  what the library reports, not a substitute for reading the two papers.\n\n## What could not be verified\n\n- Check issues that remain in this run: citation_missing_venue x1, unaddressed_gap x1 (details in `result.json#checks.issues`).\n- External truth: the pipeline verifies that a quoted sentence exists in the record it\n  is attached to; it cannot verify that the record's finding is correct.\n- Metadata: pages, volumes and DOIs are copied from the export, never looked up or fixed.\n- Coverage: a topic absent from the supplied library is absent from the draft; the run\n  cannot know what it was not given.\n- Verdict recorded above: `passed` (score 0.946, rubric-ready: True).\n",
+  "hashes": {
+    "draft_sha256": "40afac31f087431548f04a8a7b0c0dec4299dc3f3fbe1847205b6ec3edc0009d",
+    "records_sha256": "0af839ca87d1453c8a3daf06ec5005ef4b4ac038f4ab91c893c06135df458aa3"
+  }
+}
