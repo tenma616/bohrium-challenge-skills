@@ -1,0 +1,19 @@
+{
+  "case_id": "example-001",
+  "skill": "academic-polish-minimal",
+  "status": "ok",
+  "outputs": {
+    "polished": "polished.md",
+    "changes": "changes.jsonl",
+    "report": "report.md",
+    "preservation": "preservation.json"
+  },
+  "sources": ["example-input.md"],
+  "uncertainty": [
+    "term drift: cell death vs apoptosis left unresolved on purpose (needs_human in report.md)",
+    "substantial vs marked for the original 'huge' (needs_human in report.md)"
+  ],
+  "changes_count": 4,
+  "unchanged_ratio": 0.5,
+  "preservation_ok": true
+}
