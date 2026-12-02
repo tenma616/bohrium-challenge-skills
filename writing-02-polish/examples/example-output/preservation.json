@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "checks": {
+    "numbers": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "units": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "citations": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "cross_references": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "hedges": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "abbreviations": {
+      "ok": true,
+      "missing": [],
+      "added": []
+    },
+    "headings": {
+      "ok": true
+    },
+    "ledger": {
+      "ok": true,
+      "rows": 4,
+      "changed_sentences": 4,
+      "uncovered": []
+    }
+  },
+  "failures": [],
+  "stats": {
+    "original_chars": 623,
+    "polished_chars": 617,
+    "sentences_original": 8,
+    "sentences_polished": 8,
+    "changed_sentences": 4
+  }
+}
