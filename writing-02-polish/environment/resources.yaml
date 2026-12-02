@@ -1,0 +1,45 @@
+# Resource manifest for academic-polish-minimal.
+# Everything listed here is plain UTF-8 text and ships inside the skill bundle.
+entrypoint:
+  command: python3
+  args: ["scripts/check_preserved.py", "--original", "/input/manuscript.md",
+         "--polished", "/app/output/polished.md",
+         "--ledger", "/app/output/changes.jsonl",
+         "--json", "/app/output/preservation.json"]
+  fallback_command: python
+runtime:
+  python: ">=3.10"
+  required_packages: []
+  optional_packages: []
+  system_tools: []
+resources:
+  - path: docs/00-overview.md
+    purpose: one-page orientation and decision rules
+  - path: docs/01-method.md
+    purpose: the seven-step procedure in detail
+  - path: docs/02-taxonomy.md
+    purpose: edit types, acceptance test, counter-examples
+  - path: docs/03-output-contract.md
+    purpose: schemas for polished.md, changes.jsonl, report.md, result.json
+  - path: rules/term-table.csv
+    purpose: term-table schema and a seed table
+  - path: rules/style-journal.md
+    purpose: journal-article register rules
+  - path: rules/style-thesis.md
+    purpose: thesis-chapter register rules
+  - path: rules/style-grant.md
+    purpose: grant-application register rules
+  - path: rules/style-response.md
+    purpose: response-to-reviewers register rules
+  - path: rules/style-english-abstract.md
+    purpose: English-abstract register rules
+  - path: scripts/check_preserved.py
+    purpose: preservation and ledger checker (stdlib only)
+  - path: examples/example-input.md
+    purpose: worked example input (marked as example)
+  - path: examples/example-output/polished.md
+    purpose: worked example output (marked as example)
+  - path: examples/example-output/changes.jsonl
+    purpose: worked example ledger (marked as example)
+  - path: examples/example-output/report.md
+    purpose: worked example report (marked as example)
