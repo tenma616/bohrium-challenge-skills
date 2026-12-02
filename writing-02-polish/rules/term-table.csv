@@ -1,0 +1,6 @@
+concept_zh,concept_en,abbr,first_use_section,do_not_use,notes
+细胞凋亡,apoptosis,,"Abstract, first mention",cell death / programmed cell death,define once; use the same form throughout
+转录组,transcriptome,,Abstract,transcriptomics data (when the object is the dataset),the dataset is a transcriptome; the method is transcriptomics
+显著,substantial,,Results,significant (unless a statistical test is reported),reserve "significant" for statistics
+可能,may,,Discussion,will / can,match the author's confidence level
+图,Figure,Fig.,"Results, first mention","Fig, figure","define the abbreviation once: Fig. 2, then Fig. 3"
