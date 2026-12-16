@@ -1,0 +1,174 @@
+{
+  "case_id": "EXAMPLE-ONLY-toy-001",
+  "schema_version": "1.0",
+  "n_changes": 14,
+  "counts_by_operation": {
+    "drop_duplicate": 1,
+    "mark_missing": 3,
+    "normalize_number": 5,
+    "repair_mojibake": 2,
+    "strip_whitespace": 1,
+    "unit_convert": 2
+  },
+  "changes": [
+    {
+      "table": "toy_aggregate_table",
+      "row": 0,
+      "field": "sample_id",
+      "raw": " S1 ",
+      "cleaned": "S1",
+      "operation": "strip_whitespace",
+      "rule_id": "WO-2/enc",
+      "reason": "encoding or whitespace fault repaired",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 0,
+      "field": "value",
+      "raw": "1.20",
+      "cleaned": "1.2",
+      "operation": "normalize_number",
+      "rule_id": "WO-3/format",
+      "reason": "numeric normalization (no rounding)",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 1,
+      "field": "value",
+      "raw": "1.20",
+      "cleaned": "1.2",
+      "operation": "normalize_number",
+      "rule_id": "WO-3/format",
+      "reason": "numeric normalization (no rounding)",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 1,
+      "field": "row",
+      "raw": {
+        "sample_id": "S1",
+        "value": "1.20",
+        "unit": "mg/L",
+        "note": "within range"
+      },
+      "cleaned": null,
+      "operation": "drop_duplicate",
+      "rule_id": "WO-6/dup",
+      "reason": "duplicate group key=('S1',); kept first occurrence at row 0",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 2,
+      "field": "value",
+      "raw": "ND",
+      "cleaned": null,
+      "operation": "mark_missing",
+      "rule_id": "WO-4/missing",
+      "reason": "token in missing_tokens list; left null, not imputed",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 3,
+      "field": "value",
+      "raw": "-999",
+      "cleaned": null,
+      "operation": "mark_missing",
+      "rule_id": "WO-4/missing",
+      "reason": "token in missing_tokens list; left null, not imputed",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 4,
+      "field": "unit",
+      "raw": "Âµg/mL",
+      "cleaned": "µg/mL",
+      "operation": "repair_mojibake",
+      "rule_id": "WO-3/enc",
+      "reason": "unit mojibake repaired",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 4,
+      "field": "value",
+      "raw": "2.500",
+      "cleaned": "2.5",
+      "operation": "unit_convert",
+      "rule_id": "WO-3/unit",
+      "reason": "2.5 µg/mL x 1 = 2.5 mg/L",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 4,
+      "field": "value",
+      "raw": "2.500",
+      "cleaned": "2.5",
+      "operation": "normalize_number",
+      "rule_id": "WO-3/format",
+      "reason": "numeric normalization (no rounding)",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 5,
+      "field": "value",
+      "raw": "12.0",
+      "cleaned": "12",
+      "operation": "normalize_number",
+      "rule_id": "WO-3/format",
+      "reason": "numeric normalization (no rounding)",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 6,
+      "field": "unit",
+      "raw": "Î¼g/mL",
+      "cleaned": "μg/mL",
+      "operation": "repair_mojibake",
+      "rule_id": "WO-3/enc",
+      "reason": "unit mojibake repaired",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 6,
+      "field": "value",
+      "raw": "1,000.5",
+      "cleaned": "1000.5",
+      "operation": "unit_convert",
+      "rule_id": "WO-3/unit",
+      "reason": "1000.5 μg/mL x 1 = 1000.5 mg/L",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 6,
+      "field": "value",
+      "raw": "1,000.5",
+      "cleaned": "1000.5",
+      "operation": "normalize_number",
+      "rule_id": "WO-3/format",
+      "reason": "numeric normalization (no rounding)",
+      "evidence": null
+    },
+    {
+      "table": "toy_aggregate_table",
+      "row": 7,
+      "field": "value",
+      "raw": "",
+      "cleaned": null,
+      "operation": "mark_missing",
+      "rule_id": "WO-4/missing",
+      "reason": "token in missing_tokens list; left null, not imputed",
+      "evidence": null
+    }
+  ]
+}
