@@ -1,0 +1,17 @@
+# 运行环境与依赖（environment）
+runtime: python>=3.8
+dependencies: []            # 脚本仅依赖 Python 标准库；numpy/pandas/scipy 为可选加速，缺失时自动降级
+optional_dependencies:
+  - numpy       # 非必需
+  - scipy       # 可选：提供 Shapiro-Wilk，加速与额外分布函数；缺失时用内置 D'Agostino-Pearson 与正则化不完全 Beta/Gamma
+  - pandas      # 非必需
+network: none
+language: python
+entrypoint: SKILL.md        # Skill 由 agent 阅读后按 Step 0-6 执行
+scripts_dir: scripts
+notes: |
+  不依赖 pypi / pip 安装；不写 __pycache__（建议 export PYTHONDONTWRITEBYTECODE=1）。
+  在评估容器中 Skill 安装于 /skills/weekly-skill，输入位于 /input，
+  工作目录 /app/work，输出目录 /app/output。
+  脚本所有第三方 import 必须放在 try/except 内；任何子步骤异常都应被捕获并写入
+  result.json（status=partial/failed + 原因），不得让 traceback 成为唯一产出。
