@@ -1,0 +1,346 @@
+{
+  "case_id": "demo-multistep-001",
+  "status": "ok",
+  "sources": [
+    {
+      "path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_input\\demo_data.csv",
+      "table": true,
+      "rows_scanned": null
+    },
+    {
+      "path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_input\\case.json",
+      "table": false,
+      "role": "case contract"
+    }
+  ],
+  "uncertainty": {
+    "notes": [
+      "matplotlib unavailable: figure rendered as a simple stdlib SVG fallback."
+    ],
+    "missing_libraries": [
+      "matplotlib",
+      "scipy",
+      "statsmodels"
+    ],
+    "assumptions": []
+  },
+  "changes": [
+    {
+      "step": "clean",
+      "action": "dedupe exact rows, coerce numeric, count missing",
+      "duplicate_rows_removed": 1,
+      "rows_out": [
+        12
+      ]
+    },
+    {
+      "step": "figure",
+      "action": "distribution figure of first numeric column",
+      "mode": "fallback-svg"
+    }
+  ],
+  "analysis": {
+    "summaries": {
+      "demo_data": {
+        "n_rows": 12,
+        "numeric": {
+          "score": {
+            "n": 11,
+            "missing": 1,
+            "mean": 15.681818181818182,
+            "sd": 8.986302708213003,
+            "median": 14.1,
+            "q1": 11.15,
+            "q3": 15.05,
+            "min": 9.8,
+            "max": 42.0,
+            "iqr": 3.9000000000000004,
+            "outliers_1.5iqr": [
+              42.0
+            ],
+            "outliers_3iqr": [
+              42.0
+            ]
+          }
+        },
+        "categorical": {
+          "sample_id": {
+            "n_categories": 12,
+            "top": [
+              [
+                "S01",
+                1
+              ],
+              [
+                "S02",
+                1
+              ],
+              [
+                "S03",
+                1
+              ],
+              [
+                "S04",
+                1
+              ],
+              [
+                "S05",
+                1
+              ],
+              [
+                "S06",
+                1
+              ],
+              [
+                "S07",
+                1
+              ],
+              [
+                "S08",
+                1
+              ],
+              [
+                "S09",
+                1
+              ],
+              [
+                "S10",
+                1
+              ]
+            ]
+          },
+          "group": {
+            "n_categories": 3,
+            "top": [
+              [
+                "drug",
+                7
+              ],
+              [
+                "control",
+                4
+              ],
+              [
+                "placebo",
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "correlations": [],
+    "group_comparisons": [
+      {
+        "table": "demo_data",
+        "value": "score",
+        "group_by": "group",
+        "groups": {
+          "control": {
+            "n": 4,
+            "mean": 10.575,
+            "sd": 0.7135591542869216,
+            "median": 10.55
+          },
+          "drug": {
+            "n": 7,
+            "mean": 18.599999999999998,
+            "sd": 10.344724903704947,
+            "median": 14.8
+          }
+        },
+        "test": "not computed: scipy unavailable",
+        "test_statistic": null,
+        "p_value": null,
+        "effect_size": null
+      }
+    ],
+    "outliers_flagged": 1,
+    "figure": {
+      "mode": "fallback-svg",
+      "path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\figure.svg",
+      "note": "fallback SVG used because matplotlib is unavailable"
+    },
+    "report_path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\report.md"
+  },
+  "cleaning_log": {
+    "tables": [
+      {
+        "source": "demo_data.csv",
+        "n_rows_in": 13,
+        "n_rows_out": 12,
+        "n_cols": 3,
+        "duplicate_rows_removed": 1,
+        "missing_per_column": {
+          "sample_id": 0,
+          "group": 0,
+          "score": 1
+        },
+        "numeric_columns": [
+          "score"
+        ],
+        "clean_path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\data\\cleaned_demo_data.csv"
+      }
+    ],
+    "duplicate_rows_removed": 1,
+    "outliers_flagged": 0
+  },
+  "descriptive_statistics": {
+    "demo_data": {
+      "n_rows": 12,
+      "numeric": {
+        "score": {
+          "n": 11,
+          "missing": 1,
+          "mean": 15.681818181818182,
+          "sd": 8.986302708213003,
+          "median": 14.1,
+          "q1": 11.15,
+          "q3": 15.05,
+          "min": 9.8,
+          "max": 42.0,
+          "iqr": 3.9000000000000004,
+          "outliers_1.5iqr": [
+            42.0
+          ],
+          "outliers_3iqr": [
+            42.0
+          ]
+        }
+      },
+      "categorical": {
+        "sample_id": {
+          "n_categories": 12,
+          "top": [
+            [
+              "S01",
+              1
+            ],
+            [
+              "S02",
+              1
+            ],
+            [
+              "S03",
+              1
+            ],
+            [
+              "S04",
+              1
+            ],
+            [
+              "S05",
+              1
+            ],
+            [
+              "S06",
+              1
+            ],
+            [
+              "S07",
+              1
+            ],
+            [
+              "S08",
+              1
+            ],
+            [
+              "S09",
+              1
+            ],
+            [
+              "S10",
+              1
+            ]
+          ]
+        },
+        "group": {
+          "n_categories": 3,
+          "top": [
+            [
+              "drug",
+              7
+            ],
+            [
+              "control",
+              4
+            ],
+            [
+              "placebo",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "group_comparison": [
+    {
+      "table": "demo_data",
+      "value": "score",
+      "group_by": "group",
+      "groups": {
+        "control": {
+          "n": 4,
+          "mean": 10.575,
+          "sd": 0.7135591542869216,
+          "median": 10.55
+        },
+        "drug": {
+          "n": 7,
+          "mean": 18.599999999999998,
+          "sd": 10.344724903704947,
+          "median": 14.8
+        }
+      },
+      "test": "not computed: scipy unavailable",
+      "test_statistic": null,
+      "p_value": null,
+      "effect_size": null
+    }
+  ],
+  "figures": [
+    "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\figure.svg"
+  ],
+  "report": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\report.md",
+  "report_path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\report.md",
+  "contract_keys_unfilled": [],
+  "steps": {
+    "inspect": {
+      "ok": true,
+      "n_tables": 1
+    },
+    "clean": {
+      "ok": true
+    },
+    "statistics": {
+      "ok": true
+    },
+    "figure": {
+      "ok": true
+    },
+    "report": {
+      "ok": true
+    },
+    "verify": {
+      "ok": true,
+      "problems": [],
+      "checked_at": "2026-12-16T20:55:43"
+    }
+  },
+  "errors": [],
+  "provenance": {
+    "json": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\provenance.json",
+    "md": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\provenance.md"
+  },
+  "missing_optional_libs": [
+    "scipy",
+    "matplotlib",
+    "statsmodels"
+  ],
+  "verify": {
+    "ok": true,
+    "problems": [],
+    "checked_at": "2026-12-16T20:55:43"
+  }
+}
