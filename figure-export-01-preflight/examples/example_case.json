@@ -1,7 +1,8 @@
 {
-  "_note": "ILLUSTRATIVE EXAMPLE ONLY — not an official hidden case. Replace with the contents of /input/case.json at runtime.",
+  "_note": "ILLUSTRATIVE EXAMPLE ONLY — not an official hidden case. At runtime read the real /input/case.json, /input/task.md and the actual requirements/spec JSON first; never assume this shape.",
   "case_id": "DEMO-S06-001",
-  "requirements": {
+  "title": "Illustrative publication export requirement (示例)",
+  "output_contract": {
     "file_name": "figure1.tif",
     "format": "TIFF",
     "physical_size": {"width_mm": 180, "height_mm": 120},
@@ -11,8 +12,14 @@
     "font_embedding": true,
     "transparent": false,
     "line_width_pt": 0.75,
-    "max_file_size_mb": 20
+    "max_file_size_mb": 20,
+    "artwork_file": "figure1.tif",
+    "preflight_file": "preflight.json",
+    "status": "completed",
+    "sources": ["requirements.json", "figure1.py"],
+    "uncertainty": [],
+    "change_records": []
   },
   "figure_script": "figure1.py",
-  "scientific_note": "The figure script is supplied by the case; its analysis and plotted data must not be altered."
+  "scientific_note": "The figure script is supplied by the case; its analysis and plotted data must not be altered by the export."
 }
