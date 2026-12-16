@@ -1,0 +1,18 @@
+{
+  "_note": "ILLUSTRATIVE EXAMPLE ONLY — not an official hidden case. Replace with the contents of /input/case.json at runtime.",
+  "case_id": "DEMO-S06-001",
+  "requirements": {
+    "file_name": "figure1.tif",
+    "format": "TIFF",
+    "physical_size": {"width_mm": 180, "height_mm": 120},
+    "dpi": 300,
+    "color_mode": "RGB",
+    "compression": "LZW",
+    "font_embedding": true,
+    "transparent": false,
+    "line_width_pt": 0.75,
+    "max_file_size_mb": 20
+  },
+  "figure_script": "figure1.py",
+  "scientific_note": "The figure script is supplied by the case; its analysis and plotted data must not be altered."
+}
