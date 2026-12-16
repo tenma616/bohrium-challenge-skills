@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "case_id": "EXAMPLE-ONLY-series-001",
+  "assets": [
+    {
+      "asset_id": "a1",
+      "file": "input/assets/cell.png",
+      "description": "blue flat cell icon",
+      "used_in": [
+        {
+          "figure": "fig1",
+          "stage": "panel A",
+          "object": "cell",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "asset_id": "a2",
+      "file": "input/assets/dna.png",
+      "description": "green flat DNA helix",
+      "used_in": [
+        {
+          "figure": "fig2",
+          "stage": "panel A",
+          "object": "dna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "asset_id": "a3",
+      "file": "input/assets/protein.png",
+      "description": "orange globular protein",
+      "used_in": [
+        {
+          "figure": "fig2",
+          "stage": "panel B",
+          "object": "protein",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "objects_without_asset": [],
+  "rules": [
+    "same asset id -> identical shape orientation colour in every figure"
+  ]
+}
