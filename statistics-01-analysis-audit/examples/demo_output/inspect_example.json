@@ -1,0 +1,156 @@
+{
+  "case_path": "challenge-c0e1e220\\submission\\examples\\example_case.json",
+  "input_dir": "challenge-c0e1e220\\submission\\examples",
+  "task_md": null,
+  "case_loaded": true,
+  "top_level_keys": [
+    "_comment",
+    "case_id",
+    "task",
+    "data_description",
+    "output_contract"
+  ],
+  "case_id": "TOY-STATS-001",
+  "output_contract_fields": [
+    "case_id",
+    "descriptives",
+    "assumptions",
+    "inference",
+    "relationships",
+    "categorical",
+    "outlier_checks",
+    "sources",
+    "uncertainty",
+    "change_records"
+  ],
+  "output_contract_blocks": [
+    {
+      "path": "$.output_contract",
+      "kind": "dict",
+      "keys_or_len": [
+        "status",
+        "descriptives",
+        "assumptions",
+        "inference",
+        "relationships",
+        "categorical",
+        "outlier_checks",
+        "sources",
+        "uncertainty",
+        "change_records"
+      ]
+    }
+  ],
+  "prompt_field": "task",
+  "prompt_preview": "示例任务：对 30 行三组合成分数数据（score 按 group=A/B/C，dose 为连续变量）完成描述统计、数据质量检查、组间均值检验（含假设检查、效应量、事后两两比较与多重比较校正）、dose-score 相关与线性回归、以及高分(>=7)的组间类别关联。",
+  "non_meta_keys": [
+    "_comment",
+    "data_description",
+    "output_contract"
+  ],
+  "input_files": [
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\example_case.json",
+      "size_bytes": 1781,
+      "detected": "json",
+      "type": "json",
+      "top_keys": [
+        "_comment",
+        "case_id",
+        "task",
+        "data_description",
+        "output_contract"
+      ]
+    },
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\example_output.md",
+      "size_bytes": 2539,
+      "detected": "text",
+      "preview": "# 示例输出摘要（EXAMPLE ONLY — 合成数据）\n\n> 本文件是 `examples/demo_output/result.json` 的可读摘要，用于说明结果如何被汇报。\n> 数据为 `scripts/demo_stats.py` 生成的 30 行合成数据，**不是任何隐藏案例的结果**。\n\n## 数据质量\n\n- 30 行，3 组各 10 行；`score`、`dose` 无缺失、无非数值 token。\n- 完全重复行：无。\n- IQR 离群检查：组 A 无离群（详见 result.json 的 `outlier_checks.group_A_iqr`）。\n\n## 描述统计（节选）"
+    },
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\demo_output\\_auto_case.json",
+      "size_bytes": 386,
+      "detected": "json",
+      "type": "json",
+      "top_keys": [
+        "case_id",
+        "task",
+        "output_contract"
+      ]
+    },
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\demo_output\\data_rows.json",
+      "size_bytes": 2136,
+      "detected": "json",
+      "type": "json",
+      "top_kind": "list",
+      "len": 30,
+      "sample_rows": [
+        {
+          "id": 1,
+          "group": "A",
+          "score": 4.1,
+          "dose": 2.05
+        },
+        {
+          "id": 2,
+          "group": "A",
+          "score": 5.2,
+          "dose": 2.9
+        },
+        {
+          "id": 3,
+          "group": "A",
+          "score": 5.9,
+          "dose": 3.55
+        }
+      ],
+      "columns": [
+        "id",
+        "group",
+        "score",
+        "dose"
+      ]
+    },
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\demo_output\\inspect.json",
+      "size_bytes": 2862,
+      "detected": "json",
+      "type": "json",
+      "top_keys": [
+        "case_path",
+        "input_dir",
+        "task_md",
+        "case_loaded",
+        "top_level_keys",
+        "case_id",
+        "output_contract_fields",
+        "output_contract_blocks",
+        "prompt_field",
+        "prompt_preview",
+        "non_meta_keys",
+        "input_files"
+      ]
+    },
+    {
+      "path": "challenge-c0e1e220\\submission\\examples\\demo_output\\result.json",
+      "size_bytes": 6323,
+      "detected": "json",
+      "type": "json",
+      "top_keys": [
+        "case_id",
+        "status",
+        "descriptives",
+        "assumptions",
+        "inference",
+        "relationships",
+        "categorical",
+        "outlier_checks",
+        "sources",
+        "uncertainty",
+        "change_records"
+      ]
+    }
+  ]
+}
