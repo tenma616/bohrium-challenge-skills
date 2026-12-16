@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+  <ns0:rect x="0" y="0" width="1000" height="750" fill="#FFFFFF" />
+  <ns0:text x="40.0" y="34.0" font-family="Arial" font-weight="bold" font-size="10" fill="#222222">A</ns0:text>
+  <ns0:text x="356.7" y="34.0" font-family="Arial" font-weight="bold" font-size="10" fill="#222222">B</ns0:text>
+  <ns0:g id="objects">
+    <ns0:ellipse cx="183.3" cy="200.0" rx="103.2" ry="67.2" fill="#E9EDF2" stroke="#222222" stroke-width="1.2" />
+    <ns0:text x="183.3" y="204.0" text-anchor="middle" font-family="Arial" font-size="8" fill="#222222">Cell</ns0:text>
+    <ns0:rect x="396.8" y="132.8" width="206.4" height="134.4" rx="20.2" fill="#2E5EAA" stroke="#222222" stroke-width="1.2" />
+    <ns0:text x="500.0" y="204.0" text-anchor="middle" font-family="Arial" font-size="8" fill="#222222">Process</ns0:text>
+    <ns0:rect x="713.5" y="132.8" width="206.4" height="134.4" rx="20.2" fill="#E07B39" stroke="#222222" stroke-width="1.2" />
+    <ns0:text x="816.7" y="204.0" text-anchor="middle" font-family="Arial" font-size="8" fill="#222222">Output</ns0:text>
+  </ns0:g>
+  <ns0:defs>
+    <ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <ns0:path d="M 0 0 L 10 5 L 0 10 z" fill="#222222" />
+    </ns0:marker>
+  </ns0:defs>
+  <ns0:g id="connectors">
+    <ns0:line x1="286.5" y1="200.0" x2="396.8" y2="200.0" stroke="#222222" stroke-width="1.0" stroke-dasharray="none" marker-end="url(#arrow)" />
+    <ns0:line x1="603.2" y1="200.0" x2="713.5" y2="200.0" stroke="#222222" stroke-width="1.0" stroke-dasharray="none" marker-end="url(#arrow)" />
+  </ns0:g>
+</ns0:svg>
