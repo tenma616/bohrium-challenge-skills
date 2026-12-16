@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "totals": {
+    "n_rows": 7,
+    "n_columns": 5,
+    "n_missing_cells": 5,
+    "n_invalid_cells": 0,
+    "n_below_min_cells": 0,
+    "n_above_max_cells": 2,
+    "n_duplicate_groups": 0,
+    "n_duplicate_excess_rows": 0
+  },
+  "columns": {
+    "sample_id": {
+      "type": "string",
+      "n": 7,
+      "n_present": 7,
+      "n_missing": 0,
+      "pct_missing": 0.0,
+      "n_invalid": 0,
+      "n_below_min": 0,
+      "n_above_max": 0
+    },
+    "value": {
+      "type": "number",
+      "n": 7,
+      "n_present": 4,
+      "n_missing": 3,
+      "pct_missing": 42.8571,
+      "n_invalid": 0,
+      "n_below_min": 0,
+      "n_above_max": 2,
+      "min_observed": 1.2,
+      "max_observed": 1000.5
+    },
+    "unit": {
+      "type": "string",
+      "n": 7,
+      "n_present": 7,
+      "n_missing": 0,
+      "pct_missing": 0.0,
+      "n_invalid": 0,
+      "n_below_min": 0,
+      "n_above_max": 0
+    },
+    "note": {
+      "type": "string",
+      "n": 7,
+      "n_present": 5,
+      "n_missing": 2,
+      "pct_missing": 28.5714,
+      "n_invalid": 0,
+      "n_below_min": 0,
+      "n_above_max": 0
+    },
+    "qc_flags": {
+      "type": "string",
+      "n": 7,
+      "n_present": 7,
+      "n_missing": 0,
+      "pct_missing": 0.0,
+      "n_invalid": 0,
+      "n_below_min": 0,
+      "n_above_max": 0
+    }
+  },
+  "duplicates": {
+    "key_columns": [
+      "sample_id"
+    ],
+    "n_groups": 0,
+    "n_excess_rows": 0,
+    "groups": []
+  }
+}
