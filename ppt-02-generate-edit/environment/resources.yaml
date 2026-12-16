@@ -1,0 +1,65 @@
+# environment/resources.yaml — 运行时资源与依赖（学术 PPT 生成与编辑）
+# 运行时由平台提供；本文件只说明 Skill 需要的环境能力与缺口时的降级行为。
+
+skill:
+  name: ppt-academic-deck-generate-edit
+  runtime: python3
+  workdir: /app/work
+  output_dir: /app/output
+  input_files:
+    - /input/case.json
+    - /input/task.md
+    - /input/ 下的论文、模板、起始演示稿、图件、编辑指令（按实际案例提供）
+
+resources:
+  - name: python
+    kind: runtime
+    requirement: ">=3.9"
+    note: "只用标准库即可运行 inspect/audit/render 的降级路径与 pdflite PDF 文本回退。"
+
+  - name: python-pptx
+    kind: python-library
+    requirement: ">=0.6.21"
+    install: "pip install python-pptx"
+    note: "生成/编辑/审计 .pptx 的主依赖；缺失时 build_deck.py 与 edit_deck.py 返回 status=unavailable 并写报告，不崩溃。"
+
+  - name: pillow
+    kind: python-library
+    requirement: ">=8.0"
+    install: "pip install pillow"
+    note: "python-pptx 读取图片尺寸所需；通常随 python-pptx 安装。"
+
+  - name: libreoffice (soffice)
+    kind: system-tool
+    requirement: "LibreOffice >= 7"
+    check: "which soffice / soffice --version"
+    note: "用于真实渲染导出 PDF；缺失时 render 返回 status=partial 并说明，绝不自称已视觉验证。"
+
+  - name: poppler (pdftoppm)
+    kind: system-tool
+    requirement: "poppler-utils"
+    check: "which pdftoppm"
+    note: "PDF 转 PNG；缺失时可尝试 PyMuPDF (fitz) 或跳过 PNG 输出，记录降级。"
+
+  - name: pymupdf (fitz)
+    kind: python-library
+    requirement: ">=1.19"
+    install: "pip install pymupdf"
+    note: "可选：PDF 文本提取与 PDF→PNG 渲染；作为 pdftoppm/pdftotext 的后备。"
+
+  - name: pdftotext
+    kind: system-tool
+    requirement: "poppler-utils"
+    check: "which pdftotext"
+    note: "可选：提取论文文本；缺失时 extract_sources.py 使用内置纯标准库回退 pdflite.py。"
+
+  - name: fonts
+    kind: system-resource
+    note: "中文字体建议 Noto Sans CJK SC / Source Han Sans；若缺失，在 uncertainty 中记录字体替换风险，不修改母版。"
+
+limits:
+  model_requests: 64
+  wall_seconds: 900
+  response_tokens: 16384
+  skill_files: <=50 UTF-8 text files, <=500KB each, <=2MB total, no symlinks
+  deliverable_types: "提交包只收文本文件；pptx/pdf/png 是运行时产物，不属于 Skill 资源。"
