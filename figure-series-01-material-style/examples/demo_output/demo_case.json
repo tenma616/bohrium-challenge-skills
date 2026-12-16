@@ -1,0 +1,74 @@
+{
+  "case_id": "EXAMPLE-ONLY-series-001",
+  "_note": "Synthetic illustrative case for wiring demos only. NOT a real challenge case and NOT an official answer.",
+  "task": "Unify the drawing style of a two-figure series and reuse the supplied assets; add fig2 as a new figure.",
+  "figures": [
+    {
+      "id": "fig1",
+      "status": "existing",
+      "source": "input/fig1.png",
+      "description": "Toy workflow: two cells, one process box, one output box, left-to-right arrows; panel labels A and B.",
+      "labels": [
+        "Cell",
+        "Process",
+        "Output"
+      ],
+      "object_counts": {
+        "cell": 2,
+        "process": 1,
+        "output": 1
+      },
+      "orientation": "left-to-right"
+    },
+    {
+      "id": "fig2",
+      "status": "new",
+      "description": "Toy new figure: one DNA helix icon connected by an arrow to one globular protein icon, left to right. Labels: DNA, Protein.",
+      "labels": [
+        "DNA",
+        "Protein"
+      ],
+      "object_counts": {
+        "dna": 1,
+        "protein": 1
+      },
+      "orientation": "left-to-right"
+    }
+  ],
+  "assets": [
+    {
+      "id": "a1",
+      "file": "input/assets/cell.png",
+      "description": "flat blue cell icon"
+    },
+    {
+      "id": "a2",
+      "file": "input/assets/dna.png",
+      "description": "flat green DNA helix icon"
+    },
+    {
+      "id": "a3",
+      "file": "input/assets/protein.png",
+      "description": "flat orange globular protein icon"
+    }
+  ],
+  "style": {
+    "palette": [
+      "#2E5EAA",
+      "#E07B39",
+      "#3C8D5A",
+      "#222222",
+      "#8A8A8A",
+      "#E9EDF2"
+    ],
+    "font": "Arial",
+    "line_width_pt": 1.2,
+    "notes": "flat 2D vector, white background, no gradients or shadows, panel labels bold top-left"
+  },
+  "output_contract": [
+    "figure_files",
+    "style_config",
+    "asset_mapping",
+    "series_manifest"
+  ]
+}
