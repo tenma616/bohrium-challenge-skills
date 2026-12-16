@@ -1,0 +1,102 @@
+{
+  "case_id": "EXAMPLE-ONLY-labels-001",
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "versions": [
+    {
+      "version_id": "en",
+      "label": "English version",
+      "output_file": "figure_en.svg",
+      "bilingual": false
+    },
+    {
+      "version_id": "zh",
+      "label": "Chinese version",
+      "output_file": "figure_zh.svg",
+      "bilingual": false
+    }
+  ],
+  "fonts": {
+    "latin_family": "Arial",
+    "cjk_family": "Noto Sans CJK SC",
+    "min_pt": 6,
+    "max_pt": 12,
+    "default_pt": 9,
+    "weight": "normal",
+    "line_height_ratio": 1.15
+  },
+  "figure_size_px": [
+    800,
+    420
+  ],
+  "labels": [
+    {
+      "label_id": "L1",
+      "object_id": "active_site",
+      "object_desc": "the marked active site in the left panel",
+      "position": {
+        "x": 120,
+        "y": 90,
+        "w": 150,
+        "h": 36
+      },
+      "original_text": "Actve site",
+      "replacement": {
+        "en": "Active site",
+        "zh": "活性位点"
+      },
+      "bilingual": {
+        "en": "Active site",
+        "zh": "活性位点"
+      },
+      "issue": "typo",
+      "font_size_pt": 9
+    },
+    {
+      "label_id": "L2",
+      "object_id": "conc_axis",
+      "object_desc": "concentration tick label",
+      "position": {
+        "x": 300,
+        "y": 250,
+        "w": 110,
+        "h": 28
+      },
+      "original_text": "5 mMolar",
+      "replacement": {
+        "en": "5 mM",
+        "zh": "5 mM"
+      },
+      "bilingual": {
+        "en": "5 mM",
+        "zh": "5 mmol/L (5 mM)"
+      },
+      "issue": "unit_normalization",
+      "font_size_pt": 9
+    },
+    {
+      "label_id": "L3",
+      "object_id": "sample_a",
+      "object_desc": "label under the blue bar",
+      "position": {
+        "x": 320,
+        "y": 100,
+        "w": 190,
+        "h": 60
+      },
+      "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "replacement": {
+        "en": "Significantly increased expression in treated samples vs. control (n = 3)",
+        "zh": "处理后样本中的表达显著升高（对照组，n = 3）"
+      },
+      "bilingual": {
+        "en": "Significantly increased expression in treated samples vs. control (n = 3)",
+        "zh": "处理后样本中的表达显著升高（对照组，n = 3）"
+      },
+      "issue": "wrapping",
+      "font_size_pt": 9
+    }
+  ]
+}
