@@ -1,0 +1,36 @@
+runtime:
+  language: python
+  python: ">=3.8"
+  dependencies: []            # standard library only; works offline
+  optional_dependencies:
+    - numpy                   # faster numeric helpers
+    - pandas                  # optional dataframe inspection/export
+    - scipy                   # Welch t/ANOVA p-values, normality tests, regression stats
+    - matplotlib              # publication figures (SVG)
+    - openpyxl                # read .xlsx inputs
+    - statsmodels             # optional OLS diagnostics
+  network: none
+entrypoint: SKILL.md
+scripts_dir: scripts
+layout:
+  skill_root: /skills/weekly-skill
+  input_dir: /input              # case.json, task.md, data files
+  work_dir: /app/work
+  output_dir: /app/output        # result.json, report.md, figures, cleaned data, provenance
+  limits:
+    model_requests: 64
+    timeout_seconds: 900
+    max_tokens: 16384
+    skill_resources:
+      files_max: 50
+      file_size_max_kb: 500
+      total_size_max_mb: 2
+      text_utf8_only: true
+      symlinks: false
+notes: >
+  Every script is stdlib-first and degrades gracefully when optional libraries are
+  missing (recording missing_libraries in uncertainty instead of crashing). Scripts
+  catch exceptions, write result.json with honest status, and exit 0 when a result
+  has been produced. Inspect /input/case.json and /input/task.md at runtime first;
+  never assume hidden data, column names, or contract fields. Do not submit prepared
+  answers - examples/ is illustrative synthetic demo output only.
