@@ -1,0 +1,8 @@
+# Core scripts use Python 3.8+ standard library only.
+# Optional accelerators (detected at runtime, never required; absence is recorded in uncertainty):
+# numpy
+# pandas
+# scipy
+# matplotlib
+# openpyxl
+# statsmodels
