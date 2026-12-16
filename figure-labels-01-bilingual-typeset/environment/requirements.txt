@@ -1,0 +1,5 @@
+# Pure standard-library Skill scripts. No pip install needed for the core workflow.
+# Optional (used when present):
+# pillow>=9.0        # layout measurements and last-resort PIL text overpaint
+# System tools (not pip): tesseract-ocr (optional OCR verification), installed fonts
+# (Arial / Noto Sans CJK SC for actual rendering; SVG text output needs none).
