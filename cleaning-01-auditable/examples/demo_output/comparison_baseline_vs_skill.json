@@ -1,0 +1,25 @@
+{
+  "baseline_naive": {
+    "n_rows": 8,
+    "n_rows_original": 8,
+    "exact_duplicates_dropped": 0,
+    "distinct_unit_strings": {
+      "mg/L": 6,
+      "Âµg/mL": 1,
+      "Î¼g/mL": 1
+    },
+    "missing_cells_still_literal_tokens": 2,
+    "n_values_in_original_units": 6,
+    "note": "EXAMPLE-ONLY naive baseline: no mojibake repair, no unit conversion, exact-row dedup, mean-impute empty values."
+  },
+  "skill_guided": {
+    "n_rows_original": 8,
+    "n_rows_final": 7,
+    "duplicate_rows_dropped": 1,
+    "n_changes_logged": 14,
+    "missing_values_null": 3,
+    "values_above_qc_max": 2,
+    "all_units_canonical": true,
+    "note": "EXAMPLE-ONLY skill-guided run using rules in example_case.json."
+  }
+}
