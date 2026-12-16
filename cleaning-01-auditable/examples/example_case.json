@@ -1,0 +1,63 @@
+{
+  "_notice": "EXAMPLE ONLY — synthetic toy aggregate table invented for documentation. Not an official case, not derived from any real dataset, and not a prepared answer.",
+  "case_id": "EXAMPLE-ONLY-toy-001",
+  "title": "EXAMPLE ONLY: toy aggregate table with injected faults",
+  "source": {
+    "citation": "EXAMPLE ONLY (synthetic)",
+    "note": "No real paper; numbers fabricated for illustration."
+  },
+  "dictionary": {
+    "table": "toy_aggregate_table",
+    "fields": {
+      "sample_id": "Sample identifier. Trim whitespace; case-sensitive; primary key after cleaning.",
+      "value": "Numeric measured value in the unit given by the unit column. Missing codes: ND, -999, empty. Do not impute.",
+      "unit": "Unit of value. Canonical unit for this metric is mg/L. 1 ug/mL = 1 mg/L (mass/volume).",
+      "note": "Free-text note; repair mojibake; no scientific meaning beyond provenance."
+    }
+  },
+  "rules": {
+    "metric": {
+      "column": "value",
+      "canonical_unit": "mg/L",
+      "min": 0,
+      "max": 10,
+      "missing_tokens": ["ND", "-999", ""],
+      "action_on_missing": "store null; keep raw in change log; never impute",
+      "action_on_out_of_range": "keep value; flag out_of_range in quality report (do not drop silently)"
+    },
+    "key_columns": ["sample_id"],
+    "duplicates": "group by cleaned sample_id; keep first occurrence in raw order; log dropped rows",
+    "encoding": "repair UTF-8 mojibake when round-trip evidence exists"
+  },
+  "workorder": [
+    "Snapshot /input/case.json and record sha256.",
+    "Repair text encoding faults and trim whitespace in all text fields.",
+    "Normalize unit column: repair mojibake first, then convert value from ug/mL to the canonical mg/L without rounding loss.",
+    "Treat tokens ND, -999 and empty as missing (null in cleaned value). Do not impute or substitute zero.",
+    "Flag values outside [0, 10] mg/L as out_of_range; keep the numeric value and raw token in audit.",
+    "Deduplicate by cleaned sample_id: keep the first row in raw order (the rows are identical); record removed rows.",
+    "Recompute a field-level quality report from the final cleaned table.",
+    "Write result.json with case_id and all output_contract fields."
+  ],
+  "tables": {
+    "toy_aggregate_table": {
+      "columns": ["sample_id", "value", "unit", "note"],
+      "rows": [
+        {"sample_id": " S1 ", "value": "1.20", "unit": "mg/L", "note": "within range"},
+        {"sample_id": "S1", "value": "1.20", "unit": "mg/L", "note": "within range"},
+        {"sample_id": "S2", "value": "ND", "unit": "mg/L", "note": "not detected"},
+        {"sample_id": "S3", "value": "-999", "unit": "mg/L", "note": "sentinel code"},
+        {"sample_id": "S4", "value": "2.500", "unit": "Âµg/mL", "note": "unit stored with mojibake"},
+        {"sample_id": "S5", "value": "12.0", "unit": "mg/L", "note": "above QC upper limit"},
+        {"sample_id": "S6", "value": "1,000.5", "unit": "Î¼g/mL", "note": "thousands separator + mojibake"},
+        {"sample_id": "S7", "value": "", "unit": "mg/L", "note": ""}
+      ]
+    }
+  },
+  "output_contract": {
+    "cleaned_table": "Cleaned rows as a list of objects with the canonical schema; missing values are null; value numeric in canonical mg/L.",
+    "quality_report": "Field-level counts computed from cleaned_table: n_present, n_missing, n_invalid, n_below_min, n_above_max, duplicates.",
+    "change_record": "Cell-level raw -> cleaned changes with rule and reason.",
+    "uncertainty": "List of unresolved questions/limits; empty list if none."
+  }
+}
