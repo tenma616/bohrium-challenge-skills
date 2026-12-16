@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "series_id": "EXAMPLE-ONLY-series-001",
+  "style_name": "toy-flat-blue-orange",
+  "palette": {
+    "background": "#FFFFFF",
+    "primary": "#2E5EAA",
+    "secondary": "#E07B39",
+    "accent": "#3C8D5A",
+    "neutral_dark": "#222222",
+    "neutral_mid": "#8A8A8A",
+    "neutral_light": "#E9EDF2",
+    "roles": {
+      "input": "#E9EDF2",
+      "process": "#2E5EAA",
+      "output": "#E07B39",
+      "neutral_light": "#E9EDF2",
+      "neutral_dark": "#222222"
+    }
+  },
+  "background": {
+    "color": "#FFFFFF",
+    "transparent": false
+  },
+  "fonts": {
+    "family": "Arial",
+    "cjk_family": "Noto Sans CJK SC",
+    "title_pt": 10,
+    "label_pt": 8,
+    "min_pt": 6,
+    "panel_label_family": "Arial",
+    "panel_label_weight": "bold"
+  },
+  "line_widths": {
+    "outline_pt": 1.2,
+    "connector_pt": 1.0,
+    "thin_pt": 0.6
+  },
+  "markers": {
+    "shapes": [
+      "circle",
+      "square",
+      "triangle-up",
+      "diamond"
+    ],
+    "size_pt": 6,
+    "rules": {
+      "cell": "circle",
+      "dna": "circle",
+      "protein": "rounded"
+    }
+  },
+  "icons": [
+    {
+      "id": "cell",
+      "asset_id": "a1",
+      "stroke": "#2E5EAA",
+      "fill": "#E9EDF2",
+      "stroke_pt": 1.2,
+      "drawing": "ellipse with a small round nucleus and flat fill"
+    },
+    {
+      "id": "dna",
+      "asset_id": "a2",
+      "stroke": "#3C8D5A",
+      "fill": "#FFFFFF",
+      "stroke_pt": 1.2,
+      "drawing": "double helix, two intertwined strands, flat stroke"
+    },
+    {
+      "id": "protein",
+      "asset_id": "a3",
+      "stroke": "#E07B39",
+      "fill": "#FFFFFF",
+      "stroke_pt": 1.2,
+      "drawing": "rounded globular shape with one binding pocket"
+    }
+  ],
+  "layout": {
+    "canvas_ratio": "4:3",
+    "grid": {
+      "columns": 3,
+      "rows": 2,
+      "margin_pct": 4,
+      "gutter_pct": 3
+    },
+    "panel_label": {
+      "format": "A|B|C",
+      "position": "top-left",
+      "size_pt": 10,
+      "weight": "bold"
+    },
+    "label_placement": "centered under object"
+  },
+  "drawing_rules": {
+    "outline": {
+      "color": "palette.neutral_dark",
+      "width_pt": 1.2,
+      "joins": "round",
+      "caps": "round"
+    },
+    "fill": {
+      "flat": true,
+      "gradients": false,
+      "opacity": 1.0
+    },
+    "objects": {
+      "cell": {
+        "shape": "circle",
+        "fill": "palette.input",
+        "stroke": "palette.neutral_dark",
+        "stroke_pt": 1.2
+      },
+      "process": {
+        "shape": "rounded-rect",
+        "fill": "palette.process",
+        "stroke": "palette.neutral_dark",
+        "stroke_pt": 1.2
+      },
+      "output": {
+        "shape": "rounded-rect",
+        "fill": "palette.output",
+        "stroke": "palette.neutral_dark",
+        "stroke_pt": 1.2
+      }
+    },
+    "connectors": {
+      "style": "solid",
+      "arrow": "filled-triangle",
+      "width_pt": 1.0,
+      "color": "palette.neutral_dark",
+      "routing": "orthogonal"
+    },
+    "labels": {
+      "font": "Arial",
+      "size_pt": 8,
+      "color": "palette.neutral_dark",
+      "background_halo": false
+    },
+    "z_order": [
+      "panels",
+      "connectors",
+      "objects",
+      "labels",
+      "panel_labels"
+    ]
+  },
+  "image_style": "flat vector scientific illustration, uniform 1.2 pt dark outlines, flat fills, no gradients, no shadows, white background, clean sans-serif labels",
+  "negative_prompt": [
+    "photorealistic",
+    "3D render",
+    "drop shadows",
+    "gradients",
+    "glossy highlights",
+    "clip-art",
+    "watermark",
+    "extra text",
+    "cropped objects",
+    "changed object count"
+  ],
+  "provenance": {
+    "source": "case.style",
+    "evidence": [
+      "examples/example_case.json"
+    ],
+    "confidence": "high",
+    "unresolved": []
+  }
+}
