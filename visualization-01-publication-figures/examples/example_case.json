@@ -1,0 +1,34 @@
+{
+  "case_id": "demo-viz-example-0001",
+  "note": "示例 / illustrative synthetic demo — NOT an official case and NOT from the hidden evaluation set",
+  "title": "Group comparison of expression across two treatments (synthetic demo)",
+  "task": "Create one publication-quality figure comparing expression levels between Control and Drug groups, with a caption, figure spec and reproducible script. Report the sample size and the definition of the error bar.",
+  "data_files": ["expression.csv"],
+  "data_dictionary": {
+    "expression.csv": {
+      "columns": {
+        "group": {"type": "categorical", "values": ["Control", "Drug"], "description": "treatment arm"},
+        "expression": {"type": "numeric", "unit": "a.u.", "description": "normalised expression"},
+        "replicate": {"type": "categorical", "description": "biological replicate id"}
+      },
+      "rows": 8
+    }
+  },
+  "output_contract": {
+    "figure_file": "figure_file (string, path under /app/output)",
+    "caption": "string, self-contained figure caption",
+    "n_per_group": "object mapping group -> n",
+    "error_bar_definition": "string",
+    "summary_statistics": "object mapping group -> {n, mean, sd, sem, ci95_low, ci95_high}",
+    "results_summary": "string, narrative of what the figure shows"
+  },
+  "constraints": {
+    "figure_format": ["png", "svg"],
+    "width_mm": 85,
+    "dpi": 300,
+    "font_pt": 7,
+    "palette": "colour-blind safe",
+    "stats": "descriptive statistics required; inferential test optional if scipy present",
+    "must_not": ["fabricate p-values", "drop rows silently"]
+  }
+}
