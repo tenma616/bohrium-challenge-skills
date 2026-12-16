@@ -1,0 +1,34 @@
+skill: figure-export-01-preflight
+resources:
+  runtime:
+    python: ">=3.8"
+    packages:
+      - matplotlib        # required to execute the supplied figure_script.py make_figure()
+      - pillow            # required for measured raster preflight (PIL.Image, dpi metadata)
+    optional:
+      numpy: "not required by the Skill script itself; supplied figure scripts may import it"
+      ghostscript: "not required; PDF/EPS checks are pure stdlib text/structure checks"
+  network: none             # no network access required; all data read from /input
+  files:
+    - SKILL.md
+    - SUBMISSION.md
+    - GITHUB_URL.txt
+    - scripts/export_artwork.py
+    - docs/METHOD.md
+    - docs/FIELD_RULES.md
+    - docs/CHECKLIST.md
+    - docs/example_case.md
+    - environment/resources.yaml
+    - environment/requirements.txt
+    - evidence/authoring_evidence.md
+    - examples/example_case.json
+    - examples/example_output.md
+  limits:
+    model_requests: 64
+    timeout_s: 900
+    max_tokens: 16384
+    text_files: "<=50"
+    total_bytes: "<=2000000"
+  entrypoint: SKILL.md
+  scripts_dir: scripts
+  examples_dir: examples
