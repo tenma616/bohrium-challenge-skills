@@ -1,0 +1,84 @@
+{
+  "case_id": "EXAMPLE-ONLY-labels-001",
+  "_example": "EXAMPLE ONLY — synthetic demo output, not an official case result",
+  "updated_images": [
+    "figures/figure_en.svg",
+    "figures/figure_zh.svg"
+  ],
+  "label_verification_table": "label_verification_table.json",
+  "requested_languages": [
+    "en",
+    "zh"
+  ],
+  "languages_produced": [
+    "en",
+    "zh"
+  ],
+  "status": "ok",
+  "status_reason": "toy SVG per requested language rendered with supplied text; verification by SVG text-node inspection (no raster rendering or OCR in this demo)",
+  "sources": {
+    "case": "example_case.json",
+    "case_id": "EXAMPLE-ONLY-labels-001",
+    "note": "synthetic example; real cases come from /input/case.json"
+  },
+  "uncertainty": [
+    "Demo output only; fonts not actually rasterized, SVG text nodes checked.",
+    "layout_check width estimation is approximate (PIL default font metrics or heuristic)."
+  ],
+  "evidence": [
+    "work/case_map.json",
+    "work/label_plan.json",
+    "work/plan_validation.json",
+    "work/layout_report.json"
+  ],
+  "change_record": [
+    {
+      "label_id": "L1",
+      "language": "en",
+      "original_text": "Actve site",
+      "new_text": "Active site",
+      "issue": "typo",
+      "method": "svg-text"
+    },
+    {
+      "label_id": "L1",
+      "language": "zh",
+      "original_text": "Actve site",
+      "new_text": "活性位点",
+      "issue": "typo",
+      "method": "svg-text"
+    },
+    {
+      "label_id": "L2",
+      "language": "en",
+      "original_text": "5 mMolar",
+      "new_text": "5 mM",
+      "issue": "unit_normalization",
+      "method": "svg-text"
+    },
+    {
+      "label_id": "L2",
+      "language": "zh",
+      "original_text": "5 mMolar",
+      "new_text": "5 mM",
+      "issue": "unit_normalization",
+      "method": "svg-text"
+    },
+    {
+      "label_id": "L3",
+      "language": "en",
+      "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "new_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "issue": "wrapping",
+      "method": "svg-text"
+    },
+    {
+      "label_id": "L3",
+      "language": "zh",
+      "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "new_text": "处理后样本中的表达显著升高（对照组，n = 3）",
+      "issue": "wrapping",
+      "method": "svg-text"
+    }
+  ]
+}
