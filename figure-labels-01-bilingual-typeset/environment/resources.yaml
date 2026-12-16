@@ -1,0 +1,36 @@
+skill: figure-labels-01-bilingual-typeset
+resources:
+  runtime:
+    python: ">=3.8"
+    packages: []            # scripts are pure standard library
+    optional:
+      pillow: "for font metrics in layout_check.py and PIL text overpaint when available"
+      tesseract: "for OCR verification of raster labels when available"
+  network: none             # no network access required; all data read from /input
+  files:
+    - SKILL.md
+    - SUBMISSION.md
+    - GITHUB_URL.txt
+    - scripts/inspect_case.py
+    - scripts/label_plan.py
+    - scripts/layout_check.py
+    - scripts/verify_outputs.py
+    - scripts/run_example.py
+    - docs/METHOD.md
+    - docs/CHECKLIST.md
+    - docs/FIELD_RULES.md
+    - docs/example_case.md
+    - environment/resources.yaml
+    - environment/requirements.txt
+    - evidence/authoring_evidence.md
+    - examples/example_case.json
+    - examples/example_output.md
+  limits:
+    model_requests: 64
+    timeout_s: 900
+    max_tokens: 16384
+    text_files: "<=50"
+    total_bytes: "<=2000000"
+  entrypoint: SKILL.md
+  scripts_dir: scripts
+  examples_dir: examples
