@@ -1,0 +1,28 @@
+{
+  "result_path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_output\\result.json",
+  "case_path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_input\\case.json",
+  "checks": {
+    "exists": true,
+    "valid_json": true,
+    "case_json": true,
+    "case_id_match": true,
+    "required_keys": [
+      "cleaning_log",
+      "descriptive_statistics",
+      "group_comparison",
+      "figures",
+      "report",
+      "sources",
+      "uncertainty",
+      "changes"
+    ],
+    "missing_keys": [],
+    "null_keys": [],
+    "status": "ok",
+    "placeholders": [],
+    "missing_files": []
+  },
+  "problems": [],
+  "warnings": [],
+  "ok": true
+}
