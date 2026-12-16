@@ -1,0 +1,128 @@
+{
+  "figures": [
+    {
+      "figure_id": "fig1",
+      "title": "Toy cell workflow",
+      "orientation": "left-to-right flow",
+      "panels": [
+        "A",
+        "B"
+      ],
+      "source": "input/fig1.png",
+      "objects": [
+        {
+          "id": "n1",
+          "type": "cell",
+          "label": "Cell",
+          "count": 2
+        },
+        {
+          "id": "p1",
+          "type": "process",
+          "label": "Process",
+          "count": 1
+        },
+        {
+          "id": "o1",
+          "type": "output",
+          "label": "Output",
+          "count": 1
+        }
+      ],
+      "connectors": [
+        {
+          "from": "n1",
+          "to": "p1"
+        },
+        {
+          "from": "p1",
+          "to": "o1"
+        }
+      ],
+      "labels": [
+        "Cell",
+        "Process",
+        "Output"
+      ],
+      "assets": [
+        {
+          "file": "a1 -> input/assets/cell.png",
+          "object": "cell",
+          "count": 2
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n1",
+          "type": "cell",
+          "label": "Cell"
+        },
+        {
+          "id": "p1",
+          "type": "process",
+          "label": "Process"
+        },
+        {
+          "id": "o1",
+          "type": "output",
+          "label": "Output"
+        }
+      ]
+    },
+    {
+      "figure_id": "fig2",
+      "title": "Toy DNA to protein",
+      "orientation": "left-to-right flow",
+      "panels": [],
+      "source": null,
+      "objects": [
+        {
+          "id": "d1",
+          "type": "dna",
+          "label": "DNA",
+          "count": 1
+        },
+        {
+          "id": "pr1",
+          "type": "protein",
+          "label": "Protein",
+          "count": 1
+        }
+      ],
+      "connectors": [
+        {
+          "from": "d1",
+          "to": "pr1"
+        }
+      ],
+      "labels": [
+        "DNA",
+        "Protein"
+      ],
+      "assets": [
+        {
+          "file": "a2 -> input/assets/dna.png",
+          "object": "dna",
+          "count": 1
+        },
+        {
+          "file": "a3 -> input/assets/protein.png",
+          "object": "protein",
+          "count": 1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "d1",
+          "type": "dna",
+          "label": "DNA"
+        },
+        {
+          "id": "pr1",
+          "type": "protein",
+          "label": "Protein"
+        }
+      ]
+    }
+  ]
+}
