@@ -1,0 +1,27 @@
+{
+  "_comment": "EXAMPLE ONLY — synthetic illustrative case for statistics-01-analysis-audit. NOT an official hidden case and NOT a grading key.",
+  "case_id": "TOY-STATS-001",
+  "task": "示例任务：对 30 行三组合成分数数据（score 按 group=A/B/C，dose 为连续变量）完成描述统计、数据质量检查、组间均值检验（含假设检查、效应量、事后两两比较与多重比较校正）、dose-score 相关与线性回归、以及高分(>=7)的组间类别关联。",
+  "data_description": {
+    "rows": 30,
+    "columns": {
+      "id": "integer row id 1..30",
+      "group": "categorical A/B/C (10 rows each)",
+      "score": "numeric outcome, arbitrary units",
+      "dose": "numeric covariate, arbitrary units"
+    },
+    "note": "Generated synthetically by scripts/demo_stats.py; rows are not stored in this example file."
+  },
+  "output_contract": {
+    "status": "ok|partial|failed with reason",
+    "descriptives": "per-group descriptive statistics (n, mean, sd, se, median, q1, q3, iqr, min, max)",
+    "assumptions": "normality per group and variance homogeneity (Brown-Forsythe) for the two-group comparison",
+    "inference": "ANOVA (F, df, p, eta^2, omega^2), post-hoc pairwise Welch t with Holm-adjusted p and Cohen d, and Welch A vs B",
+    "relationships": "Pearson r with CI, Spearman rho, OLS coefficient table (estimate, SE, t, p, CI), R^2, adjusted R^2",
+    "categorical": "high-score (>=7) counts by group and chi-square test (with Fisher exact for 2x2 if applicable)",
+    "outlier_checks": "IQR outlier rule per group",
+    "sources": "list of data sources and scripts used",
+    "uncertainty": "assumptions, limitations, caveats",
+    "change_records": "list of transformations/decisions with counts and reasons"
+  }
+}
