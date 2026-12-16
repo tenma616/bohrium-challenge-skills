@@ -1,0 +1,43 @@
+{
+  "case_id": "EXAMPLE-ONLY-series-001",
+  "figure_files": [
+    "figures/fig1.svg",
+    "figures/fig2.svg"
+  ],
+  "style_config": "style/style_config.json",
+  "asset_mapping": "asset_mapping.json",
+  "series_manifest": "series_manifest.json",
+  "status": "partial_example",
+  "status_reason": "Synthetic wiring demo; schematic SVGs composed by svg_compose.py, no image model called, no real challenge input.",
+  "sources": {
+    "case": "examples/example_case.json",
+    "style": "explicit toy rules",
+    "assets": [
+      "input/assets/cell.png",
+      "input/assets/dna.png",
+      "input/assets/protein.png"
+    ]
+  },
+  "uncertainty": [
+    "toy synthetic case",
+    "SVG fallback schematics only",
+    "no PNG previews generated"
+  ],
+  "evidence": {
+    "prompts": "prompts.json",
+    "content_lock": "content_lock.json",
+    "style_config": "style/style_config.json"
+  },
+  "change_record": [
+    {
+      "figure": "fig1",
+      "change": "style tokens applied via svg_compose",
+      "checks": "labels present"
+    },
+    {
+      "figure": "fig2",
+      "change": "style tokens applied via svg_compose",
+      "checks": "labels present"
+    }
+  ]
+}
