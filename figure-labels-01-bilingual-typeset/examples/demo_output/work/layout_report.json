@@ -1,0 +1,251 @@
+{
+  "plan": "D:\\DSH-work\\视频点击脚本\\challenge-f2630d48\\submission\\examples\\demo_output\\work\\label_plan.json",
+  "ok": true,
+  "method": "PIL default font scaled by font_size/10 (approximate; verify visually)",
+  "findings": [],
+  "labels": [
+    {
+      "label_id": "L1",
+      "checked": true,
+      "font_size_pt": 9,
+      "font_size_px": 12.0,
+      "box": {
+        "x": 120,
+        "y": 90,
+        "w": 150,
+        "h": 36
+      },
+      "texts": [
+        {
+          "language": "en",
+          "text": "Active site",
+          "lines": [
+            "Active site"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 58.8,
+          "needed_height_px": 13.8,
+          "box_width": 150,
+          "box_height": 36,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "zh",
+          "text": "活性位点",
+          "lines": [
+            "活性位点"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 24.0,
+          "needed_height_px": 13.8,
+          "box_width": 150,
+          "box_height": 36,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:en",
+          "text": "Active site",
+          "lines": [
+            "Active site"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 58.8,
+          "needed_height_px": 13.8,
+          "box_width": 150,
+          "box_height": 36,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:zh",
+          "text": "活性位点",
+          "lines": [
+            "活性位点"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 24.0,
+          "needed_height_px": 13.8,
+          "box_width": 150,
+          "box_height": 36,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "label_id": "L2",
+      "checked": true,
+      "font_size_pt": 9,
+      "font_size_px": 12.0,
+      "box": {
+        "x": 300,
+        "y": 250,
+        "w": 110,
+        "h": 28
+      },
+      "texts": [
+        {
+          "language": "en",
+          "text": "5 mM",
+          "lines": [
+            "5 mM"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 31.2,
+          "needed_height_px": 13.8,
+          "box_width": 110,
+          "box_height": 28,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "zh",
+          "text": "5 mM",
+          "lines": [
+            "5 mM"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 31.2,
+          "needed_height_px": 13.8,
+          "box_width": 110,
+          "box_height": 28,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:en",
+          "text": "5 mM",
+          "lines": [
+            "5 mM"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 31.2,
+          "needed_height_px": 13.8,
+          "box_width": 110,
+          "box_height": 28,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:zh",
+          "text": "5 mmol/L (5 mM)",
+          "lines": [
+            "5 mmol/L (5 mM)"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 97.2,
+          "needed_height_px": 13.8,
+          "box_width": 110,
+          "box_height": 28,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "label_id": "L3",
+      "checked": true,
+      "font_size_pt": 9,
+      "font_size_px": 12.0,
+      "box": {
+        "x": 320,
+        "y": 100,
+        "w": 190,
+        "h": 60
+      },
+      "texts": [
+        {
+          "language": "en",
+          "text": "Significantly increased expression in treated samples vs. control (n = 3)",
+          "lines": [
+            "Significantly increased",
+            "expression in treated samples vs.",
+            "control (n = 3)"
+          ],
+          "line_count": 3,
+          "max_line_width_px": 187.2,
+          "needed_height_px": 41.4,
+          "box_width": 190,
+          "box_height": 60,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "zh",
+          "text": "处理后样本中的表达显著升高（对照组，n = 3）",
+          "lines": [
+            "处理后样本中的表达显著升高（对照组，n = 3）"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 141.6,
+          "needed_height_px": 13.8,
+          "box_width": 190,
+          "box_height": 60,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:en",
+          "text": "Significantly increased expression in treated samples vs. control (n = 3)",
+          "lines": [
+            "Significantly increased",
+            "expression in treated samples vs.",
+            "control (n = 3)"
+          ],
+          "line_count": 3,
+          "max_line_width_px": 187.2,
+          "needed_height_px": 41.4,
+          "box_width": 190,
+          "box_height": 60,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        },
+        {
+          "language": "bilingual:zh",
+          "text": "处理后样本中的表达显著升高（对照组，n = 3）",
+          "lines": [
+            "处理后样本中的表达显著升高（对照组，n = 3）"
+          ],
+          "line_count": 1,
+          "max_line_width_px": 141.6,
+          "needed_height_px": 13.8,
+          "box_width": 190,
+          "box_height": 60,
+          "fits_width": true,
+          "fits_height": true,
+          "overflow": null,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "overlaps": [],
+  "canvas": [
+    800,
+    420
+  ]
+}
