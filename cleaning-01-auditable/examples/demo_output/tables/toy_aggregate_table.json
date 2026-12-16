@@ -1,0 +1,55 @@
+[
+  {
+    "sample_id": "S1",
+    "value": 1.2,
+    "unit": "mg/L",
+    "note": "within range",
+    "qc_flags": []
+  },
+  {
+    "sample_id": "S2",
+    "value": null,
+    "unit": "mg/L",
+    "note": "not detected",
+    "qc_flags": []
+  },
+  {
+    "sample_id": "S3",
+    "value": null,
+    "unit": "mg/L",
+    "note": "sentinel code",
+    "qc_flags": []
+  },
+  {
+    "sample_id": "S4",
+    "value": 2.5,
+    "unit": "mg/L",
+    "note": "unit stored with mojibake",
+    "qc_flags": []
+  },
+  {
+    "sample_id": "S5",
+    "value": 12,
+    "unit": "mg/L",
+    "note": "above QC upper limit",
+    "qc_flags": [
+      "above_qc_max"
+    ]
+  },
+  {
+    "sample_id": "S6",
+    "value": 1000.5,
+    "unit": "mg/L",
+    "note": "thousands separator + mojibake",
+    "qc_flags": [
+      "above_qc_max"
+    ]
+  },
+  {
+    "sample_id": "S7",
+    "value": null,
+    "unit": "mg/L",
+    "note": "",
+    "qc_flags": []
+  }
+]
