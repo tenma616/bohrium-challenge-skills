@@ -1,0 +1,16 @@
+{
+ "case_id": "TOY-STATS-001",
+ "task": "Synthetic demo",
+ "output_contract": {
+  "status": "required",
+  "descriptives": "required",
+  "assumptions": "required",
+  "inference": "required",
+  "relationships": "required",
+  "categorical": "required",
+  "outlier_checks": "required",
+  "sources": "required",
+  "uncertainty": "required",
+  "change_records": "required"
+ }
+}
