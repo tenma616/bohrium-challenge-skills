@@ -1,0 +1,21 @@
+{
+  "input_dir": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_input",
+  "n_tables": 1,
+  "tables": [
+    {
+      "path": "D:\\DSH-work\\视频点击脚本\\agent-6aefb2fd\\localtest\\demo_input\\demo_data.csv",
+      "rel": "demo_data.csv",
+      "approx_rows": 13
+    }
+  ],
+  "modules": {
+    "numpy": true,
+    "pandas": true,
+    "scipy": false,
+    "matplotlib": false,
+    "PIL": true,
+    "openpyxl": true,
+    "statsmodels": false,
+    "sqlite3": true
+  }
+}
