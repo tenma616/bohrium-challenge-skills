@@ -1,0 +1,9 @@
+# Optional dependencies for the paper-to-academic-deck skill.
+# The scripts degrade gracefully when these are missing (they write an honest
+# status report instead of crashing), and pdflite.py covers PDF text extraction
+# with the standard library alone.
+python-pptx>=0.6.21
+Pillow>=8.0
+# Optional PDF text / render helpers:
+# pymupdf>=1.19
+# System tools (not pip): libreoffice (soffice), poppler-utils (pdftoppm, pdftotext)
