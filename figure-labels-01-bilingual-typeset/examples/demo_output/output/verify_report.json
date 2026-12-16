@@ -1,0 +1,42 @@
+{
+  "case_id": "EXAMPLE-ONLY-labels-001",
+  "out_dir": "D:\\DSH-work\\视频点击脚本\\challenge-f2630d48\\submission\\examples\\demo_output\\output",
+  "ok": true,
+  "fails": [],
+  "warnings": [
+    "figures/figure_en.svg: bilingual text missing (may be another version): '活性位点'",
+    "figures/figure_en.svg: bilingual text missing (may be another version): '5 mmol/L (5 mM)'",
+    "figures/figure_en.svg: bilingual text missing (may be another version): '处理后样本中的表达显著升高（对照组，n = 3）'",
+    "figures/figure_zh.svg: bilingual text missing (may be another version): 'Active site'",
+    "figures/figure_zh.svg: bilingual text missing (may be another version): '5 mmol/L (5 mM)'",
+    "figures/figure_zh.svg: bilingual text missing (may be another version): 'Significantly increased expression in treated samples vs. control (n = 3)'"
+  ],
+  "checks": [
+    {
+      "check": "case_id",
+      "pass": true
+    },
+    {
+      "check": "output_contract_fields",
+      "pass": true
+    },
+    {
+      "check": "verification_table",
+      "pass": true
+    },
+    {
+      "check": "svg_texts",
+      "pass": true,
+      "svgs_checked": 2
+    },
+    {
+      "check": "ocr_available",
+      "value": "not_attempted"
+    }
+  ],
+  "ocr_status": "not_attempted",
+  "verified_by_available": [
+    "svg-text",
+    "visual"
+  ]
+}
