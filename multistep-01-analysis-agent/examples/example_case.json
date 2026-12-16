@@ -1,0 +1,15 @@
+{
+  "case_id": "demo-multistep-001",
+  "note": "示例 / SYNTHETIC demo case — NOT an official hidden test case.",
+  "task": "示例任务：完成数据导入与字段核对、清洗（去重/缺失/离群标记）、描述统计与组间比较、报告与图表。",
+  "output_contract": {
+    "cleaning_log": "record of duplicates removed, missing per column, outliers flagged",
+    "descriptive_statistics": "per-column numeric and categorical summary",
+    "group_comparison": "between-group comparison (synthetic demo: illustrative only)",
+    "figures": "list of produced figure paths",
+    "report": "path to report.md",
+    "sources": "list of input files read",
+    "uncertainty": "limitations, missing libraries, assumptions",
+    "changes": "ordered list of transformations performed"
+  }
+}
