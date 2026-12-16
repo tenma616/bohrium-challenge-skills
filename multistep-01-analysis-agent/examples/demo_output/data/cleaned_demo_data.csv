@@ -1,0 +1,13 @@
+sample_id,group,score
+S01,control,10.2
+S02,control,11.4
+S03,control,9.8
+S04,control,10.9
+S05,drug,14.1
+S06,drug,15.3
+S07,drug,13.7
+S08,drug,14.8
+S09,drug,15.9
+S10,drug,42.0
+S14,drug,14.4
+S15,placebo,
