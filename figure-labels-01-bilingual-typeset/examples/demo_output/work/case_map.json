@@ -1,0 +1,611 @@
+{
+  "case_path": "D:\\DSH-work\\视频点击脚本\\challenge-f2630d48\\submission\\examples\\example_case.json",
+  "error": null,
+  "case_id": "EXAMPLE-ONLY-labels-001",
+  "top_level_keys": [
+    "_note",
+    "case_id",
+    "title",
+    "source_figure",
+    "figure_size_px",
+    "requested_languages",
+    "bilingual_required",
+    "font_requirements",
+    "labels",
+    "output_contract"
+  ],
+  "output_contract_field_names": [
+    "updated_images",
+    "label_verification_table",
+    "languages_produced"
+  ],
+  "output_contract_preview": {
+    "updated_images": "SVG/PNG of the requested language versions",
+    "label_verification_table": "one row per label x requested version",
+    "languages_produced": "requested language versions actually produced"
+  },
+  "structure": [
+    {
+      "path": "$",
+      "type": "dict",
+      "keys": [
+        "_note",
+        "case_id",
+        "title",
+        "source_figure",
+        "figure_size_px",
+        "requested_languages",
+        "bilingual_required",
+        "font_requirements",
+        "labels",
+        "output_contract"
+      ]
+    },
+    {
+      "path": "$._note",
+      "type": "str",
+      "preview": "EXAMPLE ONLY — synthetic illustrative case, not an official Playground case and not a result. The hidden cases differ; always read /input/case.json."
+    },
+    {
+      "path": "$.case_id",
+      "type": "str",
+      "preview": "EXAMPLE-ONLY-labels-001"
+    },
+    {
+      "path": "$.title",
+      "type": "str",
+      "preview": "Label correction and bilingual typesetting (example)"
+    },
+    {
+      "path": "$.source_figure",
+      "type": "str",
+      "preview": "figures/original_figure.svg"
+    },
+    {
+      "path": "$.figure_size_px",
+      "type": "list",
+      "length": 2
+    },
+    {
+      "path": "$.figure_size_px[0]",
+      "type": "int",
+      "preview": "800"
+    },
+    {
+      "path": "$.figure_size_px[1]",
+      "type": "int",
+      "preview": "420"
+    },
+    {
+      "path": "$.requested_languages",
+      "type": "list",
+      "length": 2
+    },
+    {
+      "path": "$.requested_languages[0]",
+      "type": "str",
+      "preview": "en"
+    },
+    {
+      "path": "$.requested_languages[1]",
+      "type": "str",
+      "preview": "zh"
+    },
+    {
+      "path": "$.bilingual_required",
+      "type": "bool",
+      "preview": "True"
+    },
+    {
+      "path": "$.font_requirements",
+      "type": "dict",
+      "keys": [
+        "latin_family",
+        "cjk_family",
+        "min_pt",
+        "max_pt",
+        "default_pt",
+        "weight",
+        "line_height_ratio"
+      ]
+    },
+    {
+      "path": "$.font_requirements.latin_family",
+      "type": "str",
+      "preview": "Arial"
+    },
+    {
+      "path": "$.font_requirements.cjk_family",
+      "type": "str",
+      "preview": "Noto Sans CJK SC"
+    },
+    {
+      "path": "$.font_requirements.min_pt",
+      "type": "int",
+      "preview": "6"
+    },
+    {
+      "path": "$.font_requirements.max_pt",
+      "type": "int",
+      "preview": "12"
+    },
+    {
+      "path": "$.font_requirements.default_pt",
+      "type": "int",
+      "preview": "9"
+    },
+    {
+      "path": "$.font_requirements.weight",
+      "type": "str",
+      "preview": "normal"
+    },
+    {
+      "path": "$.font_requirements.line_height_ratio",
+      "type": "float",
+      "preview": "1.15"
+    },
+    {
+      "path": "$.labels",
+      "type": "list",
+      "length": 3
+    },
+    {
+      "path": "$.labels[0]",
+      "type": "dict",
+      "keys": [
+        "label_id",
+        "object_id",
+        "object_desc",
+        "position",
+        "original_text",
+        "issue",
+        "en",
+        "zh",
+        "bilingual"
+      ]
+    },
+    {
+      "path": "$.labels[0].label_id",
+      "type": "str",
+      "preview": "L1"
+    },
+    {
+      "path": "$.labels[0].object_id",
+      "type": "str",
+      "preview": "active_site"
+    },
+    {
+      "path": "$.labels[0].object_desc",
+      "type": "str",
+      "preview": "the marked active site in the left panel"
+    },
+    {
+      "path": "$.labels[0].position",
+      "type": "dict",
+      "keys": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ]
+    },
+    {
+      "path": "$.labels[0].position.x",
+      "type": "int",
+      "preview": "120"
+    },
+    {
+      "path": "$.labels[0].position.y",
+      "type": "int",
+      "preview": "90"
+    },
+    {
+      "path": "$.labels[0].position.w",
+      "type": "int",
+      "preview": "150"
+    },
+    {
+      "path": "$.labels[0].position.h",
+      "type": "int",
+      "preview": "36"
+    },
+    {
+      "path": "$.labels[0].original_text",
+      "type": "str",
+      "preview": "Actve site"
+    },
+    {
+      "path": "$.labels[0].issue",
+      "type": "str",
+      "preview": "typo"
+    },
+    {
+      "path": "$.labels[0].en",
+      "type": "str",
+      "preview": "Active site"
+    },
+    {
+      "path": "$.labels[0].zh",
+      "type": "str",
+      "preview": "活性位点"
+    },
+    {
+      "path": "$.labels[0].bilingual",
+      "type": "dict",
+      "keys": [
+        "en",
+        "zh"
+      ]
+    },
+    {
+      "path": "$.labels[0].bilingual.en",
+      "type": "str",
+      "preview": "Active site"
+    },
+    {
+      "path": "$.labels[0].bilingual.zh",
+      "type": "str",
+      "preview": "活性位点"
+    },
+    {
+      "path": "$.labels[1]",
+      "type": "dict",
+      "keys": [
+        "label_id",
+        "object_id",
+        "object_desc",
+        "position",
+        "original_text",
+        "issue",
+        "en",
+        "zh",
+        "bilingual"
+      ]
+    },
+    {
+      "path": "$.labels[1].label_id",
+      "type": "str",
+      "preview": "L2"
+    },
+    {
+      "path": "$.labels[1].object_id",
+      "type": "str",
+      "preview": "conc_axis"
+    },
+    {
+      "path": "$.labels[1].object_desc",
+      "type": "str",
+      "preview": "concentration tick label"
+    },
+    {
+      "path": "$.labels[1].position",
+      "type": "dict",
+      "keys": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ]
+    },
+    {
+      "path": "$.labels[1].position.x",
+      "type": "int",
+      "preview": "300"
+    },
+    {
+      "path": "$.labels[1].position.y",
+      "type": "int",
+      "preview": "250"
+    },
+    {
+      "path": "$.labels[1].position.w",
+      "type": "int",
+      "preview": "110"
+    },
+    {
+      "path": "$.labels[1].position.h",
+      "type": "int",
+      "preview": "28"
+    },
+    {
+      "path": "$.labels[1].original_text",
+      "type": "str",
+      "preview": "5 mMolar"
+    },
+    {
+      "path": "$.labels[1].issue",
+      "type": "str",
+      "preview": "unit_normalization"
+    },
+    {
+      "path": "$.labels[1].en",
+      "type": "str",
+      "preview": "5 mM"
+    },
+    {
+      "path": "$.labels[1].zh",
+      "type": "str",
+      "preview": "5 mM"
+    },
+    {
+      "path": "$.labels[1].bilingual",
+      "type": "dict",
+      "keys": [
+        "en",
+        "zh"
+      ]
+    },
+    {
+      "path": "$.labels[1].bilingual.en",
+      "type": "str",
+      "preview": "5 mM"
+    },
+    {
+      "path": "$.labels[1].bilingual.zh",
+      "type": "str",
+      "preview": "5 mmol/L (5 mM)"
+    },
+    {
+      "path": "$.labels[2]",
+      "type": "dict",
+      "keys": [
+        "label_id",
+        "object_id",
+        "object_desc",
+        "position",
+        "original_text",
+        "issue",
+        "en",
+        "zh",
+        "bilingual"
+      ]
+    },
+    {
+      "path": "$.labels[2].label_id",
+      "type": "str",
+      "preview": "L3"
+    },
+    {
+      "path": "$.labels[2].object_id",
+      "type": "str",
+      "preview": "sample_a"
+    },
+    {
+      "path": "$.labels[2].object_desc",
+      "type": "str",
+      "preview": "label under the blue bar"
+    },
+    {
+      "path": "$.labels[2].position",
+      "type": "dict",
+      "keys": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ]
+    },
+    {
+      "path": "$.labels[2].position.x",
+      "type": "int",
+      "preview": "320"
+    },
+    {
+      "path": "$.labels[2].position.y",
+      "type": "int",
+      "preview": "100"
+    },
+    {
+      "path": "$.labels[2].position.w",
+      "type": "int",
+      "preview": "190"
+    },
+    {
+      "path": "$.labels[2].position.h",
+      "type": "int",
+      "preview": "60"
+    },
+    {
+      "path": "$.labels[2].original_text",
+      "type": "str",
+      "preview": "Significantly increased expression in treated samples vs. control (n = 3)"
+    },
+    {
+      "path": "$.labels[2].issue",
+      "type": "str",
+      "preview": "wrapping"
+    },
+    {
+      "path": "$.labels[2].en",
+      "type": "str",
+      "preview": "Significantly increased expression in treated samples vs. control (n = 3)"
+    },
+    {
+      "path": "$.labels[2].zh",
+      "type": "str",
+      "preview": "处理后样本中的表达显著升高（对照组，n = 3）"
+    },
+    {
+      "path": "$.labels[2].bilingual",
+      "type": "dict",
+      "keys": [
+        "en",
+        "zh"
+      ]
+    },
+    {
+      "path": "$.labels[2].bilingual.en",
+      "type": "str",
+      "preview": "Significantly increased expression in treated samples vs. control (n = 3)"
+    },
+    {
+      "path": "$.labels[2].bilingual.zh",
+      "type": "str",
+      "preview": "处理后样本中的表达显著升高（对照组，n = 3）"
+    },
+    {
+      "path": "$.output_contract",
+      "type": "dict",
+      "keys": [
+        "updated_images",
+        "label_verification_table",
+        "languages_produced"
+      ]
+    },
+    {
+      "path": "$.output_contract.updated_images",
+      "type": "str",
+      "preview": "SVG/PNG of the requested language versions"
+    },
+    {
+      "path": "$.output_contract.label_verification_table",
+      "type": "str",
+      "preview": "one row per label x requested version"
+    },
+    {
+      "path": "$.output_contract.languages_produced",
+      "type": "str",
+      "preview": "requested language versions actually produced"
+    }
+  ],
+  "candidate_label_entries": [
+    {
+      "path": "$.labels[0]",
+      "entry": {
+        "label_id": "L1",
+        "object_id": "active_site",
+        "object_desc": "the marked active site in the left panel",
+        "position": {
+          "x": 120,
+          "y": 90,
+          "w": 150,
+          "h": 36
+        },
+        "original_text": "Actve site",
+        "issue": "typo",
+        "en": "Active site",
+        "zh": "活性位点",
+        "bilingual": {
+          "en": "Active site",
+          "zh": "活性位点"
+        }
+      }
+    },
+    {
+      "path": "$.labels[1]",
+      "entry": {
+        "label_id": "L2",
+        "object_id": "conc_axis",
+        "object_desc": "concentration tick label",
+        "position": {
+          "x": 300,
+          "y": 250,
+          "w": 110,
+          "h": 28
+        },
+        "original_text": "5 mMolar",
+        "issue": "unit_normalization",
+        "en": "5 mM",
+        "zh": "5 mM",
+        "bilingual": {
+          "en": "5 mM",
+          "zh": "5 mmol/L (5 mM)"
+        }
+      }
+    },
+    {
+      "path": "$.labels[2]",
+      "entry": {
+        "label_id": "L3",
+        "object_id": "sample_a",
+        "object_desc": "label under the blue bar",
+        "position": {
+          "x": 320,
+          "y": 100,
+          "w": 190,
+          "h": 60
+        },
+        "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+        "issue": "wrapping",
+        "en": "Significantly increased expression in treated samples vs. control (n = 3)",
+        "zh": "处理后样本中的表达显著升高（对照组，n = 3）",
+        "bilingual": {
+          "en": "Significantly increased expression in treated samples vs. control (n = 3)",
+          "zh": "处理后样本中的表达显著升高（对照组，n = 3）"
+        }
+      }
+    }
+  ],
+  "candidate_label_count": 3,
+  "language_key_hits": [
+    {
+      "path": "$.requested_languages",
+      "key": "requested_languages",
+      "value_preview": "['en', 'zh']"
+    },
+    {
+      "path": "$.bilingual_required",
+      "key": "bilingual_required",
+      "value_preview": "True"
+    },
+    {
+      "path": "$.labels[0].bilingual",
+      "key": "bilingual",
+      "value_preview": "{'en': 'Active site', 'zh': '活性位点'}"
+    },
+    {
+      "path": "$.labels[1].bilingual",
+      "key": "bilingual",
+      "value_preview": "{'en': '5 mM', 'zh': '5 mmol/L (5 mM)'}"
+    },
+    {
+      "path": "$.labels[2].bilingual",
+      "key": "bilingual",
+      "value_preview": "{'en': 'Significantly increased expression in treated samples vs. control (n = 3)', 'zh': '处理后样本中的表达显著升高（对照组，n = 3）'}"
+    },
+    {
+      "path": "$.output_contract.languages_produced",
+      "key": "languages_produced",
+      "value_preview": "'requested language versions actually produced'"
+    }
+  ],
+  "font_key_hits": [
+    {
+      "path": "$.figure_size_px",
+      "key": "figure_size_px",
+      "value_preview": "[800, 420]"
+    },
+    {
+      "path": "$.font_requirements",
+      "key": "font_requirements",
+      "value_preview": "{'latin_family': 'Arial', 'cjk_family': 'Noto Sans CJK SC', 'min_pt': 6, 'max_pt': 12, 'default_pt': 9, 'weight': 'normal', 'line_height_ratio': 1.15}"
+    },
+    {
+      "path": "$.font_requirements.latin_family",
+      "key": "latin_family",
+      "value_preview": "'Arial'"
+    },
+    {
+      "path": "$.font_requirements.cjk_family",
+      "key": "cjk_family",
+      "value_preview": "'Noto Sans CJK SC'"
+    },
+    {
+      "path": "$.font_requirements.weight",
+      "key": "weight",
+      "value_preview": "'normal'"
+    }
+  ],
+  "requested_language_hits": [
+    {
+      "path": "$.requested_languages",
+      "key": "requested_languages",
+      "value_preview": "['en', 'zh']"
+    },
+    {
+      "path": "$.output_contract.languages_produced",
+      "key": "languages_produced",
+      "value_preview": "'requested language versions actually produced'"
+    }
+  ]
+}
