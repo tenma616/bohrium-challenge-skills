@@ -1,0 +1,15 @@
+runtime: python>=3.8
+dependencies: []
+optional_dependencies:
+  - pillow   # only for series_style.py palette sampling from a reference image
+  - cairosvg # optional, only to render SVG previews when available
+network: none
+language: python
+entrypoint: SKILL.md
+scripts_dir: scripts
+notes: >
+  All scripts in scripts/ are Python 3.8+ standard library only (PIL is imported lazily and
+  only in the `palette` subcommand; missing PIL degrades gracefully with a message and exit
+  code 3). No third-party dependency is required to validate the style config, build prompts,
+  compose schematic SVGs or run verify_outputs.py. Image generation uses whatever harness tool
+  is exposed (e.g. PlotFig/seedream) and falls back to svg_compose.py or prompt-only delivery.
