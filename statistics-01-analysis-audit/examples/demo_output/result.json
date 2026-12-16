@@ -1,0 +1,273 @@
+{
+  "case_id": "TOY-STATS-001",
+  "status": "ok",
+  "descriptives": {
+    "A": {
+      "n": 10,
+      "mean": 5.15,
+      "sd": 0.847545,
+      "se": 0.268017,
+      "median": 5.1,
+      "q1": 4.675,
+      "q3": 5.8,
+      "iqr": 1.125,
+      "min": 3.8,
+      "max": 6.4,
+      "sum": 51.5,
+      "cv": 0.164572,
+      "skewness": -0.101574,
+      "excess_kurtosis": -1.033252,
+      "zero_fraction": 0.0
+    },
+    "B": {
+      "n": 10,
+      "mean": 6.39,
+      "sd": 0.759313,
+      "se": 0.240116,
+      "median": 6.4,
+      "q1": 5.925,
+      "q3": 6.95,
+      "iqr": 1.025,
+      "min": 5.2,
+      "max": 7.6,
+      "sum": 63.9,
+      "cv": 0.118828,
+      "skewness": -0.037272,
+      "excess_kurtosis": -1.038599,
+      "zero_fraction": 0.0
+    },
+    "C": {
+      "n": 10,
+      "mean": 8.3,
+      "sd": 0.674949,
+      "se": 0.213437,
+      "median": 8.3,
+      "q1": 7.925,
+      "q3": 8.75,
+      "iqr": 0.825,
+      "min": 7.2,
+      "max": 9.3,
+      "sum": 83.0,
+      "cv": 0.081319,
+      "skewness": -0.102846,
+      "excess_kurtosis": -0.984652,
+      "zero_fraction": 0.0
+    }
+  },
+  "assumptions": {
+    "normality": {
+      "A": {
+        "n": 10,
+        "test": "D'Agostino-Pearson K2 (approximate, scipy missing)",
+        "statistic": 0.391075,
+        "p_value": 0.822392,
+        "skew_z": -0.181727,
+        "kurt_z": -0.598373,
+        "verdict": "normal not rejected (p>=0.05)"
+      },
+      "B": {
+        "n": 10,
+        "test": "D'Agostino-Pearson K2 (approximate, scipy missing)",
+        "statistic": 0.374835,
+        "p_value": 0.829098,
+        "skew_z": -0.066708,
+        "kurt_z": -0.608592,
+        "verdict": "normal not rejected (p>=0.05)"
+      },
+      "C": {
+        "n": 10,
+        "test": "D'Agostino-Pearson K2 (approximate, scipy missing)",
+        "statistic": 0.291104,
+        "p_value": 0.864545,
+        "skew_z": -0.184002,
+        "kurt_z": -0.507195,
+        "verdict": "normal not rejected (p>=0.05)"
+      }
+    },
+    "variance_homogeneity_A_B": {
+      "test": "Brown-Forsythe (median Levene)",
+      "statistic": 0.044693,
+      "df1": 1,
+      "df2": 18,
+      "p_value": 0.834945,
+      "verdict": "variances not distinguishable (p>=0.05)"
+    }
+  },
+  "inference": {
+    "anova_oneway": {
+      "test": "One-way ANOVA",
+      "k": 3,
+      "N": 30,
+      "df1": 2,
+      "df2": 27,
+      "F": 43.155326,
+      "p_value": 3.897e-09,
+      "eta_squared": 0.761717,
+      "omega_squared": 0.737557
+    },
+    "posthoc_welch_holm": [
+      {
+        "pair": "A_vs_B",
+        "t": -3.445922,
+        "p": 0.002923,
+        "p_holm": 0.002923,
+        "cohen_d": -1.541063
+      },
+      {
+        "pair": "A_vs_C",
+        "t": -9.193842,
+        "p": 4.874e-08,
+        "p_holm": 1.462e-07,
+        "cohen_d": -4.111611
+      },
+      {
+        "pair": "B_vs_C",
+        "t": -5.94525,
+        "p": 1.3e-05,
+        "p_holm": 2.6e-05,
+        "cohen_d": -2.658797
+      }
+    ],
+    "welch_t_A_vs_B": {
+      "test": "Welch t-test",
+      "n1": 10,
+      "n2": 10,
+      "mean1": 5.15,
+      "mean2": 6.39,
+      "sd1": 0.847545,
+      "sd2": 0.759313,
+      "diff": -1.24,
+      "se_diff": 0.359846,
+      "t": -3.445922,
+      "df": 17.787,
+      "p_value": 0.002923,
+      "cohen_d": -1.541063,
+      "hedges_g": -1.475948,
+      "ci_diff": [
+        -1.996658,
+        -0.483342
+      ],
+      "ci_level": 0.95
+    }
+  },
+  "relationships": {
+    "pearson_dose_score": {
+      "test": "Pearson r",
+      "n": 30,
+      "r": 0.95641,
+      "r_squared": 0.914719,
+      "df": 28,
+      "t": 17.329956,
+      "p_value": 1.677e-16,
+      "ci_r": [
+        0.909534,
+        0.97926
+      ],
+      "ci_level": 0.95
+    },
+    "spearman_dose_score": {
+      "test": "Spearman rho (t approximation, ties handled by average ranks)",
+      "n": 30,
+      "df": 28,
+      "p_value": 5.509e-16,
+      "rho": 0.952461
+    },
+    "ols": {
+      "test": "OLS regression",
+      "n": 30,
+      "params": 2,
+      "df_resid": 28,
+      "r_squared": 0.914719,
+      "adj_r_squared": 0.911674,
+      "rmse": 0.448741,
+      "sse": 5.638307,
+      "f": 300.3274,
+      "f_p_value": 1.677e-16,
+      "coefficients": [
+        {
+          "name": "(Intercept)",
+          "coef": 0.398671,
+          "se": 0.367848,
+          "t": 1.0838,
+          "p_value": 0.287701,
+          "ci_low": -0.354831,
+          "ci_high": 1.152173
+        },
+        {
+          "name": "dose",
+          "coef": 1.723104,
+          "se": 0.099429,
+          "t": 17.33,
+          "p_value": 1.677e-16,
+          "ci_low": 1.519433,
+          "ci_high": 1.926776
+        }
+      ],
+      "ci_level": 0.95,
+      "assumption_note": "check linearity (residuals), independence, homoscedasticity, normality"
+    }
+  },
+  "categorical": {
+    "high_score_by_group": {
+      "table": [
+        [
+          0,
+          10
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "chi_square": {
+        "test": "Chi-square test of independence",
+        "n": 30.0,
+        "df": 2,
+        "chi2": 21.448,
+        "p_value": 2.2e-05,
+        "cramers_v": 0.845537,
+        "min_expected": 4.3333,
+        "expected": [
+          [
+            4.3333,
+            5.6667
+          ],
+          [
+            4.3333,
+            5.6667
+          ],
+          [
+            4.3333,
+            5.6667
+          ]
+        ],
+        "assumption_note": "min expected < 5 — chi-square approximation unreliable; use Fisher exact or collapse categories"
+      }
+    }
+  },
+  "outlier_checks": {
+    "group_A_iqr": {
+      "n": 10,
+      "low_fence": 2.9875,
+      "high_fence": 7.4875,
+      "outliers": [],
+      "count": 0
+    }
+  },
+  "sources": [
+    "synthetic_demo_rows (30 rows, generated in scripts/demo_stats.py)"
+  ],
+  "uncertainty": {
+    "note": "synthetic toy data; p-values are not evidence about any real system"
+  },
+  "change_records": [
+    {
+      "step": "demo",
+      "action": "generated synthetic rows; no imputation, no deletion"
+    }
+  ]
+}
