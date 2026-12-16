@@ -1,0 +1,11 @@
+﻿# 运行环境与依赖（environment）
+runtime: python>=3.8
+dependencies: []            # 仅 Python 标准库，无第三方包、无网络、无模型调用
+network: none
+language: python
+entrypoint: SKILL.md        # Skill 由 agent 阅读后按 Step 0-6 执行
+scripts_dir: scripts
+notes: |
+  不依赖 pypi / pip 安装；不写 __pycache__（建议 export PYTHONDONTWRITEBYTECODE=1）。
+  在评估容器中 Skill 安装于 /skills/weekly-skill，输入位于 /input，
+  工作目录 /app/work，输出目录 /app/output。
