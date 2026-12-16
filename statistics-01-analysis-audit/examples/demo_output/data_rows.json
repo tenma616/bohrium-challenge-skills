@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "group": "A",
+  "score": 4.1,
+  "dose": 2.05
+ },
+ {
+  "id": 2,
+  "group": "A",
+  "score": 5.2,
+  "dose": 2.9
+ },
+ {
+  "id": 3,
+  "group": "A",
+  "score": 5.9,
+  "dose": 3.55
+ },
+ {
+  "id": 4,
+  "group": "A",
+  "score": 3.8,
+  "dose": 1.9
+ },
+ {
+  "id": 5,
+  "group": "A",
+  "score": 6.4,
+  "dose": 3.5
+ },
+ {
+  "id": 6,
+  "group": "A",
+  "score": 4.9,
+  "dose": 3.05
+ },
+ {
+  "id": 7,
+  "group": "A",
+  "score": 5.5,
+  "dose": 2.75
+ },
+ {
+  "id": 8,
+  "group": "A",
+  "score": 6.1,
+  "dose": 3.35
+ },
+ {
+  "id": 9,
+  "group": "A",
+  "score": 4.6,
+  "dose": 2.9
+ },
+ {
+  "id": 10,
+  "group": "A",
+  "score": 5.0,
+  "dose": 2.5
+ },
+ {
+  "id": 11,
+  "group": "B",
+  "score": 6.0,
+  "dose": 3.3
+ },
+ {
+  "id": 12,
+  "group": "B",
+  "score": 7.1,
+  "dose": 4.15
+ },
+ {
+  "id": 13,
+  "group": "B",
+  "score": 5.5,
+  "dose": 2.75
+ },
+ {
+  "id": 14,
+  "group": "B",
+  "score": 6.8,
+  "dose": 3.7
+ },
+ {
+  "id": 15,
+  "group": "B",
+  "score": 7.6,
+  "dose": 4.4
+ },
+ {
+  "id": 16,
+  "group": "B",
+  "score": 5.9,
+  "dose": 2.95
+ },
+ {
+  "id": 17,
+  "group": "B",
+  "score": 6.2,
+  "dose": 3.4
+ },
+ {
+  "id": 18,
+  "group": "B",
+  "score": 5.2,
+  "dose": 3.2
+ },
+ {
+  "id": 19,
+  "group": "B",
+  "score": 6.6,
+  "dose": 3.3
+ },
+ {
+  "id": 20,
+  "group": "B",
+  "score": 7.0,
+  "dose": 3.8
+ },
+ {
+  "id": 21,
+  "group": "C",
+  "score": 7.9,
+  "dose": 4.55
+ },
+ {
+  "id": 22,
+  "group": "C",
+  "score": 8.4,
+  "dose": 4.2
+ },
+ {
+  "id": 23,
+  "group": "C",
+  "score": 9.1,
+  "dose": 4.85
+ },
+ {
+  "id": 24,
+  "group": "C",
+  "score": 7.2,
+  "dose": 4.2
+ },
+ {
+  "id": 25,
+  "group": "C",
+  "score": 8.8,
+  "dose": 4.4
+ },
+ {
+  "id": 26,
+  "group": "C",
+  "score": 8.0,
+  "dose": 4.3
+ },
+ {
+  "id": 27,
+  "group": "C",
+  "score": 9.3,
+  "dose": 5.25
+ },
+ {
+  "id": 28,
+  "group": "C",
+  "score": 7.5,
+  "dose": 3.75
+ },
+ {
+  "id": 29,
+  "group": "C",
+  "score": 8.6,
+  "dose": 4.6
+ },
+ {
+  "id": 30,
+  "group": "C",
+  "score": 8.2,
+  "dose": 4.7
+ }
+]
