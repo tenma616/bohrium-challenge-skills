@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "case_id": "EXAMPLE-ONLY-series-001",
+  "series_id": "EXAMPLE-ONLY-series-001",
+  "style_config": "style/style_config.json",
+  "asset_mapping": "asset_mapping.json",
+  "figures": [
+    {
+      "figure_id": "fig1",
+      "status": "example_composed",
+      "source": "input/fig1.png",
+      "output_svg": "figures/fig1.svg",
+      "output_png": null,
+      "prompt_file": "prompts.json#fig1",
+      "tool": "svg_compose.py",
+      "model": "none",
+      "editable": true,
+      "labels_expected": [
+        "Cell",
+        "Process",
+        "Output"
+      ],
+      "labels_checked": [
+        "Cell",
+        "Process",
+        "Output"
+      ],
+      "labels_missing": [],
+      "text_nodes": 5,
+      "content_lock_passed": true,
+      "style_checks_passed": true,
+      "add_replace_recipe": "Reuse style/style_config.json + asset_mapping.json; copy the prompt skeleton and replace only [CONTENT LOCK] / [ASSETS TO USE]."
+    },
+    {
+      "figure_id": "fig2",
+      "status": "example_composed",
+      "source": null,
+      "output_svg": "figures/fig2.svg",
+      "output_png": null,
+      "prompt_file": "prompts.json#fig2",
+      "tool": "svg_compose.py",
+      "model": "none",
+      "editable": true,
+      "labels_expected": [
+        "DNA",
+        "Protein"
+      ],
+      "labels_checked": [
+        "DNA",
+        "Protein"
+      ],
+      "labels_missing": [],
+      "text_nodes": 2,
+      "content_lock_passed": true,
+      "style_checks_passed": true,
+      "add_replace_recipe": "Reuse style/style_config.json + asset_mapping.json; copy the prompt skeleton and replace only [CONTENT LOCK] / [ASSETS TO USE]."
+    }
+  ],
+  "reuse_guide": "To add a figure keep style_config.json frozen, map objects to asset ids (or drawing_rules), render with the prompt skeleton, run verify_outputs.py. To replace a figure pass the old figure as reference and diff the content lock."
+}
