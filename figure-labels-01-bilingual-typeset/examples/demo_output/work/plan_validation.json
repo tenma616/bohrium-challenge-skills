@@ -1,0 +1,14 @@
+{
+  "labels": 3,
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "issues": [],
+  "warnings": [
+    "L2/en: unit 'mMolar' present in original but absent in replacement (only expected for unit normalization)",
+    "L2/zh: unit 'mMolar' present in original but absent in replacement (only expected for unit normalization)",
+    "L3/en: replacement identical to original (no-op or missed correction)"
+  ],
+  "needs_confirmation": []
+}
