@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Noto Sans CJK SC" font-size="12.0">
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<rect x="300" y="60" width="160" height="24" fill="#2a6fb0"/>
+<rect x="120" y="140" width="150" height="24" fill="#9ecae1"/>
+<text x="120" y="101.0" fill="#111111">活性位点</text>
+<text x="300" y="261.0" fill="#111111">5 mM</text>
+<text x="320" y="111.0" fill="#111111">处理后样本中的表达显著升高（对照组，n = 3）</text>
+</svg>
