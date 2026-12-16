@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "input_dir": "challenge-9562cc8d\\localtest\\input",
+  "warnings": [],
+  "errors": [
+    "case.json unreadable: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+  ],
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 128,
+      "ext": ".json",
+      "kind": "text",
+      "head": [
+        "﻿{\"case_id\":\"DEMO-CASE-001\",\"task\":\"illustrative demo\",\"output_contract\":{\"figures\":\"list of figure files\",\"summary\":\"str\"}}"
+      ]
+    },
+    {
+      "path": "data.csv",
+      "bytes": 44,
+      "ext": ".csv",
+      "kind": "text",
+      "head": [
+        "﻿group,score",
+        "Control,12.1",
+        "Treatment,15.2"
+      ]
+    }
+  ],
+  "environment": {
+    "numpy": true,
+    "pandas": true,
+    "scipy": false,
+    "matplotlib": false,
+    "PIL": true,
+    "seaborn": false,
+    "statsmodels": false,
+    "sqlite3": true
+  }
+}
