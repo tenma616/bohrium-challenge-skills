@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "case_id": "EXAMPLE-ONLY-labels-001",
+  "columns": [
+    "label_id",
+    "object",
+    "position",
+    "original_text",
+    "replacement_text",
+    "language_version",
+    "issue",
+    "applied",
+    "rendered_text",
+    "font",
+    "font_size_pt",
+    "wrap_lines",
+    "verified_by",
+    "verified",
+    "note"
+  ],
+  "rows": [
+    {
+      "label_id": "L1",
+      "object": "the marked active site in the left panel",
+      "position": "{\"x\": 120, \"y\": 90, \"w\": 150, \"h\": 36}",
+      "original_text": "Actve site",
+      "replacement_text": "Active site",
+      "language_version": "en",
+      "issue": "typo",
+      "applied": true,
+      "rendered_text": "Active site",
+      "font": "Arial",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "Active site"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "label_id": "L1",
+      "object": "the marked active site in the left panel",
+      "position": "{\"x\": 120, \"y\": 90, \"w\": 150, \"h\": 36}",
+      "original_text": "Actve site",
+      "replacement_text": "活性位点",
+      "language_version": "zh",
+      "issue": "typo",
+      "applied": true,
+      "rendered_text": "活性位点",
+      "font": "Noto Sans CJK SC",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "活性位点"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "label_id": "L2",
+      "object": "concentration tick label",
+      "position": "{\"x\": 300, \"y\": 250, \"w\": 110, \"h\": 28}",
+      "original_text": "5 mMolar",
+      "replacement_text": "5 mM",
+      "language_version": "en",
+      "issue": "unit_normalization",
+      "applied": true,
+      "rendered_text": "5 mM",
+      "font": "Arial",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "5 mM"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "label_id": "L2",
+      "object": "concentration tick label",
+      "position": "{\"x\": 300, \"y\": 250, \"w\": 110, \"h\": 28}",
+      "original_text": "5 mMolar",
+      "replacement_text": "5 mM",
+      "language_version": "zh",
+      "issue": "unit_normalization",
+      "applied": true,
+      "rendered_text": "5 mM",
+      "font": "Noto Sans CJK SC",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "5 mM"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "label_id": "L3",
+      "object": "label under the blue bar",
+      "position": "{\"x\": 320, \"y\": 100, \"w\": 190, \"h\": 60}",
+      "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "replacement_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "language_version": "en",
+      "issue": "wrapping",
+      "applied": true,
+      "rendered_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "font": "Arial",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "Significantly increased expression",
+        "in treated samples vs. control (n",
+        "= 3)"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "label_id": "L3",
+      "object": "label under the blue bar",
+      "position": "{\"x\": 320, \"y\": 100, \"w\": 190, \"h\": 60}",
+      "original_text": "Significantly increased expression in treated samples vs. control (n = 3)",
+      "replacement_text": "处理后样本中的表达显著升高（对照组，n = 3）",
+      "language_version": "zh",
+      "issue": "wrapping",
+      "applied": true,
+      "rendered_text": "处理后样本中的表达显著升高（对照组，n = 3）",
+      "font": "Noto Sans CJK SC",
+      "font_size_pt": 9,
+      "wrap_lines": [
+        "处理后样本中的表达显著升高（对照组，n = 3）"
+      ],
+      "verified_by": "svg-text",
+      "verified": true,
+      "note": ""
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "applied": 6,
+    "verified": 6,
+    "needs_confirmation": 0
+  }
+}
