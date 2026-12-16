@@ -1,0 +1,77 @@
+{
+  "figures": [
+    {
+      "path": "challenge-9562cc8d\\localtest\\output\\demo\\demo_figure.svg",
+      "bytes": 1937,
+      "checks": [
+        {
+          "name": "has_viewbox",
+          "ok": true,
+          "detail": "0 0 170 105"
+        },
+        {
+          "name": "has_width_height",
+          "ok": true,
+          "detail": "170mm x 105mm"
+        },
+        {
+          "name": "has_text",
+          "ok": true,
+          "detail": "10 text nodes"
+        },
+        {
+          "name": "font_specified",
+          "ok": true,
+          "detail": "DejaVu Sans, Arial, sans-serif"
+        },
+        {
+          "name": "has_colors",
+          "ok": true,
+          "detail": "5 colours"
+        },
+        {
+          "name": "no_default_white_bg_only",
+          "ok": true,
+          "detail": "background rect present"
+        },
+        {
+          "name": "placeholder_text",
+          "ok": true,
+          "detail": "no obvious placeholder labels"
+        }
+      ],
+      "status": "ok",
+      "width_attr": "170mm",
+      "height_attr": "105mm",
+      "text_count": 10,
+      "fonts": [
+        "DejaVu Sans, Arial, sans-serif"
+      ],
+      "colors": [
+        "#000",
+        "#0072B2",
+        "#009E73",
+        "#555",
+        "#D55E00"
+      ],
+      "width_mm": 170.0,
+      "vector_note": "SVG is vector; DPI not applicable; avoid raster images inside"
+    }
+  ],
+  "caption_checks": {
+    "present": {
+      "title": true,
+      "x_label": true,
+      "y_label": true,
+      "y_unit": true,
+      "caption": true,
+      "error_bar_definition": true,
+      "source_data": true
+    },
+    "missing": []
+  },
+  "pil_available": true,
+  "target_dpi": 300.0,
+  "width_mm": 89.0,
+  "generated_by": "figure_qa.py"
+}
