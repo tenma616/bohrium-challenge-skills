@@ -1,0 +1,24 @@
+{
+  "title": "Demo: group means with SD error bars",
+  "x_label": "Group",
+  "y_label": "Score (a.u.)",
+  "y_unit": "a.u.",
+  "caption": "Demo figure (synthetic data). Bars show group means; error bars show +/- 1 SD; black dots are individual observations (n=4 per group).",
+  "error_bar_definition": "SD",
+  "n_per_group": {
+    "Control": 4,
+    "Treatment": 4,
+    "Placebo": 4
+  },
+  "source_data": "demo_data.csv (synthetic)",
+  "chart_type": "bar + jittered points + SD error bars",
+  "palette": "Okabe-Ito colour-blind safe",
+  "export": {
+    "dpi": 300,
+    "width_mm": 89,
+    "formats": [
+      "png",
+      "svg"
+    ]
+  }
+}
