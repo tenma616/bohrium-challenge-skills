@@ -1,0 +1,101 @@
+# Runtime assumptions and resource declarations for publication-figure-workflow (可视化)
+skill:
+  name: publication-figure-workflow
+  title: "科研数据可视化 / Publication Figure Workflow"
+  entry: SKILL.md
+  category: "科研数据可视化"
+
+runtime:
+  python: ">=3.9"
+  os: any
+  working_dir: /app/work
+  output_dir: /app/output
+  input_dir: /input
+  skill_dir: /skills/weekly-skill
+  budget:
+    max_model_requests: 64
+    timeout_seconds: 900
+    max_tokens: 16384
+
+inputs:
+  required:
+    - /input/case.json     # case_id, task, data dictionary, output_contract
+    - /input/*             # data files referenced by case.json (CSV/TSV/XLSX/SQLite)
+  rules:
+    - "Read actual case.json and task.md; never assume hidden data or filenames"
+
+outputs:
+  required:
+    - /app/output/result.json       # case_id + all output_contract fields at top level
+    - /app/output/figures or figure files as required by the contract
+  recommended:
+    - /app/output/inspect.json
+    - /app/output/figure_data.json
+    - /app/output/figure_spec.json
+    - /app/output/qa.json
+    - /app/output/scripts/ (or make_figures.py)
+    - cleaned data CSV, cleaning report
+
+dependencies:
+  required: []            # pure stdout; stdlib only for core path
+  optional:
+    - name: matplotlib    # publication rendering (PNG/SVG/PDF); falls back to stdlib SVG
+      version: ">=3.5"
+    - name: numpy
+      version: ">=1.21"
+    - name: pandas        # xlsx / complex table handling
+      version: ">=1.3"
+    - name: scipy         # inferential statistics
+      version: ">=1.7"
+    - name: Pillow        # figure QA (dimensions/DPI/mode)
+      version: ">=8.0"
+    - name: openpyxl      # .xlsx input
+      version: ">=3.0"
+    - name: statsmodels   # regression diagnostics (optional)
+      version: ">=0.13"
+  fonts:
+    - DejaVu Sans (matplotlib default)
+    - Noto Sans CJK SC / SimHei / Microsoft YaHei / WenQuanYi Zen Hei (Chinese labels; optional)
+
+resources:
+  skill_text_files_max: 50
+  skill_file_size_max_bytes: 500000
+  skill_total_size_max_bytes: 2000000
+  symlinks_allowed: false
+  binary_files_in_submission: false
+  notes: "Submission contains UTF-8 text only (.md/.py/.json/.yaml/.txt/.svg). Demo PNGs stay local if generated."
+
+access:
+  network: not_required
+  filesystem: "read /input and /skills; write /app/work and /app/output"
+
+scripts:
+  - path: scripts/inspect_case.py
+    role: "Scan input, read case.json/task.md, probe modules; writes inspect.json"
+    args: "--input-dir --case --out"
+  - path: scripts/viz_helpers.py
+    role: "Chart recommendation, palette, export presets, matplotlib theme/save, error stats, stdlib SVG; --demo"
+    args: "--demo"
+  - path: scripts/figure_qa.py
+    role: "QA PNG/JPEG/SVG/PDF + caption/spec; writes QA json"
+    args: "--figure --spec --json --dpi [--strict]"
+  - path: scripts/demo_viz.py
+    role: "Synthetic end-to-end self-test (demo only)"
+    args: "--out"
+
+quality_gates:
+  - "inspect.json exists; output_contract keys mapped to result.json top level"
+  - "cleaning rules with before/after row counts recorded"
+  - "all plotted values traceable to statistics/figure_data"
+  - "chart type justified by dataset structure and purpose"
+  - "Okabe-Ito colour-blind-safe palette; no red-green-only encoding"
+  - "axis units, zero baseline / truncation note, log ticks correct"
+  - "error bars defined (SD/SEM/CI) and n reported per group"
+  - "caption self-contained; figure_spec.json complete"
+  - "export DPI/width/format meets target; fonts embedded; SVG real text"
+  - "figure_qa run; result.json valid with case_id + contract fields + honest status"
+
+honesty:
+  - "Never invent data points, p-values, or benchmark scores."
+  - "Record missing dependencies and fallback renderer in warnings/provenance."
+  - "Mark synthetic examples as 示例/demo; never present as official case output."
