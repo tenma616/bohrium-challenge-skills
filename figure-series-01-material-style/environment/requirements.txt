@@ -1,0 +1,2 @@
+# No third-party dependency is required: Python 3.8+ standard library only.
+# Optional: pillow (palette sampling from a reference image), cairosvg (SVG preview render).
