@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "case_id": "DEMO-SYNTHETIC",
+  "note": "Synthetic illustrative demo; not an official case result.",
+  "warnings": [
+    "matplotlib unavailable/failed (No module named 'matplotlib'); used stdlib SVG fallback"
+  ],
+  "errors": [],
+  "descriptive_stats": {
+    "Control": {
+      "n": 4,
+      "mean": 12.55,
+      "sd": 0.7325753658611971,
+      "sem": 0.36628768293059855,
+      "ci95": 1.1655274070851644,
+      "label": "sd"
+    },
+    "Treatment": {
+      "n": 4,
+      "mean": 15.4,
+      "sd": 0.5477225575051665,
+      "sem": 0.27386127875258326,
+      "ci95": 0.8714265889907199,
+      "label": "sd"
+    },
+    "Placebo": {
+      "n": 4,
+      "mean": 12.925,
+      "sd": 0.7274384280931736,
+      "sem": 0.3637192140465868,
+      "ci95": 1.1573545390962392,
+      "label": "sd"
+    }
+  },
+  "chart_recommendation": {
+    "recommended": [
+      "dot plot with CI (recommended)",
+      "box/violin plot with jitter, zero in range"
+    ],
+    "reasons": [
+      "position encoding is most accurate",
+      "show zero or label the truncated axis"
+    ],
+    "avoid": [
+      "truncated y-axis that exaggerates differences",
+      "3D bars",
+      "pie charts for group comparison"
+    ],
+    "encoding": {
+      "position": "meaningful numeric quantitative variables on position axes",
+      "color": "categorical group; use Okabe-Ito, check grayscale luminance",
+      "shape": "secondary categorical identity (not color alone)",
+      "facet": "when >4 series or many categories; share axes when comparable",
+      "error_bar": "label SD vs SEM vs 95% CI in caption; n per group reported"
+    }
+  },
+  "renderer": "stdlib-svg",
+  "figure_files": [
+    "challenge-9562cc8d\\localtest\\output\\demo\\demo_figure.svg"
+  ],
+  "qa": {
+    "figures": [
+      {
+        "path": "challenge-9562cc8d\\localtest\\output\\demo\\demo_figure.svg",
+        "bytes": 1937,
+        "checks": [
+          {
+            "name": "has_viewbox",
+            "ok": true,
+            "detail": "0 0 170 105"
+          },
+          {
+            "name": "has_width_height",
+            "ok": true,
+            "detail": "170mm x 105mm"
+          },
+          {
+            "name": "has_text",
+            "ok": true,
+            "detail": "10 text nodes"
+          },
+          {
+            "name": "font_specified",
+            "ok": true,
+            "detail": "DejaVu Sans, Arial, sans-serif"
+          },
+          {
+            "name": "has_colors",
+            "ok": true,
+            "detail": "5 colours"
+          },
+          {
+            "name": "no_default_white_bg_only",
+            "ok": true,
+            "detail": "background rect present"
+          },
+          {
+            "name": "placeholder_text",
+            "ok": true,
+            "detail": "no obvious placeholder labels"
+          }
+        ],
+        "status": "ok",
+        "width_attr": "170mm",
+        "height_attr": "105mm",
+        "text_count": 10,
+        "fonts": [
+          "DejaVu Sans, Arial, sans-serif"
+        ],
+        "colors": [
+          "#000",
+          "#0072B2",
+          "#009E73",
+          "#555",
+          "#D55E00"
+        ],
+        "width_mm": 170.0,
+        "vector_note": "SVG is vector; DPI not applicable; avoid raster images inside"
+      }
+    ],
+    "caption_checks": null,
+    "pil_available": true
+  },
+  "figure_spec": "challenge-9562cc8d\\localtest\\output\\demo\\figure_spec.json",
+  "uncertainty": [
+    "Synthetic demo, n=4 per group; no inferential claim."
+  ],
+  "changes": []
+}
