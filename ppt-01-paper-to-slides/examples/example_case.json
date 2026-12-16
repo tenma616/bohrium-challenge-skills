@@ -1,0 +1,22 @@
+{
+  "_comment": "示例（示例数据，非官方固定案例）。用于说明 /input/case.json 的典型形状与 Skill 如何读取 output_contract；运行时以真实 /input/case.json 为准。",
+  "case_id": "EXAMPLE-paper2deck-001",
+  "challenge_id": "ppt-c7b80f0d",
+  "task": "把给定论文整理成 6 页学术汇报 PPT，听众为课题组同行，10 分钟，套用给定模板。",
+  "inputs": {
+    "paper": "paper.pdf",
+    "template": "template.pptx",
+    "figure_dir": "figures/",
+    "audience": "课题组同行",
+    "duration_minutes": 10,
+    "slide_count_max": 6,
+    "slide_count_min": 6
+  },
+  "output_contract": {
+    "presentation_path": "str, /app/output 下可编辑 .pptx 路径",
+    "evidence_mapping": "list, 每页 {slide, claim, layout, source_locators, notes}",
+    "status": "str, ok|partial",
+    "verification": "dict, audit/render/diff 报告摘要"
+  },
+  "notes": "示例文件，全部内容为合成；真实案例字段名、约束以运行时输入为准。"
+}
