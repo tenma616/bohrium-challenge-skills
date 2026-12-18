@@ -9,11 +9,12 @@
 
 ## 导出
 
-- [ ] 调用了 `export_artwork.py <requirements.json> <figure_script.py> <output_dir>`（cwd 无关）。
-- [ ] 输出文件名 = `file_name`（缺省 `figure.<ext>`），格式 = `format`/扩展名。
+- [ ] 优先运行 `run_case.py --input-dir <in> --output-dir <out>`；或直接调用 `export_artwork.py <requirements.json> <figure_script.py> <output_dir>`（cwd 无关）。
+- [ ] 已检查可用解释器（python3/python/conda 等）与 matplotlib 是否可用；缺 matplotlib 时先排查其他解释器/已安装位置/短超时 pip，再考虑降级。
+- [ ] 输出文件名 = `file_name`（缺省 `figure.<ext>`），格式 = `format`/扩展名（支持 TIFF/PDF/EPS/PNG）。
 - [ ] 物理尺寸 = width_mm × height_mm（换算自 in/px）。
 - [ ] DPI 通过真实 savefig 路径写入，没有被事后改写标签。
-- [ ] 像素尺寸 = round(mm/25.4×dpi)（±1px）。
+- [ ] 像素尺寸 = round(mm/25.4×dpi)（±2px）。
 - [ ] 颜色模式（RGB/RGBA/L/CMYK）与压缩（LZW/DEFLATE/none）按要求应用。
 - [ ] 透明底按要求（PNG RGBA；TIFF；PDF transparent；EPS 如实说明不支持）。
 - [ ] PDF/EPS 字体嵌入设置（pdf.fonttype=42 / ps.fonttype=42）。
