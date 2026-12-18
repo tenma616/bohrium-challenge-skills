@@ -25,10 +25,14 @@ Design rules:
     written and the process exits 0 so the harness keeps the artifacts.
 """
 
+import glob
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
+import time
 import traceback
 import zlib
 
@@ -125,18 +129,57 @@ def _parse_size(req):
             if axis not in k:
                 continue
             # reject unrelated keys
-            if axis == "width" and ("linewidth" in k or "dpi" in k or "px" in k or "pixel" in k):
+            if axis == "width" and ("linewidth" in k or "dpi" in k):
                 continue
-            if axis == "height" and ("dpi" in k or "px" in k or "pixel" in k):
+            if axis == "height" and ("dpi" in k):
+                continue
+            n = _to_number(v)
+            if n is None:
+                continue
+            # pixel-valued keys are converted through the requested DPI
+            if ("px" in k or "pixel" in k) and (k.endswith("px") or k.endswith("pixels") or "pixel" in k):
+                dpi = _parse_dpi(req)[0]
+                if dpi:
+                    cands.append((n / dpi * 25.4, k, 1))
                 continue
             for unit, factor in UNIT_TO_MM.items():
                 if k.endswith(unit) and ("width" in k if axis == "width" else "height" in k):
-                    n = _to_number(v)
-                    if n is not None:
-                        cands.append((n * factor, k))
+                    cands.append((n * factor, k, 0))
         if cands:
+            # prefer real physical-unit keys over pixel-derived ones
+            cands.sort(key=lambda c: c[2])
             return cands[0]
         return None
+
+    # list/tuple sizes like {"size": [180, 120], "unit": "mm"} or "figure_size_px": [1417, 944]
+    size_keys = {_norm(x) for x in ("size", "figsize", "figure_size", "dimensions", "dimension",
+                                    "width_height", "canvas_size", "output_size",
+                                    "figure_size_px", "size_px", "pixels")}
+    for k, v in flat.items():
+        if k in size_keys:
+            pass
+    for path, v in _walk(req):
+        if not path:
+            continue
+        leaf = _norm(path[-1])
+        if leaf not in size_keys:
+            continue
+        if isinstance(v, (list, tuple)) and len(v) == 2:
+            wv, hv = _to_number(v[0]), _to_number(v[1])
+            if wv is None or hv is None:
+                continue
+            if "px" in leaf or "pixel" in leaf:
+                dpi = _parse_dpi(req)[0] or _parse_dpi(req)[1]
+                if dpi:
+                    return wv / dpi * 25.4, hv / dpi * 25.4, "pixel list %s / %s @ %s dpi" % (leaf, path, dpi)
+                continue
+            if leaf.endswith("in") or "inch" in leaf:
+                return wv * 25.4, hv * 25.4, "list size in inches"
+            if leaf.endswith("cm"):
+                return wv * 10.0, hv * 10.0, "list size in cm"
+            unit = str(_find(req, ["unit", "units", "unit_name"]) or "").strip().lower()
+            f = UNIT_TO_MM.get(unit, 1.0)
+            return wv * f, hv * f, "list size unit=%s" % (unit or "mm (assumed)")
 
     w = pick("width")
     h = pick("height")
@@ -205,8 +248,9 @@ def _parse_size(req):
 def _parse_dpi(req):
     flat = _flat(req)
     dx = dy = None
+    # axis-suffixed scalar keys (dpi_x / dpi_y / horizontal_dpi / ...)
     for k, v in flat.items():
-        if "dpi" in k or "resolution" in k:
+        if "dpi" in k or "resolution" in k or "ppi" in k:
             if "x" in k and ("y" not in k):
                 n = _to_number(v)
                 if n:
@@ -215,11 +259,43 @@ def _parse_dpi(req):
                 n = _to_number(v)
                 if n:
                     dy = n
-    if dx is None or dy is None:
-        n = _to_number(_find(req, ["dpi", "resolution", "resolution_dpi", "dpi_value", "image_dpi"]))
-        if n is not None:
-            dx = dx if dx is not None else n
-            dy = dy if dy is not None else n
+    # main keys may carry a scalar, a list [x, y] or a dict {x, y} / {value, unit}
+    aliases = {_norm(a) for a in ("dpi", "resolution", "resolution_dpi", "dpi_value",
+                                  "image_dpi", "ppi", "pixels_per_inch", "print_resolution")}
+    for path, v in _walk(req):
+        if not path:
+            continue
+        leaf = _norm(path[-1])
+        if leaf not in aliases:
+            continue
+        if isinstance(v, (list, tuple)):
+            nums = [_to_number(e) for e in v if _to_number(e) is not None]
+            if len(nums) >= 2:
+                dx = dx if dx is not None else nums[0]
+                dy = dy if dy is not None else nums[1]
+                break
+            if len(nums) == 1:
+                dx = dx if dx is not None else nums[0]
+                dy = dy if dy is not None else nums[0]
+                break
+        elif isinstance(v, dict):
+            d = {_norm(k): _to_number(x) for k, x in v.items()}
+            x = d.get("x") or d.get("horizontal") or d.get("dpix")
+            y = d.get("y") or d.get("vertical") or d.get("dpiy")
+            if x is None and y is None:
+                n = _to_number(v.get("value") or v.get("dpi") or v.get("value_dpi"))
+                if n is not None:
+                    x = y = n
+            if x is not None or y is not None:
+                dx = dx if dx is not None else (x if x is not None else y)
+                dy = dy if dy is not None else (y if y is not None else x)
+                break
+        elif v is not None and not isinstance(v, bool):
+            n = _to_number(v)
+            if n is not None:
+                dx = dx if dx is not None else n
+                dy = dy if dy is not None else n
+                break
     if dx is None and dy is None:
         return None, None, None
     if dx is None:
@@ -235,18 +311,18 @@ def _parse_color_mode(req):
     if raw is None:
         return None, None
     s = _norm(raw)
-    if s in ("rgb", "rgb24", "rgb888", "truecolor", "24bitrgb"):
-        return "RGB", str(raw)
-    if s in ("rgba", "rgb32", "truecoloralpha"):
-        return "RGBA", str(raw)
-    if s in ("cmyk",):
-        return "CMYK", str(raw)
-    if s in ("gray", "grey", "grayscale", "greyscale", "l", "8bitgray", "8bitgrayscale"):
-        return "L", str(raw)
-    if s in ("1", "bit1", "bilevel", "mono", "monochrome", "bw"):
-        return "1", str(raw)
-    if s in ("auto", "default"):
+    if s in ("auto", "default", "any", "na", "n/a"):
         return None, str(raw)
+    if "rgba" in s:
+        return "RGBA", str(raw)
+    if "cmyk" in s:
+        return "CMYK", str(raw)
+    if "rgb" in s or "truecolor" in s:
+        return "RGB", str(raw)
+    if s in ("1", "bit1", "1bit", "bilevel", "mono", "monochrome", "bw", "blackandwhite"):
+        return "1", str(raw)
+    if ("gray" in s or "grey" in s or s in ("l", "singlegray", "8bitgray", "8bitgrayscale")):
+        return "L", str(raw)
     return str(raw).upper(), str(raw)
 
 
@@ -258,11 +334,14 @@ def _parse_compression(req):
     s = _norm(raw)
     mapping = {
         "none": "none", "raw": "none", "uncompressed": "none", "no": "none",
-        "lzw": "lzw", "deflate": "deflate", "zip": "deflate", "adobe_deflate": "deflate",
-        "tiff_adobe_deflate": "deflate", "flate": "deflate", "zlib": "deflate",
-        "jpeg": "jpeg", "jpg": "jpeg", "packbits": "packbits",
-        "group4": "group4", "ccittgroup4": "group4", "g4": "group4",
-        "ccittgroup3": "group3", "g3": "group3", "fax": "group3",
+        "lzw": "lzw", "deflate": "deflate", "zip": "deflate", "adobedeflate": "deflate",
+        "tiffadobedeflate": "deflate", "flate": "deflate", "zlib": "deflate",
+        "tiffdeflate": "deflate", "gzip": "deflate", "tiffzip": "deflate",
+        "jpeg": "jpeg", "jpg": "jpeg", "jpegorjpeg": "jpeg", "tiffjpeg": "jpeg",
+        "packbits": "packbits", "tiffpackbits": "packbits",
+        "group4": "group4", "ccittgroup4": "group4", "g4": "group4", "tiffgroup4": "group4",
+        "ccittgroup3": "group3", "g3": "group3", "fax": "group3", "tiffgroup3": "group3",
+        "auto": "deflate",
     }
     return mapping.get(s, s), str(raw)
 
@@ -495,54 +574,158 @@ _PIL_COMP = {
 }
 
 
+def _flatten_to_rgb(im):
+    """Composite any alpha/palette image onto an opaque white RGB canvas."""
+    from PIL import Image
+    if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
+        rgba = im.convert("RGBA")
+        bg = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
+        bg.alpha_composite(rgba)
+        return bg.convert("RGB")
+    return im.convert("RGB")
+
+
+def _replace_with_retry(src, dst, attempts=30, delay=0.2):
+    """os.replace with retries.
+
+    On Windows an antivirus / indexer can briefly hold a freshly written file
+    open, which makes the immediate replace fail with PermissionError.  Retry
+    for a few seconds so a transient scanner lock never turns a good export
+    into a partial one.  On POSIX this succeeds on the first attempt.
+    """
+    last = None
+    for _ in range(attempts):
+        try:
+            os.replace(src, dst)
+            return True
+        except PermissionError as exc:
+            last = exc
+            time.sleep(delay)
+        except OSError as exc:
+            last = exc
+            time.sleep(delay)
+    if last is not None:
+        raise last
+    return False
+
+
 def _finalize_raster(path, fmt, spec, warnings):
-    """Apply colour mode / compression / DPI metadata with PIL and re-save."""
+    """Apply colour mode / compression / DPI metadata with PIL and re-save.
+
+    The source file is fully read into memory and closed before the re-save so
+    overwriting the same path always works on Windows.  Every raster export is
+    rewritten (DPI metadata, TIFF compression, colour mode / alpha handling)
+    through an atomic temp-file replace.
+    """
     try:
         from PIL import Image
     except Exception as exc:
         warnings.append("PIL unavailable, raster post-processing skipped: %s" % exc)
         return
-    with Image.open(path) as im:
-        im.load()
-        cur = im
-        want = spec["color_mode"]
-        target_mode = None
-        if want in ("RGB", "RGBA", "L", "CMYK", "1"):
-            if im.mode != want:
-                # if RGBA->RGB without transparency, composite onto white
-                if want == "RGB" and im.mode in ("RGBA", "LA", "P"):
-                    rgba = im.convert("RGBA")
-                    bg = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
-                    bg.alpha_composite(rgba)
-                    target_mode = "RGB"
-                    cur = bg.convert("RGB")
+    # Never open the final output path with PIL: some Windows storage filters
+    # keep a read-opened file in a state where later truncation/replace of that
+    # path fails (Errno 22 / WinError 5). Read from a private copy instead; the
+    # destination is then only touched by our own save/replace.
+    work_copy = None
+    try:
+        with tempfile.NamedTemporaryFile(prefix=".finalize_in_", suffix=".img",
+                                         dir=os.path.dirname(os.path.abspath(path)),
+                                         delete=False) as tmp_in:
+            work_copy = tmp_in.name
+        shutil.copyfile(path, work_copy)
+        with Image.open(work_copy) as src:
+            src.load()
+            info = dict(src.info)
+            cur = src.copy()
+    except Exception as exc:
+        warnings.append("cannot reopen raster for finalize: %s" % exc)
+        return
+    finally:
+        if work_copy and os.path.exists(work_copy):
+            try:
+                os.remove(work_copy)
+            except Exception:
+                pass
+    try:
+        want = spec.get("color_mode")
+        transparency = spec.get("transparency")
+        mode = cur.mode
+        target_mode = want if want in ("RGB", "RGBA", "L", "CMYK", "1") else None
+        if target_mode is None:
+            # No explicit colour mode: honour transparency request.
+            if transparency is False and mode in ("RGBA", "LA", "P"):
+                target_mode = "RGB"
+            elif transparency is True and mode not in ("RGBA", "LA") and fmt in ("TIFF", "PNG"):
+                target_mode = "RGBA"
+        if target_mode and (mode != target_mode or (target_mode == "RGB" and mode in ("RGBA", "LA", "P"))):
+            try:
+                if target_mode == "RGB":
+                    cur = _flatten_to_rgb(cur)
+                elif target_mode == "RGBA" and cur.mode in ("RGB", "L", "CMYK", "1", "P"):
+                    cur = cur.convert("RGBA")
                 else:
-                    try:
-                        cur = im.convert(want)
-                        target_mode = want
-                    except Exception as exc:
-                        warnings.append("cannot convert colour mode %s -> %s: %s" % (im.mode, want, exc))
-        dpi = spec["dpi_x"] or (im.info.get("dpi") or (None, None))[0]
-        dpi_y = spec["dpi_y"] or (im.info.get("dpi") or (None, None))[1] or dpi
+                    cur = cur.convert(target_mode)
+                mode = cur.mode
+            except Exception as exc:
+                warnings.append("cannot convert colour mode %s -> %s: %s" % (cur.mode, target_mode, exc))
+        dpi_x = spec.get("dpi_x") or _to_number((info.get("dpi") or (None,))[0])
+        dpi_info = info.get("dpi") or (None, None)
+        dpi_y = spec.get("dpi_y") or (dpi_info[1] if len(dpi_info) > 1 else None) or dpi_x
         save_kwargs = {}
-        if dpi:
-            save_kwargs["dpi"] = (dpi, dpi_y or dpi)
-        changed = target_mode is not None
+        if dpi_x:
+            save_kwargs["dpi"] = (float(dpi_x), float(dpi_y or dpi_x))
         if fmt == "TIFF":
-            comp = spec["compression"]
+            comp = spec.get("compression")
             if comp:
                 pil_comp = _PIL_COMP.get(_norm(comp))
                 if pil_comp:
                     save_kwargs["compression"] = pil_comp
-                    changed = True
                 else:
                     warnings.append("unknown TIFF compression %r ignored" % comp)
-        if changed:
-            if fmt == "TIFF":
+            # TIFF must always be rewritten so PIL writes proper DPI tags and
+            # the requested compression (matplotlib's tiff writer defaults to
+            # uncompressed raw and may not carry all tags).
+            # Write in place first: the source file handle is already closed
+            # and PIL truncates + rewrites the same path, which avoids
+            # Windows replace locks on freshly written TIFF files.
+            try:
                 cur.save(path, format="TIFF", **save_kwargs)
-            else:
-                cur.save(path, format="PNG", **{k: v for k, v in save_kwargs.items()})
-        cur.close()
+            except OSError:
+                with tempfile.NamedTemporaryFile(prefix=".finalize_", suffix=".tiff",
+                                                 dir=os.path.dirname(os.path.abspath(path)),
+                                                 delete=False) as tmp:
+                    tmp_path = tmp.name
+                try:
+                    cur.save(tmp_path, format="TIFF", **save_kwargs)
+                    _replace_with_retry(tmp_path, path)
+                finally:
+                    if os.path.exists(tmp_path):
+                        try:
+                            os.remove(tmp_path)
+                        except Exception:
+                            pass
+        else:  # PNG
+            try:
+                cur.save(path, format="PNG", **save_kwargs)
+            except OSError:
+                with tempfile.NamedTemporaryFile(prefix=".finalize_", suffix=".png",
+                                                 dir=os.path.dirname(os.path.abspath(path)),
+                                                 delete=False) as tmp:
+                    tmp_path = tmp.name
+                try:
+                    cur.save(tmp_path, format="PNG", **save_kwargs)
+                    _replace_with_retry(tmp_path, path)
+                finally:
+                    if os.path.exists(tmp_path):
+                        try:
+                            os.remove(tmp_path)
+                        except Exception:
+                            pass
+    finally:
+        try:
+            cur.close()
+        except Exception:
+            pass
 
 
 # --------------------------------------------------------------------------- #
@@ -583,12 +766,12 @@ def preflight_raster(path, fmt, spec):
              "note": "PIL unavailable: %s" % exc}], "all_pass": False,
             "warnings": ["PIL unavailable"], "format": fmt}, ["PIL unavailable: %s" % exc]
     try:
-        im = Image.open(path)
-        im.load()
-        file_format = im.format
-        px_w, px_h = im.size
-        mode = im.mode
-        info = dict(im.info)
+        with Image.open(path) as im:
+            im.load()
+            file_format = im.format
+            px_w, px_h = im.size
+            mode = im.mode
+            info = dict(im.info)
     except Exception as exc:
         return {"file": os.path.basename(path), "checks": [
             {"name": "readable", "required": True, "measured": None, "pass": False,
@@ -670,7 +853,7 @@ def preflight_raster(path, fmt, spec):
                 "compression not applicable")
 
     # transparency
-    has_alpha = mode in ("RGBA", "LA", "PA") or (info.get("transparency") is not None) or mode == "P"
+    has_alpha = mode in ("RGBA", "LA", "PA") or (info.get("transparency") is not None)
     if spec["transparency"] is not None:
         meas = "alpha" if has_alpha else "opaque"
         add("transparency", "alpha" if spec["transparency"] else "opaque", meas,
@@ -701,15 +884,8 @@ def preflight_raster(path, fmt, spec):
     return preflight, warnings
 
 
-def _inflate_streams(raw_bytes):
-    """Best-effort stdlib decompression of FlateDecode content streams.
-
-    matplotlib's PDF backend writes page content streams compressed with
-    FlateDecode, so colour operators (``rg``/``RG``/``k``/``K``) live inside
-    the compressed bytes.  This helper inflates every ``stream ... endstream``
-    block that looks like zlib data; failures are ignored (the raw dictionary
-    scan remains the fallback).
-    """
+def _pdf_streams(raw_bytes):
+    """Best-effort stdlib decompression of every FlateDecode stream."""
     chunks = []
     for m in re.finditer(rb"stream\r?\n(.*?)\r?\nendstream", raw_bytes, re.S):
         blob = m.group(1)
@@ -721,7 +897,78 @@ def _inflate_streams(raw_bytes):
             if len(data) <= 50_000_000:
                 chunks.append(data.decode("latin-1", "replace"))
             break
-    return "\n".join(chunks)
+    return chunks
+
+
+def _inflate_streams(raw_bytes):
+    """Best-effort stdlib decompression of FlateDecode content streams."""
+    return "\n".join(_pdf_streams(raw_bytes))
+
+
+def _pdf_path_bbox(stream, w_pt, h_pt):
+    """Token-level scan of a PDF content stream for a full-page fill path.
+
+    Parses path construction operators (m/l/c/v/y/re) instead of collecting
+    every number in the stream, so line-width/colour/CTM operands do not
+    corrupt the bounding box.  Returns True when a filled path covers nearly
+    the whole page (an opaque background rectangle).
+    """
+    token_re = re.compile(r"-?\d*\.?\d+(?:[eE][-+]?\d+)?|[A-Za-z*']+")
+    stack = []
+    pts = []
+    for m in token_re.finditer(stream):
+        tok = m.group(0)
+        if re.match(r"-?\d", tok):
+            stack.append(float(tok))
+            continue
+        op = tok
+        try:
+            if op == "m" and len(stack) >= 2:
+                pts.append((stack[-2], stack[-1]))
+            elif op == "l" and len(stack) >= 2:
+                pts.append((stack[-2], stack[-1]))
+            elif op == "c" and len(stack) >= 6:
+                pts.extend([(stack[i], stack[i + 1]) for i in range(-6, 0, 2)])
+            elif op in ("v", "y") and len(stack) >= 4:
+                pts.extend([(stack[i], stack[i + 1]) for i in range(-4, 0, 2)])
+            elif op == "re" and len(stack) >= 4:
+                x, y, w, h = stack[-4:]
+                pts.extend([(x, y), (x + w, y), (x, y + h), (x + w, y + h)])
+            elif op in ("f", "f*", "F", "b", "b*", "B", "B*", "S", "s", "n"):
+                is_fill = op not in ("S", "s", "n")
+                if is_fill and pts and w_pt and h_pt:
+                    xs = [p[0] for p in pts]
+                    ys = [p[1] for p in pts]
+                    if (max(xs) - min(xs)) >= 0.9 * w_pt and (max(ys) - min(ys)) >= 0.9 * h_pt:
+                        return True
+                pts = []
+        except Exception:
+            pts = []
+        if op in ("BT",):
+            break
+        stack = []
+    return False
+
+
+def _pdf_background_opaque(raw_bytes, w_pt, h_pt):
+    """Detect whether the first PDF page paints an opaque full-page background.
+
+    matplotlib's PDF backend emits a full-page fill rectangle when the figure
+    background is opaque (transparent=False); with transparent=True no such
+    rectangle is painted.  Legend/artist alpha (ExtGState /ca 0.8) must not be
+    confused with a transparent canvas.
+    """
+    for stream in _pdf_streams(raw_bytes):
+        # only look at content streams (path / text operators present)
+        if not re.search(r"\b(BT|ET|re|m|l|f|S|q|Q)\b", stream):
+            continue
+        head = stream[:4000]
+        bt = head.find("BT")
+        if bt != -1:
+            head = head[:bt]
+        if _pdf_path_bbox(head, w_pt, h_pt):
+            return True
+    return False
 
 
 def _scan_pdf_text(raw_bytes):
@@ -809,14 +1056,21 @@ def preflight_pdf(path, spec):
         add("compression", spec["compression"], "flate" if has_flate else ("other" if has_filter else "none"), ok)
     else:
         add("compression", None, "flate" if has_flate else ("other" if has_filter else "none"), True)
-    # transparency
-    has_trans = bool(re.search(r"/ca\s+0?\.\d+", text) or re.search(r"/CA\s+0?\.\d+", text) or "/SMask" in text)
+    # transparency: judge the page background, not incidental artist alpha
+    # (a legend framealpha=0.8 writes /ca 0.8 into ExtGState but the canvas is
+    # still opaque).  A full-page opaque fill rectangle marks an opaque page.
+    if w_pt and h_pt:
+        bg_opaque = _pdf_background_opaque(raw, w_pt, h_pt)
+        has_trans = not bg_opaque
+        meas_trans = "opaque" if bg_opaque else "alpha (no full-page background fill)"
+    else:
+        has_trans = bool(re.search(r"/SMask", text) or re.search(r"/ca\s+0?\.\d+", text))
+        meas_trans = "alpha/transparency operators present" if has_trans else "opaque"
     if spec["transparency"] is not None:
-        add("transparency", "alpha" if spec["transparency"] else "opaque",
-            "alpha/transparency operators present" if has_trans else "opaque",
+        add("transparency", "alpha" if spec["transparency"] else "opaque", meas_trans,
             has_trans == bool(spec["transparency"]))
     else:
-        add("transparency", None, "alpha" if has_trans else "opaque", True)
+        add("transparency", None, meas_trans, True)
     if spec["max_bytes"]:
         add("file_size_max_bytes", int(spec["max_bytes"]), size_bytes, size_bytes <= spec["max_bytes"])
     preflight = {
@@ -859,12 +1113,16 @@ def preflight_eps(path, spec):
     else:
         add("width_mm", spec["width_mm"], None, spec["width_mm"] is None, "BoundingBox not found")
         add("height_mm", spec["height_mm"], None, spec["height_mm"] is None)
-    # fonts: matplotlib EPS with ps.fonttype=42 writes embedded font resources
-    markers = len(re.findall(r"(?:BeginResource:\s*font|FontDefinition|BeginFont|/FontType)", text, re.I))
-    show_ops = len(re.findall(r"\bT[jJ]\b|\bshow\b|\bTf\b", text))
+    # fonts: matplotlib EPS with ps.fonttype=42 writes embedded Type 42 TrueType
+    # resources and draws glyphs with selectfont/glyphshow (not Tj/TJ/Tf).
+    markers = len(re.findall(
+        r"(?:BeginResource:\s*font|FontDefinition|BeginFont|/FontType|%%!PS-TrueTypeFont|TrueTypeFont|FontName\s+/)",
+        text, re.I))
+    show_ops = len(re.findall(r"\bT[jJ]\b|\bshow\b|\bTf\b|\bglyphshow\b|\bselectfont\b", text))
     if spec["embed_fonts"] is not None:
         if show_ops == 0:
-            add("font_embedded", True, "no text operators found", True)
+            add("font_embedded", True, "no text operators found", True,
+                "document contains no text drawing operators")
         else:
             add("font_embedded", True, {"font_embedding_markers": markers, "text_operators": show_ops},
                 (markers >= 1) if spec["embed_fonts"] else True,
@@ -919,18 +1177,22 @@ def preflight_eps(path, spec):
 # --------------------------------------------------------------------------- #
 
 def _load_json(path):
-    with open(path, "r", encoding="utf-8") as fh:
+    with open(path, "r", encoding="utf-8-sig") as fh:
         return json.load(fh)
 
 
 def _read_case_meta(req_path):
-    """Read case_id / output_contract / title from sibling or /input/case.json."""
+    """Read case_id / output_contract / title from /input/case.json or siblings."""
     cands = []
-    if os.path.isabs(req_path):
-        cands.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(req_path))), "case.json"))
-        cands.append(os.path.join(os.path.dirname(os.path.abspath(req_path)), "case.json"))
+    # An explicit case path (set by run_case.py or the harness) wins.
+    if os.environ.get("FIGEXPORT_CASE_JSON"):
+        cands.append(os.environ["FIGEXPORT_CASE_JSON"])
+    # Then the platform's canonical /input/case.json, cwd, and siblings.
     cands += [os.path.join("/input", "case.json"), os.path.join(os.getcwd(), "case.json"),
               os.path.join(os.getcwd(), "input", "case.json")]
+    if os.path.isabs(req_path):
+        cands.append(os.path.join(os.path.dirname(os.path.abspath(req_path)), "case.json"))
+        cands.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(req_path))), "case.json"))
     seen = set()
     for c in cands:
         c = os.path.abspath(c)
@@ -943,9 +1205,106 @@ def _read_case_meta(req_path):
                 return meta
         except Exception:
             continue
-    for c in (os.path.join(os.path.dirname(os.path.abspath(req_path)), "case.json"),):
-        pass
     return {}
+
+
+def _normalize_contract(oc):
+    """Return ordered list of (field_name, description_or_value_or_None)."""
+    out = []
+    if isinstance(oc, dict):
+        # {"required": [...], "fields": [...], "properties": {...}, ...}
+        recognized = False
+        for nk in ("required", "fields", "optional", "properties"):
+            v = None
+            for k2, v2 in oc.items():
+                if _norm(k2) == nk:
+                    v = v2
+                    break
+            if v is None:
+                continue
+            recognized = True
+            if isinstance(v, (list, tuple)):
+                for e in v:
+                    if isinstance(e, str):
+                        out.append((e, None))
+                    elif isinstance(e, dict):
+                        name = e.get("name") or e.get("field") or e.get("key")
+                        if name:
+                            out.append((str(name), e.get("description")))
+            elif isinstance(v, dict):
+                for k3, v3 in v.items():
+                    out.append((str(k3), v3 if isinstance(v3, str) else None))
+        if not recognized:
+            for k, v in oc.items():
+                out.append((str(k), v if isinstance(v, str) else None))
+    elif isinstance(oc, (list, tuple)):
+        for e in oc:
+            if isinstance(e, str):
+                out.append((e, None))
+            elif isinstance(e, dict):
+                name = e.get("name") or e.get("field") or e.get("key")
+                if name:
+                    out.append((str(name), e.get("description")))
+    elif isinstance(oc, str):
+        out.append((oc, None))
+    # de-dup preserving order
+    seen = set()
+    uniq = []
+    for name, desc in out:
+        n = _norm(name)
+        if not n or n in seen:
+            continue
+        seen.add(n)
+        uniq.append((name, desc))
+    return uniq
+
+
+def _contract_value(name, hint_value, spec, status, case_id, result):
+    hint = _norm(name)
+    if "preflight" in hint:
+        return "preflight.json"
+    if any(h in hint for h in ("file", "artwork", "figure", "export", "image", "output", "tiff", "pdf", "eps", "plot", "render")) \
+            and not any(h in hint for h in ("check", "result", "format", "path", "file_size", "size")):
+        if hint_value:
+            return hint_value
+        return spec.get("file_name")
+    if "format" in hint:
+        return spec.get("format")
+    if "status" in hint or hint in ("state", "result_status"):
+        return status
+    if "case" in hint and "id" in hint:
+        return case_id
+    if "source" in hint:
+        return hint_value if hint_value is not None else result.get("sources")
+    if "uncertain" in hint:
+        return hint_value if hint_value is not None else result.get("uncertainty")
+    if "change" in hint or "record" in hint:
+        return hint_value if hint_value is not None else result.get("change_records")
+    if hint in ("error", "errors"):
+        return hint_value if hint_value is not None else result.get("errors")
+    if "width" in hint and "mm" in hint:
+        return spec.get("width_mm")
+    if "height" in hint and "mm" in hint:
+        return spec.get("height_mm")
+    if "dpi" in hint:
+        return hint_value if hint_value is not None else [spec.get("dpi_x"), spec.get("dpi_y")]
+    if "color" in hint or "colour" in hint:
+        return hint_value if hint_value is not None else spec.get("color_mode")
+    if "compress" in hint:
+        return hint_value if hint_value is not None else spec.get("compression")
+    if "transparen" in hint or hint == "alpha":
+        return hint_value if hint_value is not None else spec.get("transparency")
+    if "line" in hint and "width" in hint:
+        return spec.get("line_width_pt")
+    if "font" in hint and "embed" in hint:
+        return spec.get("embed_fonts")
+    if "font" in hint and "family" in hint:
+        return spec.get("font_family")
+    if "font" in hint and "size" in hint:
+        return spec.get("font_size")
+    if "size" in hint and "max" in hint:
+        return spec.get("max_bytes")
+    return hint_value
 
 
 def _build_result(req, case_meta, spec, output_dir, preflight, status, errors, warnings,
@@ -972,31 +1331,23 @@ def _build_result(req, case_meta, spec, output_dir, preflight, status, errors, w
         "errors": errors,
         "warnings": warnings,
     }
-    # Echo output_contract fields from requirements and case metadata.
+    # Echo every output_contract field from requirements and case metadata,
+    # accepting dict/list/{required|fields|properties} shapes and aliases.
     for source in (req, case_meta):
         if not isinstance(source, dict):
             continue
-        oc = source.get("output_contract")
-        if isinstance(oc, dict):
-            for k, v in oc.items():
-                if k in result:
-                    continue
-                hint = _norm(k)
-                if any(h in hint for h in ("file", "artwork", "figure", "export", "image", "output", "tiff", "pdf", "eps")) and not any(h in hint for h in ("preflight", "check", "result")):
-                    result[k] = spec.get("file_name")
-                elif "preflight" in hint:
-                    result[k] = "preflight.json"
-                elif "format" in hint:
-                    result[k] = spec.get("format")
-                elif "status" in hint:
-                    result[k] = status
-                elif "case" in hint and "id" in hint:
-                    result[k] = case_id
-                elif "source" in hint or "uncertain" in hint or "change" in hint:
-                    result[k] = result.get(hint if hint in result else "sources")
-                else:
-                    result[k] = v
-        # Also echo top-level contract-style descriptive keys if present
+        oc = None
+        for key in ("output_contract", "outputContract", "contract", "contract_fields",
+                    "required_fields", "required_outputs"):
+            if source.get(key) is not None:
+                oc = source.get(key)
+                break
+        if oc is None:
+            continue
+        for k, desc in _normalize_contract(oc):
+            if k in result:
+                continue
+            result[k] = _contract_value(k, desc, spec, status, case_id, result)
     return result
 
 
@@ -1080,6 +1431,23 @@ def main(argv):
                 json.dump(result, fh, ensure_ascii=False, indent=2)
         except Exception as exc:
             print("FATAL: cannot write result.json: %s" % exc, file=sys.stderr)
+        # Also mirror artifacts to the platform's canonical /app/output dir.
+        try:
+            canonical = os.path.abspath("/app/output")
+            if os.path.isdir(canonical) and canonical != output_dir:
+                os.makedirs(canonical, exist_ok=True)
+                for fname in ("result.json", "preflight.json", spec.get("file_name")):
+                    if not fname:
+                        continue
+                    src = os.path.join(output_dir, fname)
+                    dst = os.path.join(canonical, fname)
+                    if os.path.isfile(src) and os.path.abspath(src) != os.path.abspath(dst):
+                        try:
+                            shutil.copyfile(src, dst)
+                        except Exception:
+                            pass
+        except Exception:
+            pass
         return 0
 
     # --- read requirements sanity ---
@@ -1172,6 +1540,13 @@ def main(argv):
     elif transparent is False:
         save_kwargs["transparent"] = False
         save_kwargs["facecolor"] = "white"
+    # Avoid clipped labels/edges: let matplotlib fit the layout before saving.
+    # Never use bbox_inches='tight', which would change the required physical size.
+    try:
+        fig.tight_layout()
+        changes.append({"type": "layout", "applied": {"tight_layout": True}})
+    except Exception as exc:
+        warnings.append("tight_layout skipped: %s" % exc)
     # Ensure deterministic, embeddable TrueType fonts on PDF/EPS
     try:
         rcParams["pdf.fonttype"] = 42
@@ -1187,6 +1562,16 @@ def main(argv):
     if not os.path.isfile(out_file):
         errors.append("savefig reported success but output file does not exist: %r" % out_file)
         return finish("failed")
+
+    # Release matplotlib figure state before PIL rewrites a raster file in place.
+    # On some backends (e.g. TIFF through Pillow) the figure keeps the file locked
+    # while it is alive, making a same-path save fail with OSError(22)/WinError 5.
+    if spec["format"] in ("TIFF", "PNG"):
+        try:
+            import matplotlib.pyplot as _plt
+            _plt.close(fig)
+        except Exception:
+            pass
 
     # raster post-processing (colour mode / TIFF compression / dpi)
     if spec["format"] in ("TIFF", "PNG"):
