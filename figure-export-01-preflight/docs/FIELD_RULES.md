@@ -5,22 +5,24 @@
 | 规范名 | 别名 | 类型 | 规则 |
 |---|---|---|---|
 | `file_name` | `filename`, `name`, `output_name`, `file` | str | 目标文件名（含扩展名）；缺省 `figure.<ext>` |
-| `format` | `file_format`, `filetype`, `ext`, `extension` | str | `TIFF`/`TIF`/`PDF`/`EPS`/`PNG`/`SVG`；缺省由 file_name 扩展名推断；TIF→TIFF |
-| `width_mm` | `width`（mm 或带 mm 键）、`width_millimeters` | number | 物理宽度 mm |
+| `format` | `file_format`, `filetype`, `ext`, `extension` | str | `TIFF`/`TIF`/`PDF`/`EPS`/`PNG`（脚本不支持 SVG）；缺省由 file_name 扩展名推断；TIF→TIFF |
+| `width_mm` | `width`（mm 或带 mm 键）、`width_millimeters`、字符串 `"180 x 120 mm"`、列表 `[180, 120]`、嵌套 `{unit, width, height}` | number | 物理宽度 mm |
 | `height_mm` | `height`、`height_millimeters` | number | 物理高度 mm |
 | `width_in` / `height_in` | `width_inches` / `height_inches` | number | 英寸 → mm = ×25.4 |
 | `width_px` / `height_px` | `width_pixels` / `height_pixels` | number | 像素；配合 dpi → mm = px/dpi×25.4 |
-| `dpi` | `dpi_x`, `dpi_y`, `resolution`, `density` | number or [x,y] | 单值或二元组；缺省 300 仅当需求未给 |
-| `color_mode` | `colour_mode`, `color`, `colour`, `color_space`, `colorspace`, `colorspace_mode`, `mode`, `output_color_mode` | str | RGB / RGBA / L / CMYK / Gray / Grayscale |
-| `compression` | `compress`, `compress_type`, `codec`, `tiff_compression` | str | LZW / deflate / zip / none / jpeg；TIFF 存为 `tiff_lzw` / `tiff_adobe_deflate` / `packbits` / `none`；PDF 为 `/FlateDecode` |
-| `max_size_mb` | `max_file_size_mb`, `max_size` | number | MB（×1024×1024 字节） |
+| `dpi` | `dpi_x`, `dpi_y`, `resolution`, `density` | number or [x,y] or {x,y} | 单值、二元列表/字典/字符串或对象；缺省 300 仅当需求未给 |
+| `color_mode` | `colour_mode`, `color`, `colour`, `color_space`, `colorspace`, `colorspace_mode`, `mode`, `output_color_mode` | str | RGB / RGBA / L / CMYK / Gray / Grayscale；大小写与 `"RGB "` 等空白容错 |
+| `compression` | `compress`, `compress_type`, `codec`, `tiff_compression` | str | LZW / deflate / zip / flate / adobe_deflate / tiff_adobe_deflate / jpeg / packbits / group4 / none / auto；TIFF 存为 `tiff_lzw` / `tiff_adobe_deflate` / `packbits` / `none`；PDF 为 `/FlateDecode` |
+| `max_size_mb` | `max_file_size_mb`, `max_size`、`size_limit` | number or str | MB（×1024×1024 字节）；字符串 `"10 MB"` 自动识别单位 |
 | `max_size_kb` | `max_file_size_kb` | number | KB（×1024 字节） |
-| `max_bytes` | `max_size_bytes`, `max_file_bytes` | number | 字节 |
+| `max_bytes` | `max_size_bytes`, `max_file_bytes`, `file_size_max_bytes` | number | 字节 |
 | `embed_fonts` | `embed`, `font_embedding`, `fonts_embedded` | bool | PDF/EPS 字体嵌入 |
 | `font_family` | `font`, `fonts`, `font_name` | str | `rcParams['font.family']` |
 | `font_size` | `fontsize`, `font_size_pt`, `fontsize_pt` | number | 若给出，按 pt 设置字号（排版技术参数） |
 | `transparent` | `transparency`, `background`（'transparent'） | bool | 透明底；PNG→RGBA；TIFF→RGBA/透明；EPS 不支持 alpha；PDF `transparent=True` |
 | `line_width` / `line_width_pt` | `linewidth`, `lw`, `line_width_mm` | number | 若给出，应用于已有 Line2D 并重绘（记录 change_records） |
+
+键名匹配时忽略大小写、下划线、空格与连字符（`_norm` 归一化）；键值可为嵌套对象（`_find` 递归查找并优先浅层/带父级提示的键）；列表值（如 `"dpi": [300, 300]`）由解析器显式处理。
 
 ## 2. 单位换算
 
@@ -31,9 +33,9 @@
 
 ## 3. 容差
 
-- 物理尺寸 ±0.5 mm
-- DPI ±1
-- 像素尺寸 ±1 px
+- 物理尺寸 ±0.6 mm（PDF/EPS 矢量 ±0.5 mm）
+- DPI ±0.5
+- 像素尺寸 ±2 px
 - 文件大小严格 ≤ 上限（0 容差）
 - 颜色模式、格式、压缩、透明、字体嵌入为精确匹配（归一化后比较；压缩名做别名归一）
 
